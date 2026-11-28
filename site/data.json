@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-26T00:13:12+00:00",
+  "generated_at": "2026-11-28T22:19:20+00:00",
   "board": {
     "week": 13,
     "season": 2026,
@@ -1808,8 +1808,8 @@
       }
     ],
     "fetched_at": "2026-11-25T23:50:20+00:00",
-    "age_hours": 0.4,
-    "stale": false,
+    "age_hours": 70.5,
+    "stale": true,
     "mismatched": false,
     "held": [
       {
@@ -1907,7 +1907,47 @@
     "total_gap": 5.189,
     "sample": 69
   },
-  "live": null,
+  "live": {
+    "fetched_at": "2026-11-28T22:19:20+00:00",
+    "rows": [
+      {
+        "pick_id": "96b38fe625f4",
+        "matchup": "UAB Blazers @ North Texas Mean Green",
+        "title": null,
+        "home_score": 3,
+        "away_score": 0,
+        "completed": false,
+        "covering": "covering"
+      },
+      {
+        "pick_id": "8938b2cd4820",
+        "matchup": "USC Trojans @ UCLA Bruins",
+        "title": null,
+        "home_score": 3,
+        "away_score": 28,
+        "completed": false,
+        "covering": "covering"
+      },
+      {
+        "pick_id": "cb80a83423f6",
+        "matchup": "Sam Houston State Bearkats @ Florida International Panthers",
+        "title": null,
+        "home_score": 28,
+        "away_score": 16,
+        "completed": false,
+        "covering": "not covering"
+      },
+      {
+        "pick_id": "aed100395c31",
+        "matchup": "Louisville Cardinals @ Kentucky Wildcats",
+        "title": null,
+        "home_score": 24,
+        "away_score": 21,
+        "completed": true,
+        "covering": "not covering"
+      }
+    ]
+  },
   "lock_id": "96b38fe625f4",
   "board_fetched_at": "2026-11-25T23:50:20+00:00",
   "credits_remaining": 180,
