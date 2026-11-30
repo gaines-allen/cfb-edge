@@ -1,468 +1,25 @@
 {
-  "generated_at": "2026-11-29T05:38:49+00:00",
+  "generated_at": "2026-11-30T20:33:43+00:00",
   "board": {
-    "week": 13,
+    "week": 14,
     "season": 2026,
-    "built_at": "2026-11-25T23:50:22+00:00",
+    "built_at": "2026-11-30T20:33:18+00:00",
     "rows": [
       {
-        "market_spread": 6.5,
-        "market_total": 45.5,
-        "event_id": "ab91c66dfce2e452eb546cde1cf61879",
-        "kickoff": "2026-11-28T20:30:00Z",
-        "matchup": "USC Trojans @ UCLA Bruins",
-        "home_team": "UCLA Bruins",
-        "away_team": "USC Trojans",
-        "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png",
-        "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png",
-        "neutral_site": false,
-        "projected_spread": -6.3,
-        "projected_total": 47.7,
-        "home_short": "UCLA",
-        "away_short": "USC",
-        "incoherent": false,
-        "candidates": [
-          {
-            "market": "spread",
-            "period": "full",
-            "side": "UCLA",
-            "market_line": 6.5,
-            "bet_line": 6.5,
-            "price": -106,
-            "model_number": -6.3,
-            "edge_points": -12.8,
-            "edge_sigma": -3.44,
-            "floor_confidence": 7.5
-          },
-          {
-            "market": "total",
-            "period": "full",
-            "side": "Over",
-            "market_line": 45.5,
-            "bet_line": 45.5,
-            "price": -105,
-            "model_number": 47.7,
-            "edge_points": 2.2,
-            "edge_sigma": 0.42,
-            "floor_confidence": 4.1
-          }
-        ],
-        "movement": {}
-      },
-      {
-        "market_spread": -3.5,
-        "market_total": 45.5,
-        "event_id": "7e42ee2b96752d8e1bc6fab8c0ad998f",
-        "kickoff": "2026-11-28T21:00:00Z",
-        "matchup": "UAB Blazers @ North Texas Mean Green",
-        "home_team": "North Texas Mean Green",
-        "away_team": "UAB Blazers",
-        "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/249.png",
-        "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/5.png",
-        "neutral_site": false,
-        "projected_spread": -11.6,
-        "projected_total": 62.0,
-        "home_short": "North Texas",
-        "away_short": "UAB",
-        "incoherent": false,
-        "candidates": [
-          {
-            "market": "total",
-            "period": "full",
-            "side": "Over",
-            "market_line": 45.5,
-            "bet_line": 45.5,
-            "price": -106,
-            "model_number": 62.0,
-            "edge_points": 16.5,
-            "edge_sigma": 3.18,
-            "floor_confidence": 7.5
-          },
-          {
-            "market": "spread",
-            "period": "full",
-            "side": "North Texas",
-            "market_line": -3.5,
-            "bet_line": -3.5,
-            "price": 102,
-            "model_number": -11.6,
-            "edge_points": -8.1,
-            "edge_sigma": -2.17,
-            "floor_confidence": 6.8
-          }
-        ],
-        "movement": {}
-      },
-      {
-        "market_spread": 5.5,
-        "market_total": 47.5,
-        "event_id": "559227d3ba70769111dd09490258af44",
-        "kickoff": "2026-11-28T19:00:00Z",
-        "matchup": "Army Black Knights @ Rice Owls",
-        "home_team": "Rice Owls",
-        "away_team": "Army Black Knights",
-        "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/242.png",
-        "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/349.png",
-        "neutral_site": false,
-        "projected_spread": 10.3,
-        "projected_total": 60.7,
-        "home_short": "Rice",
-        "away_short": "Army",
-        "incoherent": false,
-        "candidates": [
-          {
-            "market": "total",
-            "period": "full",
-            "side": "Over",
-            "market_line": 47.5,
-            "bet_line": 47.5,
-            "price": -110,
-            "model_number": 60.7,
-            "edge_points": 13.2,
-            "edge_sigma": 2.54,
-            "floor_confidence": 7.3
-          },
-          {
-            "market": "spread",
-            "period": "full",
-            "side": "Army",
-            "market_line": 5.5,
-            "bet_line": -5.5,
-            "price": -112,
-            "model_number": 10.3,
-            "edge_points": 4.8,
-            "edge_sigma": 1.29,
-            "floor_confidence": 5.4
-          }
-        ],
-        "movement": {}
-      },
-      {
-        "market_spread": -10.5,
-        "market_total": 37.5,
-        "event_id": "426658869d8f93e891cad97029725975",
-        "kickoff": "2026-11-28T17:00:00Z",
-        "matchup": "Michigan Wolverines @ Ohio State Buckeyes",
-        "home_team": "Ohio State Buckeyes",
-        "away_team": "Michigan Wolverines",
-        "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/194.png",
-        "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/130.png",
-        "neutral_site": false,
-        "projected_spread": -17.8,
-        "projected_total": 31.4,
-        "home_short": "Ohio State",
-        "away_short": "Michigan",
-        "incoherent": false,
-        "candidates": [
-          {
-            "market": "spread",
-            "period": "full",
-            "side": "Ohio State",
-            "market_line": -10.5,
-            "bet_line": -10.5,
-            "price": -105,
-            "model_number": -17.8,
-            "edge_points": -7.3,
-            "edge_sigma": -1.96,
-            "floor_confidence": 6.4
-          },
-          {
-            "market": "total",
-            "period": "full",
-            "side": "Under",
-            "market_line": 37.5,
-            "bet_line": 37.5,
-            "price": -110,
-            "model_number": 31.4,
-            "edge_points": -6.1,
-            "edge_sigma": -1.18,
-            "floor_confidence": 5.3
-          }
-        ],
-        "movement": {
-          "spread": {
-            "from": -11.5,
-            "to": -10.5
-          },
-          "total": {
-            "from": 45.5,
-            "to": 37.5
-          }
-        }
-      },
-      {
-        "market_spread": -1.5,
-        "market_total": 41.5,
-        "event_id": "f77049eaeb5b3c0945c4bc2790dda6e6",
-        "kickoff": "2026-11-28T21:15:00Z",
-        "matchup": "Oklahoma Sooners @ Missouri Tigers",
-        "home_team": "Missouri Tigers",
-        "away_team": "Oklahoma Sooners",
-        "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/142.png",
-        "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/201.png",
-        "neutral_site": false,
-        "projected_spread": -3.6,
-        "projected_total": 31.4,
-        "home_short": "Missouri",
-        "away_short": "Oklahoma",
-        "incoherent": false,
-        "candidates": [
-          {
-            "market": "total",
-            "period": "full",
-            "side": "Under",
-            "market_line": 41.5,
-            "bet_line": 41.5,
-            "price": -110,
-            "model_number": 31.4,
-            "edge_points": -10.1,
-            "edge_sigma": -1.95,
-            "floor_confidence": 6.4
-          },
-          {
-            "market": "spread",
-            "period": "full",
-            "side": "Missouri",
-            "market_line": -1.5,
-            "bet_line": -1.5,
-            "price": -116,
-            "model_number": -3.6,
-            "edge_points": -2.1,
-            "edge_sigma": -0.56,
-            "floor_confidence": 4.3
-          }
-        ],
-        "movement": {}
-      },
-      {
-        "market_spread": -4.5,
-        "market_total": 40.5,
-        "event_id": "8fc8552ec633bb09ca2bcb9b15cb6896",
-        "kickoff": "2026-11-27T17:00:00Z",
-        "matchup": "Nebraska Cornhuskers @ Iowa Hawkeyes",
-        "home_team": "Iowa Hawkeyes",
-        "away_team": "Nebraska Cornhuskers",
-        "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2294.png",
-        "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
-        "neutral_site": false,
-        "projected_spread": -4.3,
-        "projected_total": 31.4,
-        "home_short": "Iowa",
-        "away_short": "Nebraska",
-        "incoherent": false,
-        "candidates": [
-          {
-            "market": "total",
-            "period": "full",
-            "side": "Under",
-            "market_line": 40.5,
-            "bet_line": 40.5,
-            "price": -108,
-            "model_number": 31.4,
-            "edge_points": -9.1,
-            "edge_sigma": -1.75,
-            "floor_confidence": 6.1
-          }
-        ],
-        "movement": {
-          "spread": {
-            "from": -6.5,
-            "to": -4.5
-          },
-          "total": {
-            "from": 39.5,
-            "to": 40.5
-          }
-        }
-      },
-      {
         "market_spread": -7.5,
-        "market_total": 37.5,
-        "event_id": "e6a3c909a8cfc7b2c666252e246418c7",
-        "kickoff": "2026-11-28T00:30:00Z",
-        "matchup": "Minnesota Golden Gophers @ Wisconsin Badgers",
-        "home_team": "Wisconsin Badgers",
-        "away_team": "Minnesota Golden Gophers",
-        "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/275.png",
-        "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/135.png",
-        "neutral_site": false,
-        "projected_spread": -12.1,
-        "projected_total": 28.4,
-        "home_short": "Wisconsin",
-        "away_short": "Minnesota",
-        "incoherent": false,
-        "candidates": [
-          {
-            "market": "total",
-            "period": "full",
-            "side": "Under",
-            "market_line": 37.5,
-            "bet_line": 37.5,
-            "price": -114,
-            "model_number": 28.4,
-            "edge_points": -9.1,
-            "edge_sigma": -1.75,
-            "floor_confidence": 6.1
-          },
-          {
-            "market": "spread",
-            "period": "full",
-            "side": "Wisconsin",
-            "market_line": -7.5,
-            "bet_line": -7.5,
-            "price": -115,
-            "model_number": -12.1,
-            "edge_points": -4.6,
-            "edge_sigma": -1.23,
-            "floor_confidence": 5.3
-          }
-        ],
-        "movement": {}
-      },
-      {
-        "market_spread": -11.5,
-        "market_total": 41.5,
-        "event_id": "6530923d9380b559b3c0b49b4f770e5f",
-        "kickoff": "2026-11-28T19:00:00Z",
-        "matchup": "Sam Houston State Bearkats @ Florida International Panthers",
-        "home_team": "Florida International Panthers",
-        "away_team": "Sam Houston State Bearkats",
-        "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2229.png",
-        "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2534.png",
-        "neutral_site": false,
-        "projected_spread": -12.7,
-        "projected_total": 32.7,
-        "home_short": "Florida International",
-        "away_short": "Sam Houston",
-        "incoherent": false,
-        "candidates": [
-          {
-            "market": "total",
-            "period": "full",
-            "side": "Under",
-            "market_line": 41.5,
-            "bet_line": 41.5,
-            "price": -114,
-            "model_number": 32.7,
-            "edge_points": -8.8,
-            "edge_sigma": -1.7,
-            "floor_confidence": 6.0
-          }
-        ],
-        "movement": {}
-      },
-      {
-        "market_spread": -25.5,
-        "market_total": 53.5,
-        "event_id": "f670302d6ba6369545091e20bac24107",
-        "kickoff": "2026-11-28T17:00:00Z",
-        "matchup": "Boston College Eagles @ Miami Hurricanes",
-        "home_team": "Miami Hurricanes",
-        "away_team": "Boston College Eagles",
-        "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
-        "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/103.png",
-        "neutral_site": false,
-        "projected_spread": -31.4,
-        "projected_total": 57.2,
-        "home_short": "Miami",
-        "away_short": "Boston College",
-        "incoherent": false,
-        "candidates": [
-          {
-            "market": "spread",
-            "period": "full",
-            "side": "Miami",
-            "market_line": -25.5,
-            "bet_line": -25.5,
-            "price": -104,
-            "model_number": -31.4,
-            "edge_points": -5.9,
-            "edge_sigma": -1.58,
-            "floor_confidence": 5.9
-          },
-          {
-            "market": "total",
-            "period": "full",
-            "side": "Over",
-            "market_line": 53.5,
-            "bet_line": 53.5,
-            "price": -114,
-            "model_number": 57.2,
-            "edge_points": 3.7,
-            "edge_sigma": 0.71,
-            "floor_confidence": 4.6
-          }
-        ],
-        "movement": {}
-      },
-      {
-        "market_spread": 7.5,
-        "market_total": 47.5,
-        "event_id": "e0b30f1dada22d4a2565ce663bc0741a",
-        "kickoff": "2026-11-27T17:00:00Z",
-        "matchup": "Buffalo Bulls @ Akron Zips",
-        "home_team": "Akron Zips",
-        "away_team": "Buffalo Bulls",
-        "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2006.png",
-        "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2084.png",
-        "neutral_site": false,
-        "projected_spread": 13.2,
-        "projected_total": 44.6,
-        "home_short": "Akron",
-        "away_short": "Buffalo",
-        "incoherent": false,
-        "candidates": [
-          {
-            "market": "spread",
-            "period": "full",
-            "side": "Buffalo",
-            "market_line": 7.5,
-            "bet_line": -7.5,
-            "price": -104,
-            "model_number": 13.2,
-            "edge_points": 5.7,
-            "edge_sigma": 1.53,
-            "floor_confidence": 5.8
-          },
-          {
-            "market": "total",
-            "period": "full",
-            "side": "Under",
-            "market_line": 47.5,
-            "bet_line": 47.5,
-            "price": -105,
-            "model_number": 44.6,
-            "edge_points": -2.9,
-            "edge_sigma": -0.56,
-            "floor_confidence": 4.3
-          }
-        ],
-        "movement": {
-          "spread": {
-            "from": 10.5,
-            "to": 7.5
-          },
-          "total": {
-            "from": 48.5,
-            "to": 47.5
-          }
-        }
-      },
-      {
-        "market_spread": 2.5,
         "market_total": 54.5,
-        "event_id": "735be3d0a18e8d57cc515971a6735c7d",
-        "kickoff": "2026-11-28T17:00:00Z",
-        "matchup": "Louisville Cardinals @ Kentucky Wildcats",
-        "home_team": "Kentucky Wildcats",
-        "away_team": "Louisville Cardinals",
-        "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/96.png",
-        "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/97.png",
+        "event_id": "12e7bc89aa0d4e8b7670d859e27b4aa2",
+        "kickoff": "2026-12-06T01:00:00Z",
+        "matchup": "North Texas Mean Green @ UTSA Roadrunners",
+        "home_team": "UTSA Roadrunners",
+        "away_team": "North Texas Mean Green",
+        "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2636.png",
+        "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/249.png",
         "neutral_site": false,
-        "projected_spread": 5.6,
-        "projected_total": 62.0,
-        "home_short": "Kentucky",
-        "away_short": "Louisville",
+        "projected_spread": -1.9,
+        "projected_total": 69.7,
+        "home_short": "UTSA",
+        "away_short": "North Texas",
         "incoherent": false,
         "candidates": [
           {
@@ -472,406 +29,41 @@
             "market_line": 54.5,
             "bet_line": 54.5,
             "price": -106,
-            "model_number": 62.0,
-            "edge_points": 7.5,
-            "edge_sigma": 1.45,
-            "floor_confidence": 5.7
+            "model_number": 69.7,
+            "edge_points": 15.2,
+            "edge_sigma": 2.93,
+            "floor_confidence": 7.5
           },
           {
             "market": "spread",
             "period": "full",
-            "side": "Louisville",
-            "market_line": 2.5,
-            "bet_line": -2.5,
-            "price": -120,
-            "model_number": 5.6,
-            "edge_points": 3.1,
-            "edge_sigma": 0.83,
-            "floor_confidence": 4.7
-          }
-        ],
-        "movement": {}
-      },
-      {
-        "market_spread": 3.5,
-        "market_total": 45.5,
-        "event_id": "57d6254e2054bb1e269219b1ef8b6ab7",
-        "kickoff": "2026-11-28T17:00:00Z",
-        "matchup": "UConn Huskies @ Wyoming Cowboys",
-        "home_team": "Wyoming Cowboys",
-        "away_team": "UConn Huskies",
-        "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2751.png",
-        "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/41.png",
-        "neutral_site": false,
-        "projected_spread": 3.1,
-        "projected_total": 52.9,
-        "home_short": "Wyoming",
-        "away_short": "UConn",
-        "incoherent": false,
-        "candidates": [
-          {
-            "market": "total",
-            "period": "full",
-            "side": "Over",
-            "market_line": 45.5,
-            "bet_line": 45.5,
-            "price": -105,
-            "model_number": 52.9,
-            "edge_points": 7.4,
-            "edge_sigma": 1.43,
-            "floor_confidence": 5.6
-          }
-        ],
-        "movement": {}
-      },
-      {
-        "market_spread": -13.5,
-        "market_total": 39.5,
-        "event_id": "bf095bfbd7595f50c6a6062add4655f6",
-        "kickoff": "2026-11-29T04:00:00Z",
-        "matchup": "Sacramento State Hornets @ Hawaii Rainbow Warriors",
-        "home_team": "Hawaii Rainbow Warriors",
-        "away_team": "Sacramento State Hornets",
-        "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/62.png",
-        "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/16.png",
-        "neutral_site": false,
-        "projected_spread": -18.7,
-        "projected_total": 34.1,
-        "home_short": "Hawai'i",
-        "away_short": "Sacramento State",
-        "incoherent": false,
-        "candidates": [
-          {
-            "market": "spread",
-            "period": "full",
-            "side": "Hawai'i",
-            "market_line": -13.5,
-            "bet_line": -13.5,
+            "side": "North Texas",
+            "market_line": -7.5,
+            "bet_line": 7.5,
             "price": -110,
-            "model_number": -18.7,
-            "edge_points": -5.2,
-            "edge_sigma": -1.4,
-            "floor_confidence": 5.6
-          },
-          {
-            "market": "total",
-            "period": "full",
-            "side": "Under",
-            "market_line": 39.5,
-            "bet_line": 39.5,
-            "price": -110,
-            "model_number": 34.1,
-            "edge_points": -5.4,
-            "edge_sigma": -1.04,
-            "floor_confidence": 5.1
+            "model_number": -1.9,
+            "edge_points": 5.6,
+            "edge_sigma": 1.5,
+            "floor_confidence": 5.8
           }
         ],
         "movement": {}
       },
       {
-        "market_spread": 6.5,
-        "market_total": 53.5,
-        "event_id": "6a08fbc3f2fce16533f36dccc4dce347",
-        "kickoff": "2026-11-27T20:30:00Z",
-        "matchup": "Florida Gators @ Florida State Seminoles",
-        "home_team": "Florida State Seminoles",
-        "away_team": "Florida Gators",
-        "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/52.png",
-        "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
-        "neutral_site": false,
-        "projected_spread": 1.6,
-        "projected_total": 56.4,
-        "home_short": "Florida State",
-        "away_short": "Florida",
-        "incoherent": false,
-        "candidates": [
-          {
-            "market": "spread",
-            "period": "full",
-            "side": "Florida State",
-            "market_line": 6.5,
-            "bet_line": 6.5,
-            "price": -110,
-            "model_number": 1.6,
-            "edge_points": -4.9,
-            "edge_sigma": -1.32,
-            "floor_confidence": 5.5
-          },
-          {
-            "market": "total",
-            "period": "full",
-            "side": "Over",
-            "market_line": 53.5,
-            "bet_line": 53.5,
-            "price": -115,
-            "model_number": 56.4,
-            "edge_points": 2.9,
-            "edge_sigma": 0.56,
-            "floor_confidence": 4.3
-          }
-        ],
-        "movement": {}
-      },
-      {
-        "market_spread": -2.5,
-        "market_total": 50.5,
-        "event_id": "e82b8ac931ff74f03744aa4ae6072a51",
-        "kickoff": "2026-11-28T19:00:00Z",
-        "matchup": "UCF Knights @ Colorado Buffaloes",
-        "home_team": "Colorado Buffaloes",
-        "away_team": "UCF Knights",
-        "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/38.png",
-        "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2116.png",
-        "neutral_site": false,
-        "projected_spread": 2.4,
-        "projected_total": 49.5,
-        "home_short": "Colorado",
-        "away_short": "UCF",
-        "incoherent": false,
-        "candidates": [
-          {
-            "market": "spread",
-            "period": "full",
-            "side": "UCF",
-            "market_line": -2.5,
-            "bet_line": 2.5,
-            "price": -110,
-            "model_number": 2.4,
-            "edge_points": 4.9,
-            "edge_sigma": 1.32,
-            "floor_confidence": 5.5
-          }
-        ],
-        "movement": {}
-      },
-      {
-        "market_spread": -2.5,
-        "market_total": 50.5,
-        "event_id": "591a88cc16d9c5830bef16d7f522bc8a",
-        "kickoff": "2026-11-28T17:30:00Z",
-        "matchup": "Illinois Fighting Illini @ Northwestern Wildcats",
-        "home_team": "Northwestern Wildcats",
-        "away_team": "Illinois Fighting Illini",
-        "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/77.png",
-        "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/356.png",
-        "neutral_site": false,
-        "projected_spread": -7.1,
-        "projected_total": 50.3,
-        "home_short": "Northwestern",
-        "away_short": "Illinois",
-        "incoherent": false,
-        "candidates": [
-          {
-            "market": "spread",
-            "period": "full",
-            "side": "Northwestern",
-            "market_line": -2.5,
-            "bet_line": -2.5,
-            "price": -122,
-            "model_number": -7.1,
-            "edge_points": -4.6,
-            "edge_sigma": -1.23,
-            "floor_confidence": 5.3
-          }
-        ],
-        "movement": {
-          "spread": {
-            "from": -3.5,
-            "to": -2.5
-          },
-          "total": {
-            "from": 47.5,
-            "to": 50.5
-          }
-        }
-      },
-      {
-        "market_spread": -6.5,
-        "market_total": 43.5,
-        "event_id": "20a5e90b65e1fec4a7be4a08260234a4",
-        "kickoff": "2026-11-28T20:30:00Z",
-        "matchup": "Tulane Green Wave @ South Florida Bulls",
-        "home_team": "South Florida Bulls",
-        "away_team": "Tulane Green Wave",
-        "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/58.png",
-        "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2655.png",
-        "neutral_site": false,
-        "projected_spread": -11.0,
-        "projected_total": 45.8,
-        "home_short": "South Florida",
-        "away_short": "Tulane",
-        "incoherent": false,
-        "candidates": [
-          {
-            "market": "spread",
-            "period": "full",
-            "side": "South Florida",
-            "market_line": -6.5,
-            "bet_line": -6.5,
-            "price": -110,
-            "model_number": -11.0,
-            "edge_points": -4.5,
-            "edge_sigma": -1.21,
-            "floor_confidence": 5.3
-          },
-          {
-            "market": "total",
-            "period": "full",
-            "side": "Over",
-            "market_line": 43.5,
-            "bet_line": 43.5,
-            "price": -110,
-            "model_number": 45.8,
-            "edge_points": 2.3,
-            "edge_sigma": 0.44,
-            "floor_confidence": 4.2
-          }
-        ],
-        "movement": {}
-      },
-      {
-        "market_spread": -8.5,
-        "market_total": 54.5,
-        "event_id": "f825e4c4d512e1c0a6db6ac7d8bc0326",
-        "kickoff": "2026-11-29T02:00:00Z",
-        "matchup": "Arizona State Sun Devils @ Arizona Wildcats",
-        "home_team": "Arizona Wildcats",
-        "away_team": "Arizona State Sun Devils",
-        "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/12.png",
-        "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/9.png",
-        "neutral_site": false,
-        "projected_spread": -13.1,
-        "projected_total": 54.6,
-        "home_short": "Arizona",
-        "away_short": "Arizona State",
-        "incoherent": false,
-        "candidates": [
-          {
-            "market": "spread",
-            "period": "full",
-            "side": "Arizona",
-            "market_line": -8.5,
-            "bet_line": -8.5,
-            "price": -105,
-            "model_number": -13.1,
-            "edge_points": -4.6,
-            "edge_sigma": -1.23,
-            "floor_confidence": 5.3
-          }
-        ],
-        "movement": {}
-      },
-      {
-        "market_spread": -24.5,
-        "market_total": 66.5,
-        "event_id": "bee4ea7a231be77b1ee52ddf3755592f",
-        "kickoff": "2026-11-28T02:00:00Z",
-        "matchup": "West Virginia Mountaineers @ Utah Utes",
-        "home_team": "Utah Utes",
-        "away_team": "West Virginia Mountaineers",
-        "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/254.png",
-        "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/277.png",
-        "neutral_site": false,
-        "projected_spread": -24.2,
-        "projected_total": 72.2,
-        "home_short": "Utah",
-        "away_short": "West Virginia",
-        "incoherent": false,
-        "candidates": [
-          {
-            "market": "total",
-            "period": "full",
-            "side": "Over",
-            "market_line": 66.5,
-            "bet_line": 66.5,
-            "price": -114,
-            "model_number": 72.2,
-            "edge_points": 5.7,
-            "edge_sigma": 1.1,
-            "floor_confidence": 5.2
-          }
-        ],
-        "movement": {}
-      },
-      {
-        "market_spread": -5.5,
-        "market_total": 50.5,
-        "event_id": "a89bafbbfbc300c0005e20bfb7acfb90",
-        "kickoff": "2026-11-28T18:00:00Z",
-        "matchup": "Southern Mississippi Golden Eagles @ Old Dominion Monarchs",
-        "home_team": "Old Dominion Monarchs",
-        "away_team": "Southern Mississippi Golden Eagles",
-        "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/295.png",
-        "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2572.png",
-        "neutral_site": false,
-        "projected_spread": -4.4,
-        "projected_total": 44.8,
-        "home_short": "Old Dominion",
-        "away_short": "Southern Miss",
-        "incoherent": false,
-        "candidates": [
-          {
-            "market": "total",
-            "period": "full",
-            "side": "Under",
-            "market_line": 50.5,
-            "bet_line": 50.5,
-            "price": -106,
-            "model_number": 44.8,
-            "edge_points": -5.7,
-            "edge_sigma": -1.1,
-            "floor_confidence": 5.2
-          }
-        ],
-        "movement": {}
-      },
-      {
-        "market_spread": 21.5,
-        "market_total": 76.5,
-        "event_id": "fc256824e407a09580ec73661749dc2e",
-        "kickoff": "2026-11-28T23:00:00Z",
-        "matchup": "Boise State Broncos @ Colorado State Rams",
-        "home_team": "Colorado State Rams",
-        "away_team": "Boise State Broncos",
-        "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/36.png",
-        "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/68.png",
-        "neutral_site": false,
-        "projected_spread": 22.8,
-        "projected_total": 82.5,
-        "home_short": "Colorado State",
-        "away_short": "Boise State",
-        "incoherent": false,
-        "candidates": [
-          {
-            "market": "total",
-            "period": "full",
-            "side": "Over",
-            "market_line": 76.5,
-            "bet_line": 76.5,
-            "price": -115,
-            "model_number": 82.5,
-            "edge_points": 6.0,
-            "edge_sigma": 1.16,
-            "floor_confidence": 5.2
-          }
-        ],
-        "movement": {}
-      },
-      {
-        "market_spread": -14.5,
+        "market_spread": 7.5,
         "market_total": 49.5,
-        "event_id": "5f74ef6944e660a91381ecf388633c69",
-        "kickoff": "2026-11-29T00:30:00Z",
-        "matchup": "Auburn Tigers @ Alabama Crimson Tide",
-        "home_team": "Alabama Crimson Tide",
-        "away_team": "Auburn Tigers",
-        "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/333.png",
-        "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2.png",
-        "neutral_site": false,
-        "projected_spread": -17.7,
-        "projected_total": 44.0,
-        "home_short": "Alabama",
-        "away_short": "Auburn",
+        "event_id": "b068208fbe9e48086225135cd7490938",
+        "kickoff": "2026-12-05T17:00:00Z",
+        "matchup": "Toledo Rockets @ Buffalo Bulls",
+        "home_team": "Buffalo Bulls",
+        "away_team": "Toledo Rockets",
+        "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2084.png",
+        "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2649.png",
+        "neutral_site": true,
+        "projected_spread": 9.2,
+        "projected_total": 40.7,
+        "home_short": "Buffalo",
+        "away_short": "Toledo",
         "incoherent": false,
         "candidates": [
           {
@@ -881,7 +73,83 @@
             "market_line": 49.5,
             "bet_line": 49.5,
             "price": -110,
-            "model_number": 44.0,
+            "model_number": 40.7,
+            "edge_points": -8.8,
+            "edge_sigma": -1.7,
+            "floor_confidence": 6.0
+          },
+          {
+            "market": "spread",
+            "period": "full",
+            "side": "Toledo",
+            "market_line": 7.5,
+            "bet_line": -7.5,
+            "price": 100,
+            "model_number": 9.2,
+            "edge_points": 1.7,
+            "edge_sigma": 0.46,
+            "floor_confidence": 4.2
+          }
+        ],
+        "movement": {}
+      },
+      {
+        "market_spread": -6.5,
+        "market_total": 39.5,
+        "event_id": "30ee5ae0bc59c273c7af14e8d87d3e05",
+        "kickoff": "2026-12-05T02:00:00Z",
+        "matchup": "North Dakota State Bison @ New Mexico Lobos",
+        "home_team": "New Mexico Lobos",
+        "away_team": "North Dakota State Bison",
+        "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/167.png",
+        "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2449.png",
+        "neutral_site": false,
+        "projected_spread": -7.6,
+        "projected_total": 31.3,
+        "home_short": "New Mexico",
+        "away_short": "North Dakota State",
+        "incoherent": false,
+        "candidates": [
+          {
+            "market": "total",
+            "period": "full",
+            "side": "Under",
+            "market_line": 39.5,
+            "bet_line": 39.5,
+            "price": -105,
+            "model_number": 31.3,
+            "edge_points": -8.2,
+            "edge_sigma": -1.58,
+            "floor_confidence": 5.9
+          }
+        ],
+        "movement": {}
+      },
+      {
+        "market_spread": -13.5,
+        "market_total": 38.5,
+        "event_id": "95fd102b4a525d900e4ef4991a705bba",
+        "kickoff": "2026-12-06T01:00:00Z",
+        "matchup": "UCLA Bruins @ Indiana Hoosiers",
+        "home_team": "Indiana Hoosiers",
+        "away_team": "UCLA Bruins",
+        "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/84.png",
+        "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png",
+        "neutral_site": false,
+        "projected_spread": -9.8,
+        "projected_total": 33.0,
+        "home_short": "Indiana",
+        "away_short": "UCLA",
+        "incoherent": false,
+        "candidates": [
+          {
+            "market": "total",
+            "period": "full",
+            "side": "Under",
+            "market_line": 38.5,
+            "bet_line": 38.5,
+            "price": -116,
+            "model_number": 33.0,
             "edge_points": -5.5,
             "edge_sigma": -1.06,
             "floor_confidence": 5.1
@@ -889,690 +157,33 @@
           {
             "market": "spread",
             "period": "full",
-            "side": "Alabama",
-            "market_line": -14.5,
-            "bet_line": -14.5,
-            "price": -114,
-            "model_number": -17.7,
-            "edge_points": -3.2,
-            "edge_sigma": -0.86,
-            "floor_confidence": 4.8
-          }
-        ],
-        "movement": {}
-      },
-      {
-        "market_spread": -1.5,
-        "market_total": 58.5,
-        "event_id": "1f0a9e7f76830b196133518ae01bb113",
-        "kickoff": "2026-11-27T17:00:00Z",
-        "matchup": "Tulsa Golden Hurricane @ UTSA Roadrunners",
-        "home_team": "UTSA Roadrunners",
-        "away_team": "Tulsa Golden Hurricane",
-        "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2636.png",
-        "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/202.png",
-        "neutral_site": false,
-        "projected_spread": -1.5,
-        "projected_total": 63.7,
-        "home_short": "UTSA",
-        "away_short": "Tulsa",
-        "incoherent": false,
-        "candidates": [
-          {
-            "market": "total",
-            "period": "full",
-            "side": "Over",
-            "market_line": 58.5,
-            "bet_line": 58.5,
-            "price": 100,
-            "model_number": 63.7,
-            "edge_points": 5.2,
-            "edge_sigma": 1.0,
-            "floor_confidence": 5.0
-          }
-        ],
-        "movement": {}
-      },
-      {
-        "market_spread": -17.5,
-        "market_total": 66.5,
-        "event_id": "a750f21dccb9df459196adc8dcf5ffe4",
-        "kickoff": "2026-11-27T20:30:00Z",
-        "matchup": "Temple Owls @ Memphis Tigers",
-        "home_team": "Memphis Tigers",
-        "away_team": "Temple Owls",
-        "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/235.png",
-        "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/218.png",
-        "neutral_site": false,
-        "projected_spread": -21.3,
-        "projected_total": 67.1,
-        "home_short": "Memphis",
-        "away_short": "Temple",
-        "incoherent": false,
-        "candidates": [
-          {
-            "market": "spread",
-            "period": "full",
-            "side": "Memphis",
-            "market_line": -17.5,
-            "bet_line": -17.5,
-            "price": -112,
-            "model_number": -21.3,
-            "edge_points": -3.8,
-            "edge_sigma": -1.02,
-            "floor_confidence": 5.0
-          }
-        ],
-        "movement": {}
-      },
-      {
-        "market_spread": -6.5,
-        "market_total": 41.5,
-        "event_id": "45d4d87e236a38e2feb11f57820ff03f",
-        "kickoff": "2026-11-27T21:30:00Z",
-        "matchup": "Air Force Falcons @ New Mexico Lobos",
-        "home_team": "New Mexico Lobos",
-        "away_team": "Air Force Falcons",
-        "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/167.png",
-        "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2005.png",
-        "neutral_site": false,
-        "projected_spread": -10.1,
-        "projected_total": 40.8,
-        "home_short": "New Mexico",
-        "away_short": "Air Force",
-        "incoherent": false,
-        "candidates": [
-          {
-            "market": "spread",
-            "period": "full",
-            "side": "New Mexico",
-            "market_line": -6.5,
-            "bet_line": -6.5,
-            "price": -114,
-            "model_number": -10.1,
-            "edge_points": -3.6,
-            "edge_sigma": -0.97,
-            "floor_confidence": 5.0
-          }
-        ],
-        "movement": {}
-      },
-      {
-        "market_spread": -35.5,
-        "market_total": 55.5,
-        "event_id": "483beae9e865229fff02f961536b181e",
-        "kickoff": "2026-11-28T20:30:00Z",
-        "matchup": "Georgia Tech Yellow Jackets @ Georgia Bulldogs",
-        "home_team": "Georgia Bulldogs",
-        "away_team": "Georgia Tech Yellow Jackets",
-        "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/61.png",
-        "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/59.png",
-        "neutral_site": false,
-        "projected_spread": -36.5,
-        "projected_total": 50.4,
-        "home_short": "Georgia",
-        "away_short": "Georgia Tech",
-        "incoherent": false,
-        "candidates": [
-          {
-            "market": "total",
-            "period": "full",
-            "side": "Under",
-            "market_line": 55.5,
-            "bet_line": 55.5,
-            "price": -115,
-            "model_number": 50.4,
-            "edge_points": -5.1,
-            "edge_sigma": -0.98,
-            "floor_confidence": 5.0
-          }
-        ],
-        "movement": {}
-      },
-      {
-        "market_spread": 6.5,
-        "market_total": 52.5,
-        "event_id": "8e7c8bc1e0c6b7514f811010faaec76d",
-        "kickoff": "2026-11-29T02:30:00Z",
-        "matchup": "Texas State Bobcats @ Utah State Aggies",
-        "home_team": "Utah State Aggies",
-        "away_team": "Texas State Bobcats",
-        "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/328.png",
-        "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/326.png",
-        "neutral_site": false,
-        "projected_spread": 10.3,
-        "projected_total": 54.0,
-        "home_short": "Utah State",
-        "away_short": "Texas State",
-        "incoherent": false,
-        "candidates": [
-          {
-            "market": "spread",
-            "period": "full",
-            "side": "Texas State",
-            "market_line": 6.5,
-            "bet_line": -6.5,
-            "price": -120,
-            "model_number": 10.3,
-            "edge_points": 3.8,
-            "edge_sigma": 1.02,
-            "floor_confidence": 5.0
-          },
-          {
-            "market": "total",
-            "period": "full",
-            "side": "Over",
-            "market_line": 52.5,
-            "bet_line": 52.5,
-            "price": -110,
-            "model_number": 54.0,
-            "edge_points": 1.5,
-            "edge_sigma": 0.29,
-            "floor_confidence": 3.9
-          }
-        ],
-        "movement": {}
-      },
-      {
-        "market_spread": -3.5,
-        "market_total": 51.5,
-        "event_id": "f6a2121d820ed6135db2f9ea131c3115",
-        "kickoff": "2026-11-28T20:00:00Z",
-        "matchup": "Virginia Cavaliers @ Virginia Tech Hokies",
-        "home_team": "Virginia Tech Hokies",
-        "away_team": "Virginia Cavaliers",
-        "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/259.png",
-        "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/258.png",
-        "neutral_site": false,
-        "projected_spread": -0.1,
-        "projected_total": 49.2,
-        "home_short": "Virginia Tech",
-        "away_short": "Virginia",
-        "incoherent": false,
-        "candidates": [
-          {
-            "market": "spread",
-            "period": "full",
-            "side": "Virginia",
-            "market_line": -3.5,
-            "bet_line": 3.5,
-            "price": -120,
-            "model_number": -0.1,
-            "edge_points": 3.4,
-            "edge_sigma": 0.91,
-            "floor_confidence": 4.9
-          },
-          {
-            "market": "total",
-            "period": "full",
-            "side": "Under",
-            "market_line": 51.5,
-            "bet_line": 51.5,
-            "price": -114,
-            "model_number": 49.2,
-            "edge_points": -2.3,
-            "edge_sigma": -0.44,
-            "floor_confidence": 4.2
-          }
-        ],
-        "movement": {}
-      },
-      {
-        "market_spread": -14.5,
-        "market_total": 55.5,
-        "event_id": "7677bcc8f40717d8275f5fe3b5f5fb0e",
-        "kickoff": "2026-11-28T20:30:00Z",
-        "matchup": "Cincinnati Bearcats @ BYU Cougars",
-        "home_team": "BYU Cougars",
-        "away_team": "Cincinnati Bearcats",
-        "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/252.png",
-        "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2132.png",
-        "neutral_site": false,
-        "projected_spread": -17.3,
-        "projected_total": 60.3,
-        "home_short": "BYU",
-        "away_short": "Cincinnati",
-        "incoherent": false,
-        "candidates": [
-          {
-            "market": "total",
-            "period": "full",
-            "side": "Over",
-            "market_line": 55.5,
-            "bet_line": 55.5,
-            "price": -115,
-            "model_number": 60.3,
-            "edge_points": 4.8,
-            "edge_sigma": 0.93,
-            "floor_confidence": 4.9
-          },
-          {
-            "market": "spread",
-            "period": "full",
-            "side": "BYU",
-            "market_line": -14.5,
-            "bet_line": -14.5,
-            "price": -115,
-            "model_number": -17.3,
-            "edge_points": -2.8,
-            "edge_sigma": -0.75,
-            "floor_confidence": 4.6
-          }
-        ],
-        "movement": {}
-      },
-      {
-        "market_spread": 3.5,
-        "market_total": 50.5,
-        "event_id": "c074c1d28d172e0eb521dbb9d530462f",
-        "kickoff": "2026-11-28T17:00:00Z",
-        "matchup": "Central Michigan Chippewas @ Ball State Cardinals",
-        "home_team": "Ball State Cardinals",
-        "away_team": "Central Michigan Chippewas",
-        "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2050.png",
-        "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2117.png",
-        "neutral_site": false,
-        "projected_spread": 5.9,
-        "projected_total": 46.1,
-        "home_short": "Ball State",
-        "away_short": "Central Michigan",
-        "incoherent": false,
-        "candidates": [
-          {
-            "market": "total",
-            "period": "full",
-            "side": "Under",
-            "market_line": 50.5,
-            "bet_line": 50.5,
-            "price": -108,
-            "model_number": 46.1,
-            "edge_points": -4.4,
-            "edge_sigma": -0.85,
-            "floor_confidence": 4.8
-          },
-          {
-            "market": "spread",
-            "period": "full",
-            "side": "Central Michigan",
-            "market_line": 3.5,
-            "bet_line": -3.5,
-            "price": -115,
-            "model_number": 5.9,
-            "edge_points": 2.4,
-            "edge_sigma": 0.64,
-            "floor_confidence": 4.5
-          }
-        ],
-        "movement": {}
-      },
-      {
-        "market_spread": -5.5,
-        "market_total": 53.5,
-        "event_id": "a35f041e96e693eba5737ef05a57c4db",
-        "kickoff": "2026-11-28T17:00:00Z",
-        "matchup": "NC State Wolfpack @ North Carolina Tar Heels",
-        "home_team": "North Carolina Tar Heels",
-        "away_team": "NC State Wolfpack",
-        "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/153.png",
-        "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/152.png",
-        "neutral_site": false,
-        "projected_spread": -8.5,
-        "projected_total": 57.4,
-        "home_short": "North Carolina",
-        "away_short": "NC State",
-        "incoherent": false,
-        "candidates": [
-          {
-            "market": "spread",
-            "period": "full",
-            "side": "North Carolina",
-            "market_line": -5.5,
-            "bet_line": -5.5,
-            "price": -108,
-            "model_number": -8.5,
-            "edge_points": -3.0,
-            "edge_sigma": -0.81,
-            "floor_confidence": 4.7
-          },
-          {
-            "market": "total",
-            "period": "full",
-            "side": "Over",
-            "market_line": 53.5,
-            "bet_line": 53.5,
-            "price": -115,
-            "model_number": 57.4,
-            "edge_points": 3.9,
-            "edge_sigma": 0.75,
-            "floor_confidence": 4.6
-          }
-        ],
-        "movement": {}
-      },
-      {
-        "market_spread": -3.5,
-        "market_total": 46.5,
-        "event_id": "5f57756fa0d07d889a7a6727b6f5da2d",
-        "kickoff": "2026-11-28T20:00:00Z",
-        "matchup": "Troy Trojans @ Arkansas State Red Wolves",
-        "home_team": "Arkansas State Red Wolves",
-        "away_team": "Troy Trojans",
-        "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2032.png",
-        "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2653.png",
-        "neutral_site": false,
-        "projected_spread": -6.5,
-        "projected_total": 48.0,
-        "home_short": "Arkansas State",
-        "away_short": "Troy",
-        "incoherent": false,
-        "candidates": [
-          {
-            "market": "spread",
-            "period": "full",
-            "side": "Arkansas State",
-            "market_line": -3.5,
-            "bet_line": -3.5,
-            "price": -110,
-            "model_number": -6.5,
-            "edge_points": -3.0,
-            "edge_sigma": -0.81,
-            "floor_confidence": 4.7
-          },
-          {
-            "market": "total",
-            "period": "full",
-            "side": "Over",
-            "market_line": 46.5,
-            "bet_line": 46.5,
-            "price": -110,
-            "model_number": 48.0,
-            "edge_points": 1.5,
-            "edge_sigma": 0.29,
-            "floor_confidence": 3.9
-          }
-        ],
-        "movement": {}
-      },
-      {
-        "market_spread": 7.5,
-        "market_total": 49.5,
-        "event_id": "a57feac04a5d9404de66cd40c004fa51",
-        "kickoff": "2026-11-28T20:30:00Z",
-        "matchup": "Penn State Nittany Lions @ Maryland Terrapins",
-        "home_team": "Maryland Terrapins",
-        "away_team": "Penn State Nittany Lions",
-        "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/120.png",
-        "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/213.png",
-        "neutral_site": false,
-        "projected_spread": 10.5,
-        "projected_total": 48.3,
-        "home_short": "Maryland",
-        "away_short": "Penn State",
-        "incoherent": false,
-        "candidates": [
-          {
-            "market": "spread",
-            "period": "full",
-            "side": "Penn State",
-            "market_line": 7.5,
-            "bet_line": -7.5,
+            "side": "UCLA",
+            "market_line": -13.5,
+            "bet_line": 13.5,
             "price": -104,
-            "model_number": 10.5,
-            "edge_points": 3.0,
-            "edge_sigma": 0.81,
-            "floor_confidence": 4.7
+            "model_number": -9.8,
+            "edge_points": 3.7,
+            "edge_sigma": 0.99,
+            "floor_confidence": 5.0
           }
         ],
         "movement": {}
       },
       {
-        "market_spread": -23.5,
-        "market_total": 52.5,
-        "event_id": "7f3768e75aa0ea31e6a30cff6cf631be",
-        "kickoff": "2026-11-29T00:00:00Z",
-        "matchup": "Purdue Boilermakers @ Indiana Hoosiers",
-        "home_team": "Indiana Hoosiers",
-        "away_team": "Purdue Boilermakers",
-        "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/84.png",
-        "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2509.png",
-        "neutral_site": false,
-        "projected_spread": -25.8,
-        "projected_total": 48.6,
-        "home_short": "Indiana",
-        "away_short": "Purdue",
-        "incoherent": false,
-        "candidates": [
-          {
-            "market": "total",
-            "period": "full",
-            "side": "Under",
-            "market_line": 52.5,
-            "bet_line": 52.5,
-            "price": -108,
-            "model_number": 48.6,
-            "edge_points": -3.9,
-            "edge_sigma": -0.75,
-            "floor_confidence": 4.6
-          },
-          {
-            "market": "spread",
-            "period": "full",
-            "side": "Indiana",
-            "market_line": -23.5,
-            "bet_line": -23.5,
-            "price": -106,
-            "model_number": -25.8,
-            "edge_points": -2.3,
-            "edge_sigma": -0.62,
-            "floor_confidence": 4.4
-          }
-        ],
-        "movement": {}
-      },
-      {
-        "market_spread": -15.5,
-        "market_total": 46.5,
-        "event_id": "b39108d2cfcd62d29954aee80bbf7b51",
-        "kickoff": "2026-11-27T01:00:00Z",
-        "matchup": "TCU Horned Frogs @ Texas Tech Red Raiders",
-        "home_team": "Texas Tech Red Raiders",
-        "away_team": "TCU Horned Frogs",
-        "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2641.png",
-        "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2628.png",
-        "neutral_site": false,
-        "projected_spread": -13.0,
-        "projected_total": 46.5,
-        "home_short": "Texas Tech",
-        "away_short": "TCU",
-        "incoherent": false,
-        "candidates": [
-          {
-            "market": "spread",
-            "period": "full",
-            "side": "TCU",
-            "market_line": -15.5,
-            "bet_line": 15.5,
-            "price": -110,
-            "model_number": -13.0,
-            "edge_points": 2.5,
-            "edge_sigma": 0.67,
-            "floor_confidence": 4.5
-          }
-        ],
-        "movement": {}
-      },
-      {
-        "market_spread": 25.5,
-        "market_total": 52.5,
-        "event_id": "c58a68d46da0d0748169156702f9b4d5",
-        "kickoff": "2026-11-28T17:00:00Z",
-        "matchup": "Notre Dame Fighting Irish @ Syracuse Orange",
-        "home_team": "Syracuse Orange",
-        "away_team": "Notre Dame Fighting Irish",
-        "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/183.png",
-        "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/87.png",
-        "neutral_site": false,
-        "projected_spread": 24.2,
-        "projected_total": 55.8,
-        "home_short": "Syracuse",
-        "away_short": "Notre Dame",
-        "incoherent": false,
-        "candidates": [
-          {
-            "market": "total",
-            "period": "full",
-            "side": "Over",
-            "market_line": 52.5,
-            "bet_line": 52.5,
-            "price": -110,
-            "model_number": 55.8,
-            "edge_points": 3.3,
-            "edge_sigma": 0.64,
-            "floor_confidence": 4.5
-          }
-        ],
-        "movement": {}
-      },
-      {
-        "market_spread": -14.5,
-        "market_total": 55.5,
-        "event_id": "4a15b4432ef52d1717887e5badfdc0e3",
-        "kickoff": "2026-11-28T20:30:00Z",
-        "matchup": "Duke Blue Devils @ Wake Forest Demon Deacons",
-        "home_team": "Wake Forest Demon Deacons",
-        "away_team": "Duke Blue Devils",
-        "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/154.png",
-        "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/150.png",
-        "neutral_site": false,
-        "projected_spread": -12.0,
-        "projected_total": 53.3,
-        "home_short": "Wake Forest",
-        "away_short": "Duke",
-        "incoherent": false,
-        "candidates": [
-          {
-            "market": "spread",
-            "period": "full",
-            "side": "Duke",
-            "market_line": -14.5,
-            "bet_line": 14.5,
-            "price": -112,
-            "model_number": -12.0,
-            "edge_points": 2.5,
-            "edge_sigma": 0.67,
-            "floor_confidence": 4.5
-          },
-          {
-            "market": "total",
-            "period": "full",
-            "side": "Under",
-            "market_line": 55.5,
-            "bet_line": 55.5,
-            "price": -112,
-            "model_number": 53.3,
-            "edge_points": -2.2,
-            "edge_sigma": -0.42,
-            "floor_confidence": 4.1
-          }
-        ],
-        "movement": {
-          "spread": {
-            "from": -13.5,
-            "to": -14.5
-          }
-        }
-      },
-      {
-        "market_spread": -2.5,
-        "market_total": 54.5,
-        "event_id": "2c9b4d03409441b9f41fed25a4801d2b",
-        "kickoff": "2026-11-28T17:00:00Z",
-        "matchup": "Louisiana Tech Bulldogs @ Georgia Southern Eagles",
-        "home_team": "Georgia Southern Eagles",
-        "away_team": "Louisiana Tech Bulldogs",
-        "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/290.png",
-        "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2348.png",
-        "neutral_site": false,
-        "projected_spread": -0.3,
-        "projected_total": 51.6,
-        "home_short": "Georgia Southern",
-        "away_short": "Louisiana Tech",
-        "incoherent": false,
-        "candidates": [
-          {
-            "market": "spread",
-            "period": "full",
-            "side": "Louisiana Tech",
-            "market_line": -2.5,
-            "bet_line": 2.5,
-            "price": -110,
-            "model_number": -0.3,
-            "edge_points": 2.2,
-            "edge_sigma": 0.59,
-            "floor_confidence": 4.4
-          },
-          {
-            "market": "total",
-            "period": "full",
-            "side": "Under",
-            "market_line": 54.5,
-            "bet_line": 54.5,
-            "price": -112,
-            "model_number": 51.6,
-            "edge_points": -2.9,
-            "edge_sigma": -0.56,
-            "floor_confidence": 4.3
-          }
-        ],
-        "movement": {}
-      },
-      {
-        "market_spread": -2.5,
-        "market_total": 46.5,
-        "event_id": "6f8b860fa7f8ce3ef4dd841450840e5f",
-        "kickoff": "2026-11-28T23:30:00Z",
-        "matchup": "San Diego State Aztecs @ Washington State Cougars",
-        "home_team": "Washington State Cougars",
+        "market_spread": -16.5,
+        "market_total": 57.5,
+        "event_id": "a91ec7ebf1a48ebc073c185bcc4feff5",
+        "kickoff": "2026-12-05T01:00:00Z",
+        "matchup": "San Diego State Aztecs @ Boise State Broncos",
+        "home_team": "Boise State Broncos",
         "away_team": "San Diego State Aztecs",
-        "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/265.png",
+        "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/68.png",
         "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/21.png",
         "neutral_site": false,
-        "projected_spread": -0.3,
-        "projected_total": 46.9,
-        "home_short": "Washington State",
+        "projected_spread": -19.6,
+        "projected_total": 62.6,
+        "home_short": "Boise State",
         "away_short": "San Diego State",
-        "incoherent": false,
-        "candidates": [
-          {
-            "market": "spread",
-            "period": "full",
-            "side": "San Diego State",
-            "market_line": -2.5,
-            "bet_line": 2.5,
-            "price": -104,
-            "model_number": -0.3,
-            "edge_points": 2.2,
-            "edge_sigma": 0.59,
-            "floor_confidence": 4.4
-          }
-        ],
-        "movement": {}
-      },
-      {
-        "market_spread": -2.5,
-        "market_total": 57.5,
-        "event_id": "59c0c40d83de9865c9f8da6344349353",
-        "kickoff": "2026-11-29T03:00:00Z",
-        "matchup": "Oregon State Beavers @ Fresno State Bulldogs",
-        "home_team": "Fresno State Bulldogs",
-        "away_team": "Oregon State Beavers",
-        "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/278.png",
-        "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/204.png",
-        "neutral_site": false,
-        "projected_spread": -1.6,
-        "projected_total": 60.5,
-        "home_short": "Fresno State",
-        "away_short": "Oregon State",
         "incoherent": false,
         "candidates": [
           {
@@ -1581,93 +192,82 @@
             "side": "Over",
             "market_line": 57.5,
             "bet_line": 57.5,
-            "price": -110,
-            "model_number": 60.5,
-            "edge_points": 3.0,
-            "edge_sigma": 0.58,
-            "floor_confidence": 4.4
-          }
-        ],
-        "movement": {}
-      },
-      {
-        "market_spread": -16.5,
-        "market_total": 54.5,
-        "event_id": "7ce20f289047e13b13c4a6517b10a4c2",
-        "kickoff": "2026-11-28T19:00:00Z",
-        "matchup": "Coastal Carolina Chanticleers @ James Madison Dukes",
-        "home_team": "James Madison Dukes",
-        "away_team": "Coastal Carolina Chanticleers",
-        "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/256.png",
-        "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/324.png",
-        "neutral_site": false,
-        "projected_spread": -18.4,
-        "projected_total": 54.6,
-        "home_short": "James Madison",
-        "away_short": "Coastal Carolina",
-        "incoherent": false,
-        "candidates": [
+            "price": -115,
+            "model_number": 62.6,
+            "edge_points": 5.1,
+            "edge_sigma": 0.98,
+            "floor_confidence": 5.0
+          },
           {
             "market": "spread",
             "period": "full",
-            "side": "James Madison",
+            "side": "Boise State",
             "market_line": -16.5,
             "bet_line": -16.5,
-            "price": -120,
-            "model_number": -18.4,
-            "edge_points": -1.9,
-            "edge_sigma": -0.51,
-            "floor_confidence": 4.3
+            "price": -105,
+            "model_number": -19.6,
+            "edge_points": -3.1,
+            "edge_sigma": -0.83,
+            "floor_confidence": 4.7
           }
         ],
-        "movement": {}
+        "movement": {
+          "spread": {
+            "from": -15.5,
+            "to": -16.5
+          },
+          "total": {
+            "from": 58.5,
+            "to": 57.5
+          }
+        }
       },
       {
-        "market_spread": -6.5,
-        "market_total": 64.5,
-        "event_id": "2e180a350fe1c67db1b12cf36a1c1324",
-        "kickoff": "2026-11-28T23:15:00Z",
-        "matchup": "Kansas Jayhawks @ Oklahoma State Cowboys",
-        "home_team": "Oklahoma State Cowboys",
-        "away_team": "Kansas Jayhawks",
-        "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/197.png",
-        "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2305.png",
+        "market_spread": -2.5,
+        "market_total": 52.5,
+        "event_id": "948338a4774b4264af4f2c4b4d603099",
+        "kickoff": "2026-12-05T00:00:00Z",
+        "matchup": "Louisiana Tech Bulldogs @ Georgia Southern Eagles",
+        "home_team": "Georgia Southern Eagles",
+        "away_team": "Louisiana Tech Bulldogs",
+        "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/290.png",
+        "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2348.png",
         "neutral_site": false,
-        "projected_spread": -8.5,
-        "projected_total": 65.2,
-        "home_short": "Oklahoma State",
-        "away_short": "Kansas",
+        "projected_spread": -5.8,
+        "projected_total": 51.6,
+        "home_short": "Georgia Southern",
+        "away_short": "Louisiana Tech",
         "incoherent": false,
         "candidates": [
           {
             "market": "spread",
             "period": "full",
-            "side": "Oklahoma State",
-            "market_line": -6.5,
-            "bet_line": -6.5,
-            "price": -108,
-            "model_number": -8.5,
-            "edge_points": -2.0,
-            "edge_sigma": -0.54,
-            "floor_confidence": 4.3
+            "side": "Georgia Southern",
+            "market_line": -2.5,
+            "bet_line": -2.5,
+            "price": -122,
+            "model_number": -5.8,
+            "edge_points": -3.3,
+            "edge_sigma": -0.89,
+            "floor_confidence": 4.8
           }
         ],
         "movement": {}
       },
       {
-        "market_spread": 11.5,
-        "market_total": 40.5,
-        "event_id": "4c69ecf41bb2d36dfeedeae23acc5b86",
-        "kickoff": "2026-11-28T00:30:00Z",
-        "matchup": "Texas Longhorns @ Texas A&M Aggies",
-        "home_team": "Texas A&M Aggies",
+        "market_spread": -9.5,
+        "market_total": 44.5,
+        "event_id": "10779f897a0eba5e7c3d5805ba179cdf",
+        "kickoff": "2026-12-05T21:00:00Z",
+        "matchup": "Texas Longhorns @ Georgia Bulldogs",
+        "home_team": "Georgia Bulldogs",
         "away_team": "Texas Longhorns",
-        "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/245.png",
+        "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/61.png",
         "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
-        "neutral_site": false,
-        "projected_spread": 13.0,
-        "projected_total": 38.2,
-        "home_short": "Texas A&M",
+        "neutral_site": true,
+        "projected_spread": -8.1,
+        "projected_total": 40.1,
+        "home_short": "Georgia",
         "away_short": "Texas",
         "incoherent": false,
         "candidates": [
@@ -1675,231 +275,324 @@
             "market": "total",
             "period": "full",
             "side": "Under",
-            "market_line": 40.5,
-            "bet_line": 40.5,
+            "market_line": 44.5,
+            "bet_line": 44.5,
             "price": -110,
-            "model_number": 38.2,
-            "edge_points": -2.3,
-            "edge_sigma": -0.44,
-            "floor_confidence": 4.2
-          },
-          {
-            "market": "spread",
-            "period": "full",
-            "side": "Texas",
-            "market_line": 11.5,
-            "bet_line": -11.5,
-            "price": -110,
-            "model_number": 13.0,
-            "edge_points": 1.5,
-            "edge_sigma": 0.4,
-            "floor_confidence": 4.1
+            "model_number": 40.1,
+            "edge_points": -4.4,
+            "edge_sigma": -0.85,
+            "floor_confidence": 4.8
           }
         ],
         "movement": {}
       },
       {
-        "market_spread": -5.5,
-        "market_total": 55.5,
-        "event_id": "3ed1c65f3b2b8392d0ca7c806c559898",
-        "kickoff": "2026-11-29T02:30:00Z",
-        "matchup": "Baylor Bears @ Houston Cougars",
-        "home_team": "Houston Cougars",
-        "away_team": "Baylor Bears",
-        "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/248.png",
-        "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/239.png",
-        "neutral_site": false,
-        "projected_spread": -3.7,
-        "projected_total": 56.0,
-        "home_short": "Houston",
-        "away_short": "Baylor",
-        "incoherent": false,
-        "candidates": [
-          {
-            "market": "spread",
-            "period": "full",
-            "side": "Baylor",
-            "market_line": -5.5,
-            "bet_line": 5.5,
-            "price": -115,
-            "model_number": -3.7,
-            "edge_points": 1.8,
-            "edge_sigma": 0.48,
-            "floor_confidence": 4.2
-          }
-        ],
-        "movement": {}
-      },
-      {
-        "market_spread": 3.5,
-        "market_total": 53.5,
-        "event_id": "1dc37c1023af4b0f098c76640445ae2e",
-        "kickoff": "2026-11-28T18:00:00Z",
-        "matchup": "Kennesaw State Owls @ Western Kentucky Hilltoppers",
-        "home_team": "Western Kentucky Hilltoppers",
-        "away_team": "Kennesaw State Owls",
-        "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/98.png",
-        "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/338.png",
-        "neutral_site": false,
-        "projected_spread": 2.0,
-        "projected_total": 51.8,
-        "home_short": "Western Kentucky",
-        "away_short": "Kennesaw State",
-        "incoherent": false,
-        "candidates": [
-          {
-            "market": "spread",
-            "period": "full",
-            "side": "Western Kentucky",
-            "market_line": 3.5,
-            "bet_line": 3.5,
-            "price": -116,
-            "model_number": 2.0,
-            "edge_points": -1.5,
-            "edge_sigma": -0.4,
-            "floor_confidence": 4.1
-          },
-          {
-            "market": "total",
-            "period": "full",
-            "side": "Under",
-            "market_line": 53.5,
-            "bet_line": 53.5,
-            "price": -105,
-            "model_number": 51.8,
-            "edge_points": -1.7,
-            "edge_sigma": -0.33,
-            "floor_confidence": 4.0
-          }
-        ],
-        "movement": {}
-      },
-      {
-        "market_spread": 3.5,
-        "market_total": 47.5,
-        "event_id": "0ebe196ce469f86aba61ded8de5fe9a8",
-        "kickoff": "2026-11-28T21:15:00Z",
-        "matchup": "Michigan State Spartans @ Rutgers Scarlet Knights",
-        "home_team": "Rutgers Scarlet Knights",
-        "away_team": "Michigan State Spartans",
-        "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/164.png",
-        "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/127.png",
-        "neutral_site": false,
-        "projected_spread": 4.7,
-        "projected_total": 49.3,
-        "home_short": "Rutgers",
-        "away_short": "Michigan State",
+        "market_spread": -3.5,
+        "market_total": 58.5,
+        "event_id": "7343d0c535f8836e761813fdfa88c9f1",
+        "kickoff": "2026-12-05T17:00:00Z",
+        "matchup": "Wake Forest Demon Deacons @ Miami Hurricanes",
+        "home_team": "Miami Hurricanes",
+        "away_team": "Wake Forest Demon Deacons",
+        "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
+        "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/154.png",
+        "neutral_site": true,
+        "projected_spread": -1.4,
+        "projected_total": 61.7,
+        "home_short": "Miami",
+        "away_short": "Wake Forest",
         "incoherent": false,
         "candidates": [
           {
             "market": "total",
             "period": "full",
             "side": "Over",
-            "market_line": 47.5,
-            "bet_line": 47.5,
+            "market_line": 58.5,
+            "bet_line": 58.5,
             "price": -105,
-            "model_number": 49.3,
-            "edge_points": 1.8,
-            "edge_sigma": 0.35,
-            "floor_confidence": 4.0
+            "model_number": 61.7,
+            "edge_points": 3.2,
+            "edge_sigma": 0.62,
+            "floor_confidence": 4.4
+          },
+          {
+            "market": "spread",
+            "period": "full",
+            "side": "Wake Forest",
+            "market_line": -3.5,
+            "bet_line": 3.5,
+            "price": -114,
+            "model_number": -1.4,
+            "edge_points": 2.1,
+            "edge_sigma": 0.56,
+            "floor_confidence": 4.3
+          }
+        ],
+        "movement": {
+          "spread": {
+            "from": -2.5,
+            "to": -3.5
+          },
+          "total": {
+            "from": 57.5,
+            "to": 58.5
+          }
+        }
+      },
+      {
+        "market_spread": -12.5,
+        "market_total": 51.5,
+        "event_id": "b1917ee07022b77bfd3b3d8be9123f28",
+        "kickoff": "2026-12-04T23:00:00Z",
+        "matchup": "Jacksonville State Gamecocks @ Liberty Flames",
+        "home_team": "Liberty Flames",
+        "away_team": "Jacksonville State Gamecocks",
+        "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2335.png",
+        "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/55.png",
+        "neutral_site": false,
+        "projected_spread": -14.5,
+        "projected_total": 50.5,
+        "home_short": "Liberty",
+        "away_short": "Jacksonville State",
+        "incoherent": false,
+        "candidates": [
+          {
+            "market": "spread",
+            "period": "full",
+            "side": "Liberty",
+            "market_line": -12.5,
+            "bet_line": -12.5,
+            "price": -112,
+            "model_number": -14.5,
+            "edge_points": -2.0,
+            "edge_sigma": -0.54,
+            "floor_confidence": 4.3
           }
         ],
         "movement": {}
       }
     ],
-    "fetched_at": "2026-11-25T23:50:20+00:00",
-    "age_hours": 77.8,
-    "stale": true,
+    "fetched_at": "2026-11-30T20:33:17+00:00",
+    "age_hours": 0.0,
+    "stale": false,
     "mismatched": false,
-    "held": [
-      {
-        "matchup": "Mississippi State Bulldogs @ Ole Miss Rebels",
-        "kickoff": "2026-11-27T17:00:00Z",
-        "why": "incoherent"
-      },
-      {
-        "matchup": "Appalachian State Mountaineers @ South Alabama Jaguars",
-        "kickoff": "2026-11-27T20:00:00Z",
-        "why": "incoherent"
-      },
-      {
-        "matchup": "North Dakota State Bison @ San Jose State Spartans",
-        "kickoff": "2026-11-27T20:30:00Z",
-        "why": "incoherent"
-      },
-      {
-        "matchup": "Navy Midshipmen @ Charlotte 49ers",
-        "kickoff": "2026-11-28T17:00:00Z",
-        "why": "incoherent"
-      },
-      {
-        "matchup": "LSU Tigers @ Arkansas Razorbacks",
-        "kickoff": "2026-11-28T17:45:00Z",
-        "why": "incoherent"
-      },
-      {
-        "matchup": "Marshall Thundering Herd @ UL Monroe Warhawks",
-        "kickoff": "2026-11-28T18:00:00Z",
-        "why": "incoherent"
-      },
-      {
-        "matchup": "Louisiana Ragin Cajuns @ Georgia State Panthers",
-        "kickoff": "2026-11-28T19:00:00Z",
-        "why": "incoherent"
-      },
-      {
-        "matchup": "Kansas State Wildcats @ Iowa State Cyclones",
-        "kickoff": "2026-11-28T19:00:00Z",
-        "why": "incoherent"
-      },
-      {
-        "matchup": "Liberty Flames @ Missouri State Bears",
-        "kickoff": "2026-11-28T19:00:00Z",
-        "why": "incoherent"
-      },
-      {
-        "matchup": "South Carolina Gamecocks @ Clemson Tigers",
-        "kickoff": "2026-11-28T20:00:00Z",
-        "why": "incoherent"
-      },
-      {
-        "matchup": "UMass Minutemen @ Bowling Green Falcons",
-        "kickoff": "2026-11-28T20:30:00Z",
-        "why": "incoherent"
-      },
-      {
-        "matchup": "Jacksonville State Gamecocks @ Delaware Blue Hens",
-        "kickoff": "2026-11-28T20:30:00Z",
-        "why": "incoherent"
-      },
-      {
-        "matchup": "UTEP Miners @ Northern Illinois Huskies",
-        "kickoff": "2026-11-28T20:30:00Z",
-        "why": "incoherent"
-      },
-      {
-        "matchup": "SMU Mustangs @ Stanford Cardinal",
-        "kickoff": "2026-11-28T20:30:00Z",
-        "why": "incoherent"
-      },
-      {
-        "matchup": "Tennessee Volunteers @ Vanderbilt Commodores",
-        "kickoff": "2026-11-29T00:00:00Z",
-        "why": "incoherent"
-      },
-      {
-        "matchup": "Pittsburgh Panthers @ California Golden Bears",
-        "kickoff": "2026-11-29T00:30:00Z",
-        "why": "incoherent"
-      },
-      {
-        "matchup": "Washington Huskies @ Oregon Ducks",
-        "kickoff": "2026-11-29T00:30:00Z",
-        "why": "incoherent"
-      }
-    ]
+    "held": []
   },
-  "running": null,
+  "running": {
+    "caveat": "Numbers come off SP+ and FPI and SRS and Elo.",
+    "updated_at": "2026-11-30T20:33:19+00:00",
+    "board_fetched_at": "2026-11-30T20:33:17+00:00",
+    "season": 2026,
+    "week": 14,
+    "card": [
+      {
+        "matchup": "North Texas Mean Green @ UTSA Roadrunners",
+        "side": "Over",
+        "market": "total",
+        "period": "full",
+        "line": 54.5,
+        "price": -106,
+        "confidence": 7.5,
+        "sigma": 2.93,
+        "edge_points": 15.2,
+        "model_number": 69.7,
+        "first_seen": "2026-11-30T20:33:17+00:00",
+        "first_confidence": 7.5,
+        "moved_confidence": 0.0,
+        "moved_line": null,
+        "days_tracked": 1,
+        "rank": 1,
+        "peak_rank": 1,
+        "on_board": true,
+        "kickoff": "2026-12-06T01:00:00Z",
+        "home_team": "UTSA Roadrunners",
+        "away_team": "North Texas Mean Green",
+        "home_school": "UTSA",
+        "away_school": "North Texas",
+        "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2636.png",
+        "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/249.png",
+        "defense": {
+          "line": "I got UTSA for 36.0 and North Texas for 34.0. Call it 69.5 on the scoreboard.",
+          "against": "Book's asking 54.5.",
+          "unusual": "That leaves 15.0 points between us, which is about as far apart as me and the book ever get.",
+          "built": "",
+          "text": "I got UTSA for 36.0 and North Texas for 34.0. Call it 69.5 on the scoreboard. Book's asking 54.5. That leaves 15.0 points between us, which is about as far apart as me and the book ever get."
+        }
+      },
+      {
+        "matchup": "Toledo Rockets @ Buffalo Bulls",
+        "side": "Under",
+        "market": "total",
+        "period": "full",
+        "line": 49.5,
+        "price": -110,
+        "confidence": 6.0,
+        "sigma": -1.7,
+        "edge_points": -8.8,
+        "model_number": 40.7,
+        "first_seen": "2026-11-30T20:33:17+00:00",
+        "first_confidence": 6.0,
+        "moved_confidence": 0.0,
+        "moved_line": null,
+        "days_tracked": 1,
+        "rank": 2,
+        "peak_rank": 2,
+        "on_board": true,
+        "kickoff": "2026-12-05T17:00:00Z",
+        "home_team": "Buffalo Bulls",
+        "away_team": "Toledo Rockets",
+        "home_school": "Buffalo",
+        "away_school": "Toledo",
+        "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2084.png",
+        "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2649.png",
+        "defense": {
+          "line": "I got Buffalo for 16.0 and Toledo for 25.0. Call it 40.5 on the scoreboard.",
+          "against": "Book's asking 49.5.",
+          "unusual": "That leaves 9.0 points between us, which is a bigger gap than most games on my board.",
+          "built": "",
+          "text": "I got Buffalo for 16.0 and Toledo for 25.0. Call it 40.5 on the scoreboard. Book's asking 49.5. That leaves 9.0 points between us, which is a bigger gap than most games on my board."
+        }
+      },
+      {
+        "matchup": "North Dakota State Bison @ New Mexico Lobos",
+        "side": "Under",
+        "market": "total",
+        "period": "full",
+        "line": 39.5,
+        "price": -105,
+        "confidence": 5.9,
+        "sigma": -1.58,
+        "edge_points": -8.2,
+        "model_number": 31.3,
+        "first_seen": "2026-11-30T20:33:17+00:00",
+        "first_confidence": 5.9,
+        "moved_confidence": 0.0,
+        "moved_line": null,
+        "days_tracked": 1,
+        "rank": 3,
+        "peak_rank": 3,
+        "on_board": true,
+        "kickoff": "2026-12-05T02:00:00Z",
+        "home_team": "New Mexico Lobos",
+        "away_team": "North Dakota State Bison",
+        "home_school": "New Mexico",
+        "away_school": "North Dakota State",
+        "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/167.png",
+        "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2449.png",
+        "defense": {
+          "line": "Way I see it, New Mexico hangs 19.5 and North Dakota State answers with 12.0. That's 31.5 between them.",
+          "against": "Book's asking 39.5.",
+          "unusual": "That leaves 8.0 points between us, which is a bigger gap than most games on my board.",
+          "built": "",
+          "text": "Way I see it, New Mexico hangs 19.5 and North Dakota State answers with 12.0. That's 31.5 between them. Book's asking 39.5. That leaves 8.0 points between us, which is a bigger gap than most games on my board."
+        }
+      },
+      {
+        "matchup": "UCLA Bruins @ Indiana Hoosiers",
+        "side": "Under",
+        "market": "total",
+        "period": "full",
+        "line": 38.5,
+        "price": -116,
+        "confidence": 5.1,
+        "sigma": -1.06,
+        "edge_points": -5.5,
+        "model_number": 33.0,
+        "first_seen": "2026-11-30T20:33:17+00:00",
+        "first_confidence": 5.1,
+        "moved_confidence": 0.0,
+        "moved_line": null,
+        "days_tracked": 1,
+        "rank": 4,
+        "peak_rank": 4,
+        "on_board": true,
+        "kickoff": "2026-12-06T01:00:00Z",
+        "home_team": "Indiana Hoosiers",
+        "away_team": "UCLA Bruins",
+        "home_school": "Indiana",
+        "away_school": "UCLA",
+        "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/84.png",
+        "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png",
+        "defense": {
+          "line": "I got Indiana for 21.5 and UCLA for 11.5. Call it 33.0 on the scoreboard.",
+          "against": "Book's asking 38.5.",
+          "unusual": "That leaves 5.5 points between us, which is a bigger gap than most games on my board.",
+          "built": "",
+          "text": "I got Indiana for 21.5 and UCLA for 11.5. Call it 33.0 on the scoreboard. Book's asking 38.5. That leaves 5.5 points between us, which is a bigger gap than most games on my board."
+        }
+      },
+      {
+        "matchup": "San Diego State Aztecs @ Boise State Broncos",
+        "side": "Over",
+        "market": "total",
+        "period": "full",
+        "line": 57.5,
+        "price": -115,
+        "confidence": 5.0,
+        "sigma": 0.98,
+        "edge_points": 5.1,
+        "model_number": 62.6,
+        "first_seen": "2026-11-30T20:33:17+00:00",
+        "first_confidence": 5.0,
+        "moved_confidence": 0.0,
+        "moved_line": null,
+        "days_tracked": 1,
+        "rank": 5,
+        "peak_rank": 5,
+        "on_board": true,
+        "kickoff": "2026-12-05T01:00:00Z",
+        "home_team": "Boise State Broncos",
+        "away_team": "San Diego State Aztecs",
+        "home_school": "Boise State",
+        "away_school": "San Diego State",
+        "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/68.png",
+        "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/21.png",
+        "defense": {
+          "line": "Way I see it, Boise State hangs 41.0 and San Diego State answers with 21.5. That's 62.5 between them.",
+          "against": "Book's asking 57.5.",
+          "unusual": "That leaves 5.0 points between us, which is nothing special, I see gaps like that all day.",
+          "built": "",
+          "text": "Way I see it, Boise State hangs 41.0 and San Diego State answers with 21.5. That's 62.5 between them. Book's asking 57.5. That leaves 5.0 points between us, which is nothing special, I see gaps like that all day."
+        }
+      },
+      {
+        "matchup": "Texas Longhorns @ Georgia Bulldogs",
+        "side": "Under",
+        "market": "total",
+        "period": "full",
+        "line": 44.5,
+        "price": -110,
+        "confidence": 4.8,
+        "sigma": -0.85,
+        "edge_points": -4.4,
+        "model_number": 40.1,
+        "first_seen": "2026-11-30T20:33:17+00:00",
+        "first_confidence": 4.8,
+        "moved_confidence": 0.0,
+        "moved_line": null,
+        "days_tracked": 1,
+        "rank": 6,
+        "peak_rank": 6,
+        "on_board": true,
+        "kickoff": "2026-12-05T21:00:00Z",
+        "home_team": "Georgia Bulldogs",
+        "away_team": "Texas Longhorns",
+        "home_school": "Georgia",
+        "away_school": "Texas",
+        "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/61.png",
+        "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
+        "defense": {
+          "line": "I got Georgia for 24.0 and Texas for 16.0. Call it 40.0 on the scoreboard.",
+          "against": "Book's asking 44.5.",
+          "unusual": "That leaves 4.5 points between us, which is nothing special, I see gaps like that all day.",
+          "built": "",
+          "text": "I got Georgia for 24.0 and Texas for 16.0. Call it 40.0 on the scoreboard. Book's asking 44.5. That leaves 4.5 points between us, which is nothing special, I see gaps like that all day."
+        }
+      }
+    ],
+    "dropped": [],
+    "tracked": 14
+  },
   "scale": {
     "cap": 7.5,
     "publish": 7.0,
@@ -1909,52 +602,52 @@
   },
   "live": null,
   "lock_id": "96b38fe625f4",
-  "board_fetched_at": "2026-11-25T23:50:20+00:00",
-  "credits_remaining": 180,
+  "board_fetched_at": "2026-11-30T20:33:17+00:00",
+  "credits_remaining": 118,
   "live_threshold": 7.0,
   "target_picks": 6,
   "breakeven": 52.4,
   "overall": {
-    "picks": 30,
-    "wins": 13,
-    "losses": 17,
+    "picks": 36,
+    "wins": 16,
+    "losses": 20,
     "pushes": 0,
-    "win_pct": 43.3,
-    "units": -5.59,
-    "risked": 30.5,
-    "roi": -18.33,
-    "avg_clv": -0.21,
+    "win_pct": 44.4,
+    "units": -5.92,
+    "risked": 36.5,
+    "roi": -16.22,
+    "avg_clv": -0.17,
     "beat_close_pct": 0.0,
     "verdict": "no_signal",
-    "decided": 30,
+    "decided": 36,
     "breakeven_pct": 52.4,
     "interval_95": [
-      27.4,
-      60.8
+      29.5,
+      60.4
     ],
-    "reading": "30 decided. The 95% interval 27.4 to 60.8 contains the 52.4 breakeven, so this record is consistent with having no edge either way. Do not act on it."
+    "reading": "36 decided. The 95% interval 29.5 to 60.4 contains the 52.4 breakeven, so this record is consistent with having no edge either way. Do not act on it."
   },
   "overall_shadow": {
-    "picks": 20,
+    "picks": 23,
     "wins": 5,
-    "losses": 15,
+    "losses": 18,
     "pushes": 0,
-    "win_pct": 25.0,
+    "win_pct": 21.7,
     "units": -6.24,
     "risked": 12.0,
     "roi": -52.0,
     "avg_clv": 0.2,
     "beat_close_pct": 40.0,
     "verdict": "below_breakeven",
-    "decided": 20,
+    "decided": 23,
     "breakeven_pct": 52.4,
     "interval_95": [
-      11.2,
-      46.9
+      9.7,
+      41.9
     ],
-    "reading": "20 decided, and the whole 95% interval 11.2 to 46.9 sits below the 52.4 needed to break even. This is evidence."
+    "reading": "23 decided, and the whole 95% interval 9.7 to 41.9 sits below the 52.4 needed to break even. This is evidence."
   },
-  "pending_count": 6,
+  "pending_count": 0,
   "weeks": [
     {
       "season": 2026,
@@ -2064,17 +757,17 @@
     {
       "season": 2026,
       "week": 13,
-      "picks": 0,
-      "pending": 6,
-      "wins": 0,
-      "losses": 0,
+      "picks": 6,
+      "pending": 0,
+      "wins": 3,
+      "losses": 3,
       "pushes": 0,
-      "win_pct": 0.0,
-      "units": 0,
-      "risked": 0,
-      "roi": 0.0,
-      "avg_clv": null,
-      "beat_close_pct": null
+      "win_pct": 50.0,
+      "units": -0.33,
+      "risked": 6.0,
+      "roi": -5.5,
+      "avg_clv": 0.0,
+      "beat_close_pct": 0.0
     }
   ],
   "cumulative": [
@@ -2287,6 +980,48 @@
       "week": 11,
       "label": "W11 Under",
       "result": "win"
+    },
+    {
+      "n": 31,
+      "units": -4.67,
+      "week": 13,
+      "label": "W13 Under",
+      "result": "win"
+    },
+    {
+      "n": 32,
+      "units": -3.8,
+      "week": 13,
+      "label": "W13 Wisconsin",
+      "result": "win"
+    },
+    {
+      "n": 33,
+      "units": -4.8,
+      "week": 13,
+      "label": "W13 Louisville",
+      "result": "loss"
+    },
+    {
+      "n": 34,
+      "units": -5.8,
+      "week": 13,
+      "label": "W13 Under",
+      "result": "loss"
+    },
+    {
+      "n": 35,
+      "units": -6.8,
+      "week": 13,
+      "label": "W13 Under",
+      "result": "loss"
+    },
+    {
+      "n": 36,
+      "units": -5.92,
+      "week": 13,
+      "label": "W13 Under",
+      "result": "win"
     }
   ],
   "calibration": [
@@ -2379,112 +1114,112 @@
       "breakeven": 52.4
     },
     {
-      "picks": 28,
-      "wins": 11,
-      "losses": 17,
+      "picks": 37,
+      "wins": 14,
+      "losses": 23,
       "pushes": 0,
-      "win_pct": 39.3,
-      "units": -6.73,
-      "risked": 24.0,
-      "roi": -28.04,
+      "win_pct": 37.8,
+      "units": -7.06,
+      "risked": 30.0,
+      "roi": -23.53,
       "avg_clv": 0.0,
-      "beat_close_pct": 26.3,
+      "beat_close_pct": 21.7,
       "bucket": "below-7",
       "verdict": "no_signal",
-      "decided": 28,
+      "decided": 37,
       "breakeven_pct": 52.4,
       "interval_95": [
-        23.6,
-        57.6
+        24.1,
+        53.9
       ],
-      "reading": "28 decided. The 95% interval 23.6 to 57.6 contains the 52.4 breakeven, so this record is consistent with having no edge either way. Do not act on it.",
+      "reading": "37 decided. The 95% interval 24.1 to 53.9 contains the 52.4 breakeven, so this record is consistent with having no edge either way. Do not act on it.",
       "breakeven": 52.4
     }
   ],
   "by_market": [
     {
-      "picks": 12,
-      "wins": 9,
-      "losses": 3,
+      "picks": 16,
+      "wins": 11,
+      "losses": 5,
       "pushes": 0,
-      "win_pct": 75.0,
-      "units": 5.24,
-      "risked": 12.0,
-      "roi": 43.67,
-      "avg_clv": -0.25,
+      "win_pct": 68.8,
+      "units": 5.04,
+      "risked": 16.0,
+      "roi": 31.5,
+      "avg_clv": -0.19,
       "beat_close_pct": 0.0,
       "market": "total",
       "verdict": "no_signal",
-      "decided": 12,
+      "decided": 16,
       "breakeven_pct": 52.4,
       "interval_95": [
-        46.8,
-        91.1
+        44.4,
+        85.8
       ],
-      "reading": "12 decided. The 95% interval 46.8 to 91.1 contains the 52.4 breakeven, so this record is consistent with having no edge either way. Do not act on it."
+      "reading": "16 decided. The 95% interval 44.4 to 85.8 contains the 52.4 breakeven, so this record is consistent with having no edge either way. Do not act on it."
     },
     {
-      "picks": 18,
-      "wins": 4,
-      "losses": 14,
+      "picks": 20,
+      "wins": 5,
+      "losses": 15,
       "pushes": 0,
-      "win_pct": 22.2,
-      "units": -10.83,
-      "risked": 18.5,
-      "roi": -58.54,
+      "win_pct": 25.0,
+      "units": -10.96,
+      "risked": 20.5,
+      "roi": -53.46,
       "avg_clv": 0.0,
       "beat_close_pct": 0.0,
       "market": "spread",
       "verdict": "below_breakeven",
-      "decided": 18,
+      "decided": 20,
       "breakeven_pct": 52.4,
       "interval_95": [
-        9.0,
-        45.2
+        11.2,
+        46.9
       ],
-      "reading": "18 decided, and the whole 95% interval 9.0 to 45.2 sits below the 52.4 needed to break even. This is evidence."
+      "reading": "20 decided, and the whole 95% interval 11.2 to 46.9 sits below the 52.4 needed to break even. This is evidence."
     }
   ],
   "by_period": [
     {
-      "picks": 30,
-      "wins": 13,
-      "losses": 17,
+      "picks": 36,
+      "wins": 16,
+      "losses": 20,
       "pushes": 0,
-      "win_pct": 43.3,
-      "units": -5.59,
-      "risked": 30.5,
-      "roi": -18.33,
-      "avg_clv": -0.21,
+      "win_pct": 44.4,
+      "units": -5.92,
+      "risked": 36.5,
+      "roi": -16.22,
+      "avg_clv": -0.17,
       "beat_close_pct": 0.0,
       "period": "full",
       "verdict": "no_signal",
-      "decided": 30,
+      "decided": 36,
       "breakeven_pct": 52.4,
       "interval_95": [
-        27.4,
-        60.8
+        29.5,
+        60.4
       ],
-      "reading": "30 decided. The 95% interval 27.4 to 60.8 contains the 52.4 breakeven, so this record is consistent with having no edge either way. Do not act on it."
+      "reading": "36 decided. The 95% interval 29.5 to 60.4 contains the 52.4 breakeven, so this record is consistent with having no edge either way. Do not act on it."
     }
   ],
   "by_factor": [
     {
       "factor": "scheme_mismatch",
-      "picks": 8,
-      "wins": 6,
-      "losses": 2,
+      "picks": 11,
+      "wins": 8,
+      "losses": 3,
       "pushes": 0,
-      "units": 3.5,
-      "win_pct": 75.0,
+      "units": 4.31,
+      "win_pct": 72.7,
       "verdict": "no_signal",
-      "decided": 8,
+      "decided": 11,
       "breakeven_pct": 52.4,
       "interval_95": [
-        40.9,
-        92.9
+        43.4,
+        90.3
       ],
-      "reading": "8 decided. The 95% interval 40.9 to 92.9 contains the 52.4 breakeven, so this record is consistent with having no edge either way. Do not act on it."
+      "reading": "11 decided. The 95% interval 43.4 to 90.3 contains the 52.4 breakeven, so this record is consistent with having no edge either way. Do not act on it."
     },
     {
       "factor": "travel",
@@ -2641,20 +1376,20 @@
     },
     {
       "factor": "injury_edge",
-      "picks": 15,
-      "wins": 7,
-      "losses": 8,
+      "picks": 20,
+      "wins": 9,
+      "losses": 11,
       "pushes": 0,
-      "units": -1.48,
-      "win_pct": 46.7,
+      "units": -2.73,
+      "win_pct": 45.0,
       "verdict": "no_signal",
-      "decided": 15,
+      "decided": 20,
       "breakeven_pct": 52.4,
       "interval_95": [
-        24.8,
-        69.9
+        25.8,
+        65.8
       ],
-      "reading": "15 decided. The 95% interval 24.8 to 69.9 contains the 52.4 breakeven, so this record is consistent with having no edge either way. Do not act on it."
+      "reading": "20 decided. The 95% interval 25.8 to 65.8 contains the 52.4 breakeven, so this record is consistent with having no edge either way. Do not act on it."
     },
     {
       "factor": "line_value",
@@ -2675,20 +1410,20 @@
     },
     {
       "factor": "rating_edge",
-      "picks": 28,
-      "wins": 12,
-      "losses": 16,
+      "picks": 32,
+      "wins": 14,
+      "losses": 18,
       "pushes": 0,
-      "units": -5.49,
-      "win_pct": 42.9,
+      "units": -5.69,
+      "win_pct": 43.8,
       "verdict": "no_signal",
-      "decided": 28,
+      "decided": 32,
       "breakeven_pct": 52.4,
       "interval_95": [
-        26.5,
-        60.9
+        28.2,
+        60.7
       ],
-      "reading": "28 decided. The 95% interval 26.5 to 60.9 contains the 52.4 breakeven, so this record is consistent with having no edge either way. Do not act on it."
+      "reading": "32 decided. The 95% interval 28.2 to 60.7 contains the 52.4 breakeven, so this record is consistent with having no edge either way. Do not act on it."
     }
   ],
   "by_research": [
@@ -5629,12 +4364,12 @@
       "units": 1.0,
       "model_number": 31.4,
       "edge": -9.1,
-      "close_line": null,
-      "clv_points": null,
-      "result": "pending",
-      "result_label": "PENDING",
-      "units_net": 0.0,
-      "final_score": null,
+      "close_line": 40.5,
+      "clv_points": 0.0,
+      "result": "win",
+      "result_label": "WIN",
+      "units_net": 0.926,
+      "final_score": "Nebraska 7 - Iowa 31",
       "rationale": "Iowa allows 12.2 points a game, first in the country, and 8.5 at home, and 7 of its 11 games finished under 41 combined points (Hawk Fanatic and Predictem, 24 and 25 November). Nebraska's offense has scored 31 in both games since Glenn Thomas replaced fired coordinator Dana Holgorsen, but it did it by running more than 40 times each game, and a run first visitor against an Iowa defense allowing 78.5 rushing yards a game shortens the game rather than opening it. The model's 31.4 overstates the case because it does not see Nebraska's new play caller or its missing linebacker Owen Chambliss and tackle Jahsear Whittington, so my fair number is 37 to 38 rather than 31. What would make me wrong is a 24 to 17 type game landing on 41, which is a common final for these 2 teams.",
       "factors": [
         "rating_edge",
@@ -5663,13 +4398,7 @@
           "quote": "allowing just 12.2 points per game"
         }
       ],
-      "defense": {
-        "line": "I got Iowa for 18.0 and Nebraska for 13.5. Call it 31.5 on the scoreboard.",
-        "against": "Book's asking 40.5.",
-        "unusual": "That leaves 9.0 points between us, which is a bigger gap than most games on my board.",
-        "built": "",
-        "text": "I got Iowa for 18.0 and Nebraska for 13.5. Call it 31.5 on the scoreboard. Book's asking 40.5. That leaves 9.0 points between us, which is a bigger gap than most games on my board."
-      },
+      "defense": null,
       "board_line": null,
       "live": true
     },
@@ -5692,10 +4421,10 @@
       "edge": -4.6,
       "close_line": null,
       "clv_points": null,
-      "result": "pending",
-      "result_label": "PENDING",
-      "units_net": 0.0,
-      "final_score": null,
+      "result": "win",
+      "result_label": "WIN",
+      "units_net": 0.87,
+      "final_score": "Minnesota 5 - Wisconsin 28",
       "rationale": "Minnesota has ruled out both starting defensive tackles, Riley Sunram and Theorin Randle, (Yahoo Sports, 25 November), for a game against Colton Joseph, who ran 16 times for 187 yards in his return at Purdue. Wisconsin allows 16.5 points a game, 14th nationally, has won its home games by 27.4 points on average, and Minnesota has allowed 32.5 a game on the road. Full game spreads read below_breakeven in the grader's file at 4 and 14, so this one is rated at the bottom of the scale and rests on the specific defensive line absences rather than on the rating gap alone. The line opened 6.5 and is now 7.5, so I am paying the hook past 7, which costs about a point and a half of the model's 4.6 point gap. What would make me wrong is Minnesota's 4 and 1 cover record in the last 5 meetings repeating against a Wisconsin secondary that is missing 2 cornerbacks and a safety.",
       "factors": [
         "injury_edge",
@@ -5724,13 +4453,7 @@
           "quote": "The Badgers are relinquishing 16.5 PPG, ranking them 14th in college football."
         }
       ],
-      "defense": {
-        "line": "I make it Wisconsin by 12.0, 2.0 of which is just for sleeping at home.",
-        "against": "Book's got it at 7.5.",
-        "unusual": "That leaves 4.5 points between us, which is a bigger gap than most games on my board.",
-        "built": "",
-        "text": "I make it Wisconsin by 12.0, 2.0 of which is just for sleeping at home. Book's got it at 7.5. That leaves 4.5 points between us, which is a bigger gap than most games on my board."
-      },
+      "defense": null,
       "board_line": null,
       "live": true
     },
@@ -5753,10 +4476,10 @@
       "edge": -3.1,
       "close_line": null,
       "clv_points": null,
-      "result": "pending",
-      "result_label": "PENDING",
-      "units_net": 0.0,
-      "final_score": null,
+      "result": "loss",
+      "result_label": "LOSS",
+      "units_net": -1.0,
+      "final_score": "Louisville 21 - Kentucky 24",
       "rationale": "Kentucky lost running back C.J. Baxter to an ankle injury and right tackle Malachi Wood to an undisclosed injury in the loss at Missouri, both are in boots this week, and Kentucky files no availability report for a non conference game, so their status is unconfirmed (Kentucky Today, 21 November). Kentucky has scored 34 points in 3 straight losses, all of them against the spread too, with 7 turnovers and 3 touchdowns in 11 red zone trips, while Louisville has won 6 straight and allowed 16.3 a game over its last 4. The model has Louisville by 5.6, and the injuries point the same way, which is the specific reason this differs from the full game spreads that read below_breakeven in the grader's file; that record is why it sits at 6.1 and not higher. At minus 120 I am paying about 2 points of win probability, and the public has driven the line from 1.5. What would make me wrong is Kentucky's motivation in Will Stein's first rivalry game at home turning this into the close, low scoring game that Kentucky's last 5, all unders, describe.",
       "factors": [
         "injury_edge",
@@ -5785,13 +4508,7 @@
           "quote": "Kentucky has lost three straight games, both straight-up and against the spread."
         }
       ],
-      "defense": {
-        "line": "On my sheet Kentucky wins this by 5.5, 2.0 of which is just for sleeping at home. Straight off the ratings that's 6.0, and I nudge it for the way my numbers have been landing against the book.",
-        "against": "Book's got it at 2.5.",
-        "unusual": "That leaves 3.0 points between us, which is nothing special, I see gaps like that all day.",
-        "built": "",
-        "text": "On my sheet Kentucky wins this by 5.5, 2.0 of which is just for sleeping at home. Straight off the ratings that's 6.0, and I nudge it for the way my numbers have been landing against the book. Book's got it at 2.5. That leaves 3.0 points between us, which is nothing special, I see gaps like that all day."
-      },
+      "defense": null,
       "board_line": null,
       "live": true
     },
@@ -5814,10 +4531,10 @@
       "edge": 7.3,
       "close_line": null,
       "clv_points": null,
-      "result": "pending",
-      "result_label": "PENDING",
-      "units_net": 0.0,
-      "final_score": null,
+      "result": "loss",
+      "result_label": "LOSS",
+      "units_net": -0.0,
+      "final_score": "Michigan 0 - Ohio State 45",
       "rationale": "Ohio State has been without quarterback Julian Sayin since 17 October, and in 4 games with freshman Luke Fahey it has allowed 30.25 points a game against 13.4 with Sayin, going 1 and 3 (CBS Sports and BettorEdge, 24 and 25 November). Michigan has had 9 of 11 games decided by 10 or fewer and its defense ranks third in the Big Ten in total defense. The model's Ohio State by 17.8 is a full season rating that does not see the quarterback change, so this is a play against the model, and the market already moved from 14 to 10.5. Bryce Underwood carries an unconfirmed lower body injury and Michigan scores 16.3 a game on the road, which is why this stays a shadow pick. What would make me wrong is Michigan's 129th ranked offense failing to reach 14.",
       "factors": [
         "injury_edge"
@@ -5838,13 +4555,7 @@
           "quote": "Underwood suffered a lower-body injury in the win over UCLA that left his status in question for Saturday's game."
         }
       ],
-      "defense": {
-        "line": "I make it Michigan by 18.0, and that's after I already spot the other guy 2.0 for being at home. Straight off the ratings that's 17.5, and I nudge it for the way my numbers have been landing against the book.",
-        "against": "",
-        "unusual": "",
-        "built": "Numbers come off SP+ and FPI and SRS and Elo.",
-        "text": "I make it Michigan by 18.0, and that's after I already spot the other guy 2.0 for being at home. Straight off the ratings that's 17.5, and I nudge it for the way my numbers have been landing against the book. Numbers come off SP+ and FPI and SRS and Elo."
-      },
+      "defense": null,
       "board_line": null,
       "live": false
     },
@@ -5865,12 +4576,12 @@
       "units": 1.0,
       "model_number": 32.7,
       "edge": -8.8,
-      "close_line": null,
-      "clv_points": null,
-      "result": "pending",
-      "result_label": "PENDING",
-      "units_net": 0.0,
-      "final_score": null,
+      "close_line": 41.5,
+      "clv_points": 0.0,
+      "result": "loss",
+      "result_label": "LOSS",
+      "units_net": -1.0,
+      "final_score": "Sam Houston 16 - Florida International 28",
       "rationale": "Sam Houston is 0 and 5 away from home and has scored 11.0 points a game in those 5, with an offense that runs for 80.7 yards a game and a quarterback, Landyn Locke, who has struggled since a suspected fibula fracture and was replaced by DJ Bailey in parts of 2 games (Bang the Book, 25 November; Yahoo Sports, 20 November). FIU allows 14.4 points a game at home, and its 5 home games have averaged 38.6 combined points. Who starts at quarterback for Sam Houston this week is unconfirmed, and it matters less than usual because neither has moved this offense. My number is 37 to 38, so the model's 32.7 is too low but points the right way. What would make me wrong is FIU's defense, which has allowed 32.0 a game over its last 4, giving up the kind of short field touchdowns that took Sam Houston's road games to 46.8 combined, and the total has already moved a point against me from 40.5.",
       "factors": [
         "injury_edge",
@@ -5899,13 +4610,7 @@
           "quote": "Since the injury, Locke has struggled and has been replaced by junior DJ Bailey in the last two games."
         }
       ],
-      "defense": {
-        "line": "I got Florida International for 22.5 and Sam Houston for 10.0. Call it 32.5 on the scoreboard.",
-        "against": "Book's asking 41.5.",
-        "unusual": "That leaves 9.0 points between us, which is a bigger gap than most games on my board.",
-        "built": "",
-        "text": "I got Florida International for 22.5 and Sam Houston for 10.0. Call it 32.5 on the scoreboard. Book's asking 41.5. That leaves 9.0 points between us, which is a bigger gap than most games on my board."
-      },
+      "defense": null,
       "board_line": null,
       "live": true
     },
@@ -5928,10 +4633,10 @@
       "edge": 4.8,
       "close_line": null,
       "clv_points": null,
-      "result": "pending",
-      "result_label": "PENDING",
-      "units_net": 0.0,
-      "final_score": null,
+      "result": "loss",
+      "result_label": "LOSS",
+      "units_net": -0.0,
+      "final_score": "Army 35 - Rice 17",
       "rationale": "Army's offensive line lost left guard Kyle Kloska for the season, and center Brady Small, right guard Paolo Gennarelli and left tackle Henry Appleton were hurt or held out, leaving right tackle Teddy Williams as the only healthy starter, and Army scored 6 points against East Carolina (Times Herald-Record via Yahoo, 25 November). Rice has lost home games by 2, 3 and 7 and comes off 9 days of rest after winning at Temple, while Army is 1 and 3 on the road. The model's Army by 10.3 predates the line injuries and the market has already moved from 7.5 to 5.5, so this is a lean against the model at the bottom of the scale. What would make me wrong is Small, Appleton and Gennarelli all returning and Army, which needs this win to reach 6, playing like the team that scored 38 in October.",
       "factors": [
         "home_field",
@@ -5953,13 +4658,7 @@
           "quote": "Army opened as a 7.5-point favorite, but the spread has dropped to 5.5"
         }
       ],
-      "defense": {
-        "line": "On my sheet Army wins this by 10.5, and that's after I already spot the other guy 2.0 for being at home.",
-        "against": "",
-        "unusual": "",
-        "built": "Numbers come off SP+ and FPI and SRS and Elo.",
-        "text": "On my sheet Army wins this by 10.5, and that's after I already spot the other guy 2.0 for being at home. Numbers come off SP+ and FPI and SRS and Elo."
-      },
+      "defense": null,
       "board_line": null,
       "live": false
     },
@@ -5980,12 +4679,12 @@
       "units": 1.0,
       "model_number": 47.7,
       "edge": 2.2,
-      "close_line": null,
-      "clv_points": null,
-      "result": "pending",
-      "result_label": "PENDING",
-      "units_net": 0.0,
-      "final_score": null,
+      "close_line": 45.5,
+      "clv_points": 0.0,
+      "result": "loss",
+      "result_label": "LOSS",
+      "units_net": -1.0,
+      "final_score": "USC 45 - UCLA 10",
       "rationale": "UCLA quarterback Ty Dieffenbach left the triple overtime loss at Michigan with a hip injury and his status for Saturday is unconfirmed, and if he cannot go third stringer Madden Iamaleava, 3 of 9 for 21 yards this season, starts (AP, 25 November). The under holds in either case: UCLA has allowed 13.0 points a game over its last 4, UCLA and USC are both 7 and 4 to the under, and USC is 6 and 2 to the under against Big Ten opponents and scored 7 and 13 in its last 2 road games against good defenses (NBC Sports, 24 November). With Dieffenbach starting UCLA scored 24 a game, against 50 a game in its first 4, so even the healthy version of this offense is a mid 20s team. The model sits at 47.7, slightly over, so this is a research call against a flat rating rather than an extension of it. What would make me wrong is UCLA's 31 takeaway defense handing USC short fields, or Dieffenbach starting fully healthy and the game opening up.",
       "factors": [
         "injury_edge",
@@ -6014,13 +4713,7 @@
           "quote": "USC is 6-2 to the Under vs Big Ten opponents"
         }
       ],
-      "defense": {
-        "line": "Pencil me in for UCLA 27.0, USC 20.5. Adds up to 47.5.",
-        "against": "",
-        "unusual": "",
-        "built": "",
-        "text": "Pencil me in for UCLA 27.0, USC 20.5. Adds up to 47.5."
-      },
+      "defense": null,
       "board_line": null,
       "live": true
     },
@@ -6041,12 +4734,12 @@
       "units": 1.0,
       "model_number": 62.0,
       "edge": 16.5,
-      "close_line": null,
-      "clv_points": null,
-      "result": "pending",
-      "result_label": "PENDING",
-      "units_net": 0.0,
-      "final_score": null,
+      "close_line": 45.5,
+      "clv_points": 0.0,
+      "result": "win",
+      "result_label": "WIN",
+      "units_net": 0.877,
+      "final_score": "UAB 8 - North Texas 23",
       "rationale": "North Texas is down to its fourth quarterback of the season: Neal Brown ruled starter Tayven Jackson out for the last 2 regular season games after the UTSA loss, backup Chaston Ditta has been hurt for weeks, and third stringer Chris Jimerson Jr. is out for the season with a knee injury (Denton Record-Chronicle, 22 November; Birmingham Banner, 25 November). That leaves slot receiver James Tyre, who threw for 63 yards at Tulane, against a UAB defense that leads the country in passing yards allowed, while UAB's own offense scores 22.6 a game and its last 3 games totaled 35, 46 and 36. The model's 62.0 is built on a 40 point a game offense with a 3,000 yard passer and should be ignored here; I am betting against it, not with it. The market already moved from 48.5 to 45.5, so the remaining edge is roughly 3 to 4 points, not 16. What would make me wrong is North Texas running for 300 yards again as it did at Tulane while its defense, which allows 31.0 a game, gives UAB short fields.",
       "factors": [
         "injury_edge",
@@ -6075,13 +4768,7 @@
           "quote": "a UAB defense that continues to lead the nation in passing yards allowed per game"
         }
       ],
-      "defense": {
-        "line": "I got North Texas for 37.0 and UAB for 25.0. Call it 62.0 on the scoreboard.",
-        "against": "",
-        "unusual": "",
-        "built": "",
-        "text": "I got North Texas for 37.0 and UAB for 25.0. Call it 62.0 on the scoreboard."
-      },
+      "defense": null,
       "board_line": null,
       "live": true
     },
@@ -6104,10 +4791,10 @@
       "edge": -2.1,
       "close_line": null,
       "clv_points": null,
-      "result": "pending",
-      "result_label": "PENDING",
-      "units_net": 0.0,
-      "final_score": null,
+      "result": "loss",
+      "result_label": "LOSS",
+      "units_net": -0.0,
+      "final_score": "Oklahoma 34 - Missouri 31",
       "rationale": "Missouri scores 33.5 points a game at home and is 5 and 1 there, while Oklahoma scores 17.3 a game on the road, with 10 at Michigan and 13 at Georgia (Bang the Book, 24 November). Oklahoma's 3 straight wins under interim coordinator Jason Witten came against offenses that scored 7, 17 and 7, so the defensive trend is softer than it looks. Most books have already moved to Missouri 2.5, so the 1.5 on this board is the value and the remaining gap to the model is about 2 points. What would make me wrong is John Mateer's improved running under Witten carrying over against a Missouri defense that allowed 34 and 48 in 2 of its last 4.",
       "factors": [
         "home_field",
@@ -6122,18 +4809,12 @@
           "quote": "Missouri averages 29.2 points and 400.9 yards per game, with 255.2 yards coming through the air."
         }
       ],
-      "defense": {
-        "line": "On my sheet Missouri wins this by 3.5, 2.0 of which is just for sleeping at home.",
-        "against": "Book's got it at 1.5.",
-        "unusual": "That leaves 2.0 points between us, which is nothing special, I see gaps like that all day.",
-        "built": "Numbers come off SP+ and FPI and SRS and Elo.",
-        "text": "On my sheet Missouri wins this by 3.5, 2.0 of which is just for sleeping at home. Book's got it at 1.5. That leaves 2.0 points between us, which is nothing special, I see gaps like that all day. Numbers come off SP+ and FPI and SRS and Elo."
-      },
+      "defense": null,
       "board_line": null,
       "live": false
     }
   ],
   "proven": false,
   "voice_publish": "7.0",
-  "card_caveat": "Numbers come off SP+ and FPI and SRS and Elo."
+  "card_caveat": null
 }
