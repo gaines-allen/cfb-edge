@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-30T20:33:43+00:00",
+  "generated_at": "2026-12-01T08:05:19+00:00",
   "board": {
     "week": 14,
     "season": 2026,
-    "built_at": "2026-11-30T20:33:18+00:00",
+    "built_at": "2026-12-01T08:04:54+00:00",
     "rows": [
       {
         "market_spread": -7.5,
@@ -116,7 +116,7 @@
             "side": "Under",
             "market_line": 39.5,
             "bet_line": 39.5,
-            "price": -105,
+            "price": 100,
             "model_number": 31.3,
             "edge_points": -8.2,
             "edge_sigma": -1.58,
@@ -126,7 +126,7 @@
         "movement": {}
       },
       {
-        "market_spread": -13.5,
+        "market_spread": -14.5,
         "market_total": 38.5,
         "event_id": "95fd102b4a525d900e4ef4991a705bba",
         "kickoff": "2026-12-06T01:00:00Z",
@@ -143,31 +143,36 @@
         "incoherent": false,
         "candidates": [
           {
+            "market": "spread",
+            "period": "full",
+            "side": "UCLA",
+            "market_line": -14.5,
+            "bet_line": 14.5,
+            "price": -116,
+            "model_number": -9.8,
+            "edge_points": 4.7,
+            "edge_sigma": 1.26,
+            "floor_confidence": 5.4
+          },
+          {
             "market": "total",
             "period": "full",
             "side": "Under",
             "market_line": 38.5,
             "bet_line": 38.5,
-            "price": -116,
+            "price": -114,
             "model_number": 33.0,
             "edge_points": -5.5,
             "edge_sigma": -1.06,
             "floor_confidence": 5.1
-          },
-          {
-            "market": "spread",
-            "period": "full",
-            "side": "UCLA",
-            "market_line": -13.5,
-            "bet_line": 13.5,
-            "price": -104,
-            "model_number": -9.8,
-            "edge_points": 3.7,
-            "edge_sigma": 0.99,
-            "floor_confidence": 5.0
           }
         ],
-        "movement": {}
+        "movement": {
+          "spread": {
+            "from": -13.5,
+            "to": -14.5
+          }
+        }
       },
       {
         "market_spread": -16.5,
@@ -204,7 +209,7 @@
             "side": "Boise State",
             "market_line": -16.5,
             "bet_line": -16.5,
-            "price": -105,
+            "price": -110,
             "model_number": -19.6,
             "edge_points": -3.1,
             "edge_sigma": -0.83,
@@ -372,7 +377,7 @@
         "movement": {}
       }
     ],
-    "fetched_at": "2026-11-30T20:33:17+00:00",
+    "fetched_at": "2026-12-01T08:04:53+00:00",
     "age_hours": 0.0,
     "stale": false,
     "mismatched": false,
@@ -380,8 +385,8 @@
   },
   "running": {
     "caveat": "Numbers come off SP+ and FPI and SRS and Elo.",
-    "updated_at": "2026-11-30T20:33:19+00:00",
-    "board_fetched_at": "2026-11-30T20:33:17+00:00",
+    "updated_at": "2026-12-01T08:04:54+00:00",
+    "board_fetched_at": "2026-12-01T08:04:53+00:00",
     "season": 2026,
     "week": 14,
     "card": [
@@ -400,7 +405,7 @@
         "first_confidence": 7.5,
         "moved_confidence": 0.0,
         "moved_line": null,
-        "days_tracked": 1,
+        "days_tracked": 2,
         "rank": 1,
         "peak_rank": 1,
         "on_board": true,
@@ -434,7 +439,7 @@
         "first_confidence": 6.0,
         "moved_confidence": 0.0,
         "moved_line": null,
-        "days_tracked": 1,
+        "days_tracked": 2,
         "rank": 2,
         "peak_rank": 2,
         "on_board": true,
@@ -459,7 +464,7 @@
         "market": "total",
         "period": "full",
         "line": 39.5,
-        "price": -105,
+        "price": 100,
         "confidence": 5.9,
         "sigma": -1.58,
         "edge_points": -8.2,
@@ -468,7 +473,7 @@
         "first_confidence": 5.9,
         "moved_confidence": 0.0,
         "moved_line": null,
-        "days_tracked": 1,
+        "days_tracked": 2,
         "rank": 3,
         "peak_rank": 3,
         "on_board": true,
@@ -489,20 +494,23 @@
       },
       {
         "matchup": "UCLA Bruins @ Indiana Hoosiers",
-        "side": "Under",
-        "market": "total",
+        "side": "UCLA",
+        "market": "spread",
         "period": "full",
-        "line": 38.5,
+        "line": 14.5,
         "price": -116,
-        "confidence": 5.1,
-        "sigma": -1.06,
-        "edge_points": -5.5,
-        "model_number": 33.0,
+        "confidence": 5.4,
+        "sigma": 1.26,
+        "edge_points": 4.7,
+        "model_number": -9.8,
         "first_seen": "2026-11-30T20:33:17+00:00",
-        "first_confidence": 5.1,
-        "moved_confidence": 0.0,
-        "moved_line": null,
-        "days_tracked": 1,
+        "first_confidence": 5.0,
+        "moved_confidence": 0.4,
+        "moved_line": {
+          "from": 13.5,
+          "to": 14.5
+        },
+        "days_tracked": 2,
         "rank": 4,
         "peak_rank": 4,
         "on_board": true,
@@ -514,11 +522,11 @@
         "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/84.png",
         "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png",
         "defense": {
-          "line": "I got Indiana for 21.5 and UCLA for 11.5. Call it 33.0 on the scoreboard.",
-          "against": "Book's asking 38.5.",
-          "unusual": "That leaves 5.5 points between us, which is a bigger gap than most games on my board.",
+          "line": "I make it Indiana by 10.0, 2.0 of which is just for sleeping at home. Straight off the ratings that's 9.5, and I nudge it for the way my numbers have been landing against the book.",
+          "against": "Book's got it at 14.5.",
+          "unusual": "That leaves 4.5 points between us, which is a bigger gap than most games on my board.",
           "built": "",
-          "text": "I got Indiana for 21.5 and UCLA for 11.5. Call it 33.0 on the scoreboard. Book's asking 38.5. That leaves 5.5 points between us, which is a bigger gap than most games on my board."
+          "text": "I make it Indiana by 10.0, 2.0 of which is just for sleeping at home. Straight off the ratings that's 9.5, and I nudge it for the way my numbers have been landing against the book. Book's got it at 14.5. That leaves 4.5 points between us, which is a bigger gap than most games on my board."
         }
       },
       {
@@ -536,7 +544,7 @@
         "first_confidence": 5.0,
         "moved_confidence": 0.0,
         "moved_line": null,
-        "days_tracked": 1,
+        "days_tracked": 2,
         "rank": 5,
         "peak_rank": 5,
         "on_board": true,
@@ -570,7 +578,7 @@
         "first_confidence": 4.8,
         "moved_confidence": 0.0,
         "moved_line": null,
-        "days_tracked": 1,
+        "days_tracked": 2,
         "rank": 6,
         "peak_rank": 6,
         "on_board": true,
@@ -590,7 +598,42 @@
         }
       }
     ],
-    "dropped": [],
+    "dropped": [
+      {
+        "matchup": "UCLA Bruins @ Indiana Hoosiers",
+        "side": "Under",
+        "market": "total",
+        "period": "full",
+        "line": 38.5,
+        "price": -114,
+        "confidence": 5.1,
+        "sigma": -1.06,
+        "edge_points": -5.5,
+        "model_number": 33.0,
+        "first_seen": "2026-11-30T20:33:17+00:00",
+        "first_confidence": 5.1,
+        "moved_confidence": 0.0,
+        "moved_line": null,
+        "days_tracked": 2,
+        "rank": null,
+        "peak_rank": 4,
+        "on_board": true,
+        "kickoff": "2026-12-06T01:00:00Z",
+        "home_team": "Indiana Hoosiers",
+        "away_team": "UCLA Bruins",
+        "home_school": "Indiana",
+        "away_school": "UCLA",
+        "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/84.png",
+        "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png",
+        "defense": {
+          "line": "I got Indiana for 21.5 and UCLA for 11.5. Call it 33.0 on the scoreboard.",
+          "against": "Book's asking 38.5.",
+          "unusual": "That leaves 5.5 points between us, which is a bigger gap than most games on my board.",
+          "built": "Numbers come off SP+ and FPI and SRS and Elo.",
+          "text": "I got Indiana for 21.5 and UCLA for 11.5. Call it 33.0 on the scoreboard. Book's asking 38.5. That leaves 5.5 points between us, which is a bigger gap than most games on my board. Numbers come off SP+ and FPI and SRS and Elo."
+        }
+      }
+    ],
     "tracked": 14
   },
   "scale": {
@@ -602,8 +645,8 @@
   },
   "live": null,
   "lock_id": "96b38fe625f4",
-  "board_fetched_at": "2026-11-30T20:33:17+00:00",
-  "credits_remaining": 118,
+  "board_fetched_at": "2026-12-01T08:04:53+00:00",
+  "credits_remaining": 497,
   "live_threshold": 7.0,
   "target_picks": 6,
   "breakeven": 52.4,
