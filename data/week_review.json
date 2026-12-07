@@ -1,53 +1,22 @@
 {
   "season": 2026,
-  "week": 14,
-  "reviewed_at": "2026-12-01T08:04:54+00:00",
-  "games_scored": 1,
+  "week": 15,
+  "reviewed_at": "2026-12-07T14:19:16+00:00",
+  "games_scored": 0,
   "games_unmatched": [
-    "North Texas Mean Green @ UTSA Roadrunners",
-    "Toledo Rockets @ Buffalo Bulls",
-    "North Dakota State Bison @ New Mexico Lobos",
-    "UCLA Bruins @ Indiana Hoosiers",
-    "San Diego State Aztecs @ Boise State Broncos",
-    "Texas Longhorns @ Georgia Bulldogs",
-    "Wake Forest Demon Deacons @ Miami Hurricanes",
-    "Jacksonville State Gamecocks @ Liberty Flames"
+    "Navy Midshipmen @ Army Black Knights"
   ],
   "summary": {
-    "spread": {
-      "games": 1,
-      "mean_error": -32.2,
-      "mean_absolute_error": 32.2,
-      "median_absolute_error": 32.2,
-      "worst": -32.2
-    },
-    "total": {
-      "games": 1,
-      "mean_error": 7.6,
-      "mean_absolute_error": 7.6,
-      "median_absolute_error": 7.6,
-      "worst": 7.6
-    },
+    "spread": null,
+    "total": null,
     "on_big_spreads": {
       "games": 0,
       "mean_absolute_error": null
     },
     "on_close_games": {
-      "games": 1,
-      "mean_absolute_error": 32.2
+      "games": 0,
+      "mean_absolute_error": null
     }
   },
-  "games": [
-    {
-      "matchup": "Louisiana Tech Bulldogs @ Georgia Southern Eagles",
-      "home_score": 41.0,
-      "away_score": 3.0,
-      "actual_margin": 38.0,
-      "actual_total": 44.0,
-      "model_margin": 5.8,
-      "spread_error": -32.2,
-      "model_total": 51.6,
-      "total_error": 7.6
-    }
-  ]
+  "games": []
 }

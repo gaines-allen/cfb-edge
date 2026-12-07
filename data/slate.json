@@ -1,75 +1,75 @@
 {
-  "built_at": "2026-12-01T08:04:54+00:00",
+  "built_at": "2026-12-07T14:19:16+00:00",
   "season": 2026,
-  "week": 14,
+  "week": 15,
   "hfa": 2.2,
-  "board_fetched_at": "2026-12-01T08:04:53+00:00",
+  "board_fetched_at": "2026-12-07T14:19:15+00:00",
   "warning": null,
-  "games_on_board": 11,
-  "games_with_candidates": 9,
+  "games_on_board": 41,
+  "games_with_candidates": 1,
   "games_dropped": [],
-  "games_outside_week": 1,
+  "games_outside_week": 40,
   "unrated_schools": [],
   "unmapped_names": {},
   "min_edge": 1.5,
   "calibration": {
-    "measured_at": "2026-11-25T23:50:21+00:00",
+    "measured_at": "2026-12-07T14:19:16+00:00",
     "season": 2026,
-    "week": 13,
+    "week": 15,
     "totals": {
-      "n": 69,
-      "bias": -0.265,
-      "median": -0.3,
-      "sigma": 5.189
+      "n": 41,
+      "bias": 0.632,
+      "median": 0.3,
+      "sigma": 6.71
     },
     "spreads": {
-      "n": 69,
-      "bias": 0.281,
-      "median": 1.2,
-      "sigma": 3.725
+      "n": 41,
+      "bias": -2.512,
+      "median": -2.9,
+      "sigma": 4.811
     },
     "note": "Bias is subtracted from the model number. Sigma converts a points gap into a z score. Re-measure when ratings update, which in season means weekly."
   },
   "slate": [
     {
-      "event_id": "12e7bc89aa0d4e8b7670d859e27b4aa2",
-      "kickoff": "2026-12-06T01:00:00Z",
-      "matchup": "North Texas Mean Green @ UTSA Roadrunners",
-      "home_team": "UTSA Roadrunners",
-      "away_team": "North Texas Mean Green",
-      "neutral_site": false,
+      "event_id": "ea19c798fc1f9c5f8c38a3a60be9448f",
+      "kickoff": "2026-12-12T20:00:00Z",
+      "matchup": "Navy Midshipmen @ Army Black Knights",
+      "home_team": "Army Black Knights",
+      "away_team": "Navy Midshipmen",
+      "neutral_site": true,
       "model": {
-        "home_team": "UTSA",
-        "away_team": "North Texas",
-        "projected_spread": -1.9,
-        "projected_total": 69.7,
-        "projected_h1_spread": -1.0,
-        "projected_h1_total": 32.8,
-        "hfa_applied": 2.2,
-        "coherence_gap": 0.6,
+        "home_team": "Army",
+        "away_team": "Navy",
+        "projected_spread": 1.0,
+        "projected_total": 68.4,
+        "projected_h1_spread": 0.6,
+        "projected_h1_total": 32.1,
+        "hfa_applied": 0.0,
+        "coherence_gap": 1.5,
         "inputs": {
-          "raw_spread": -1.6,
-          "raw_home_points": 35.2,
-          "raw_away_points": 34.2,
-          "home_rating": 1.64,
-          "away_rating": 2.28,
-          "home_points": 35.8,
-          "away_points": 33.9,
+          "raw_spread": -1.5,
+          "raw_home_points": 34.5,
+          "raw_away_points": 34.5,
+          "home_rating": -1.81,
+          "away_rating": -3.32,
+          "home_points": 33.7,
+          "away_points": 34.7,
           "home_components": {
-            "sp": 3.9,
-            "sp_off": 30.7,
-            "sp_def": 26.5,
-            "fpi": -1.449,
-            "srs": 0.6,
-            "elo": 1531
+            "sp": -1.8,
+            "sp_off": 28.3,
+            "sp_def": 30.4,
+            "fpi": -3.054,
+            "srs": -1.1,
+            "elo": 1497
           },
           "away_components": {
-            "sp": 2,
-            "sp_off": 34.7,
-            "sp_def": 31.5,
-            "fpi": 1.425,
-            "srs": 2.8,
-            "elo": 1615
+            "sp": -2.4,
+            "sp_off": 31.1,
+            "sp_def": 33.2,
+            "fpi": -4.322,
+            "srs": -5.5,
+            "elo": 1485
           }
         },
         "confidence_inputs": {
@@ -84,576 +84,24 @@
           "market": "total",
           "period": "full",
           "side": "Over",
-          "market_line": 54.5,
-          "bet_line": 54.5,
+          "market_line": 37.5,
+          "bet_line": 37.5,
           "price": -106,
-          "model_number": 69.7,
-          "edge_points": 15.2,
-          "edge_sigma": 2.93,
+          "model_number": 68.4,
+          "edge_points": 30.9,
+          "edge_sigma": 4.61,
           "floor_confidence": 7.5
         },
         {
           "market": "spread",
           "period": "full",
-          "side": "North Texas",
-          "market_line": -7.5,
-          "bet_line": 7.5,
-          "price": -110,
-          "model_number": -1.9,
-          "edge_points": 5.6,
-          "edge_sigma": 1.5,
-          "floor_confidence": 5.8
-        }
-      ]
-    },
-    {
-      "event_id": "b068208fbe9e48086225135cd7490938",
-      "kickoff": "2026-12-05T17:00:00Z",
-      "matchup": "Toledo Rockets @ Buffalo Bulls",
-      "home_team": "Buffalo Bulls",
-      "away_team": "Toledo Rockets",
-      "neutral_site": true,
-      "model": {
-        "home_team": "Buffalo",
-        "away_team": "Toledo",
-        "projected_spread": 9.2,
-        "projected_total": 40.7,
-        "projected_h1_spread": 5.1,
-        "projected_h1_total": 19.1,
-        "hfa_applied": 0.0,
-        "coherence_gap": 2.3,
-        "inputs": {
-          "raw_spread": 9.5,
-          "raw_home_points": 14.3,
-          "raw_away_points": 26.1,
-          "home_rating": -7.69,
-          "away_rating": 1.86,
-          "home_points": 15.8,
-          "away_points": 24.9,
-          "home_components": {
-            "sp": -5.7,
-            "sp_off": 19.8,
-            "sp_def": 25.7,
-            "fpi": -10.487,
-            "srs": -10.5,
-            "elo": 1399
-          },
-          "away_components": {
-            "sp": 6.2,
-            "sp_off": 27.4,
-            "sp_def": 21.5,
-            "fpi": -3.123,
-            "srs": -1.8,
-            "elo": 1552
-          }
-        },
-        "confidence_inputs": {
-          "ratings_present_home": 4,
-          "ratings_present_away": 4,
-          "calibrated": true
-        }
-      },
-      "incoherent": false,
-      "candidates": [
-        {
-          "market": "total",
-          "period": "full",
-          "side": "Under",
-          "market_line": 49.5,
-          "bet_line": 49.5,
-          "price": -110,
-          "model_number": 40.7,
-          "edge_points": -8.8,
-          "edge_sigma": -1.7,
-          "floor_confidence": 6.0
-        },
-        {
-          "market": "spread",
-          "period": "full",
-          "side": "Toledo",
-          "market_line": 7.5,
-          "bet_line": -7.5,
-          "price": 100,
-          "model_number": 9.2,
-          "edge_points": 1.7,
-          "edge_sigma": 0.46,
-          "floor_confidence": 4.2
-        }
-      ]
-    },
-    {
-      "event_id": "30ee5ae0bc59c273c7af14e8d87d3e05",
-      "kickoff": "2026-12-05T02:00:00Z",
-      "matchup": "North Dakota State Bison @ New Mexico Lobos",
-      "home_team": "New Mexico Lobos",
-      "away_team": "North Dakota State Bison",
-      "neutral_site": false,
-      "model": {
-        "home_team": "New Mexico",
-        "away_team": "North Dakota State",
-        "projected_spread": -7.6,
-        "projected_total": 31.3,
-        "projected_h1_spread": -4.2,
-        "projected_h1_total": 14.7,
-        "hfa_applied": 2.2,
-        "coherence_gap": 2.7,
-        "inputs": {
-          "raw_spread": -7.3,
-          "raw_home_points": 17.8,
-          "raw_away_points": 13.2,
-          "home_rating": 10.53,
-          "away_rating": 5.47,
-          "home_points": 19.4,
-          "away_points": 11.9,
-          "home_components": {
-            "sp": 15,
-            "sp_off": 28.5,
-            "sp_def": 13.2,
-            "fpi": 6.544,
-            "srs": 6.2,
-            "elo": 1725
-          },
-          "away_components": {
-            "sp": 11.2,
-            "sp_off": 27,
-            "sp_def": 16.3,
-            "fpi": -0.609,
-            "srs": 0.9,
-            "elo": 1601
-          }
-        },
-        "confidence_inputs": {
-          "ratings_present_home": 4,
-          "ratings_present_away": 4,
-          "calibrated": true
-        }
-      },
-      "incoherent": false,
-      "candidates": [
-        {
-          "market": "total",
-          "period": "full",
-          "side": "Under",
-          "market_line": 39.5,
-          "bet_line": 39.5,
-          "price": 100,
-          "model_number": 31.3,
-          "edge_points": -8.2,
-          "edge_sigma": -1.58,
-          "floor_confidence": 5.9
-        }
-      ]
-    },
-    {
-      "event_id": "95fd102b4a525d900e4ef4991a705bba",
-      "kickoff": "2026-12-06T01:00:00Z",
-      "matchup": "UCLA Bruins @ Indiana Hoosiers",
-      "home_team": "Indiana Hoosiers",
-      "away_team": "UCLA Bruins",
-      "neutral_site": false,
-      "model": {
-        "home_team": "Indiana",
-        "away_team": "UCLA",
-        "projected_spread": -9.8,
-        "projected_total": 33.0,
-        "projected_h1_spread": -5.4,
-        "projected_h1_total": 15.5,
-        "hfa_applied": 2.2,
-        "coherence_gap": 3.4,
-        "inputs": {
-          "raw_spread": -9.5,
-          "raw_home_points": 19.4,
-          "raw_away_points": 13.3,
-          "home_rating": 20.63,
-          "away_rating": 13.38,
-          "home_points": 21.4,
-          "away_points": 11.6,
-          "home_components": {
-            "sp": 22.2,
-            "sp_off": 33.5,
-            "sp_def": 10.6,
-            "fpi": 21.092,
-            "srs": 15.8,
-            "elo": 2052
-          },
-          "away_components": {
-            "sp": 17.3,
-            "sp_off": 29.7,
-            "sp_def": 12.9,
-            "fpi": 10.012,
-            "srs": 12.3,
-            "elo": 1657
-          }
-        },
-        "confidence_inputs": {
-          "ratings_present_home": 4,
-          "ratings_present_away": 4,
-          "calibrated": true
-        }
-      },
-      "incoherent": false,
-      "candidates": [
-        {
-          "market": "total",
-          "period": "full",
-          "side": "Under",
-          "market_line": 38.5,
-          "bet_line": 38.5,
-          "price": -114,
-          "model_number": 33.0,
-          "edge_points": -5.5,
-          "edge_sigma": -1.06,
-          "floor_confidence": 5.1
-        },
-        {
-          "market": "spread",
-          "period": "full",
-          "side": "UCLA",
-          "market_line": -14.5,
-          "bet_line": 14.5,
-          "price": -116,
-          "model_number": -9.8,
-          "edge_points": 4.7,
-          "edge_sigma": 1.26,
-          "floor_confidence": 5.4
-        }
-      ]
-    },
-    {
-      "event_id": "a91ec7ebf1a48ebc073c185bcc4feff5",
-      "kickoff": "2026-12-05T01:00:00Z",
-      "matchup": "San Diego State Aztecs @ Boise State Broncos",
-      "home_team": "Boise State Broncos",
-      "away_team": "San Diego State Aztecs",
-      "neutral_site": false,
-      "model": {
-        "home_team": "Boise State",
-        "away_team": "San Diego State",
-        "projected_spread": -19.6,
-        "projected_total": 62.6,
-        "projected_h1_spread": -10.8,
-        "projected_h1_total": 29.4,
-        "hfa_applied": 2.2,
-        "coherence_gap": 0.2,
-        "inputs": {
-          "raw_spread": -19.3,
-          "raw_home_points": 40.7,
-          "raw_away_points": 21.6,
-          "home_rating": 11.89,
-          "away_rating": -5.22,
-          "home_points": 41.1,
-          "away_points": 21.5,
-          "home_components": {
-            "sp": 14.4,
-            "sp_off": 39.4,
-            "sp_def": 26.4,
-            "fpi": 9.396,
-            "srs": 11.8,
-            "elo": 1676
-          },
-          "away_components": {
-            "sp": -4.8,
-            "sp_off": 22.2,
-            "sp_def": 28.3,
-            "fpi": -6.59,
-            "srs": -3.9,
-            "elo": 1342
-          }
-        },
-        "confidence_inputs": {
-          "ratings_present_home": 4,
-          "ratings_present_away": 4,
-          "calibrated": true
-        }
-      },
-      "incoherent": false,
-      "candidates": [
-        {
-          "market": "total",
-          "period": "full",
-          "side": "Over",
-          "market_line": 57.5,
-          "bet_line": 57.5,
+          "side": "Navy",
+          "market_line": -1.5,
+          "bet_line": 1.5,
           "price": -115,
-          "model_number": 62.6,
-          "edge_points": 5.1,
-          "edge_sigma": 0.98,
-          "floor_confidence": 5.0
-        },
-        {
-          "market": "spread",
-          "period": "full",
-          "side": "Boise State",
-          "market_line": -16.5,
-          "bet_line": -16.5,
-          "price": -110,
-          "model_number": -19.6,
-          "edge_points": -3.1,
-          "edge_sigma": -0.83,
-          "floor_confidence": 4.7
-        }
-      ]
-    },
-    {
-      "event_id": "10779f897a0eba5e7c3d5805ba179cdf",
-      "kickoff": "2026-12-05T21:00:00Z",
-      "matchup": "Texas Longhorns @ Georgia Bulldogs",
-      "home_team": "Georgia Bulldogs",
-      "away_team": "Texas Longhorns",
-      "neutral_site": true,
-      "model": {
-        "home_team": "Georgia",
-        "away_team": "Texas",
-        "projected_spread": -8.1,
-        "projected_total": 40.1,
-        "projected_h1_spread": -4.5,
-        "projected_h1_total": 18.8,
-        "hfa_applied": 0.0,
-        "coherence_gap": 3.4,
-        "inputs": {
-          "raw_spread": -7.8,
-          "raw_home_points": 25.5,
-          "raw_away_points": 14.3,
-          "home_rating": 32.02,
-          "away_rating": 24.2,
-          "home_points": 24.1,
-          "away_points": 16.0,
-          "home_components": {
-            "sp": 35.7,
-            "sp_off": 42.4,
-            "sp_def": 7.4,
-            "fpi": 30.037,
-            "srs": 26.9,
-            "elo": 2266
-          },
-          "away_components": {
-            "sp": 25.3,
-            "sp_off": 33.9,
-            "sp_def": 10.1,
-            "fpi": 25.147,
-            "srs": 22.3,
-            "elo": 2017
-          }
-        },
-        "confidence_inputs": {
-          "ratings_present_home": 4,
-          "ratings_present_away": 4,
-          "calibrated": true
-        }
-      },
-      "incoherent": false,
-      "candidates": [
-        {
-          "market": "total",
-          "period": "full",
-          "side": "Under",
-          "market_line": 44.5,
-          "bet_line": 44.5,
-          "price": -110,
-          "model_number": 40.1,
-          "edge_points": -4.4,
-          "edge_sigma": -0.85,
-          "floor_confidence": 4.8
-        }
-      ]
-    },
-    {
-      "event_id": "948338a4774b4264af4f2c4b4d603099",
-      "kickoff": "2026-12-05T00:00:00Z",
-      "matchup": "Louisiana Tech Bulldogs @ Georgia Southern Eagles",
-      "home_team": "Georgia Southern Eagles",
-      "away_team": "Louisiana Tech Bulldogs",
-      "neutral_site": false,
-      "model": {
-        "home_team": "Georgia Southern",
-        "away_team": "Louisiana Tech",
-        "projected_spread": -5.8,
-        "projected_total": 51.6,
-        "projected_h1_spread": -3.2,
-        "projected_h1_total": 24.3,
-        "hfa_applied": 2.2,
-        "coherence_gap": 1.6,
-        "inputs": {
-          "raw_spread": -5.5,
-          "raw_home_points": 27.6,
-          "raw_away_points": 23.7,
-          "home_rating": 5.66,
-          "away_rating": 2.33,
-          "home_points": 28.7,
-          "away_points": 22.9,
-          "home_components": {
-            "sp": 7.8,
-            "sp_off": 30.3,
-            "sp_def": 21.4,
-            "fpi": 2.474,
-            "srs": 3.2,
-            "elo": 1723
-          },
-          "away_components": {
-            "sp": 3.8,
-            "sp_off": 29.3,
-            "sp_def": 24.3,
-            "fpi": -0.143,
-            "srs": 2.3,
-            "elo": 1549
-          }
-        },
-        "confidence_inputs": {
-          "ratings_present_home": 4,
-          "ratings_present_away": 4,
-          "calibrated": true
-        }
-      },
-      "incoherent": false,
-      "candidates": [
-        {
-          "market": "spread",
-          "period": "full",
-          "side": "Georgia Southern",
-          "market_line": -2.5,
-          "bet_line": -2.5,
-          "price": -122,
-          "model_number": -5.8,
-          "edge_points": -3.3,
-          "edge_sigma": -0.89,
-          "floor_confidence": 4.8
-        }
-      ]
-    },
-    {
-      "event_id": "7343d0c535f8836e761813fdfa88c9f1",
-      "kickoff": "2026-12-05T17:00:00Z",
-      "matchup": "Wake Forest Demon Deacons @ Miami Hurricanes",
-      "home_team": "Miami Hurricanes",
-      "away_team": "Wake Forest Demon Deacons",
-      "neutral_site": true,
-      "model": {
-        "home_team": "Miami",
-        "away_team": "Wake Forest",
-        "projected_spread": -1.4,
-        "projected_total": 61.7,
-        "projected_h1_spread": -0.8,
-        "projected_h1_total": 29.0,
-        "hfa_applied": 0.0,
-        "coherence_gap": 0.1,
-        "inputs": {
-          "raw_spread": -1.1,
-          "raw_home_points": 31.2,
-          "raw_away_points": 30.2,
-          "home_rating": 23.59,
-          "away_rating": 22.54,
-          "home_points": 31.6,
-          "away_points": 30.1,
-          "home_components": {
-            "sp": 26.4,
-            "sp_off": 42.6,
-            "sp_def": 17.2,
-            "fpi": 24.375,
-            "srs": 18.1,
-            "elo": 1999
-          },
-          "away_components": {
-            "sp": 25.7,
-            "sp_off": 40,
-            "sp_def": 15.6,
-            "fpi": 20.992,
-            "srs": 18.3,
-            "elo": 2016
-          }
-        },
-        "confidence_inputs": {
-          "ratings_present_home": 4,
-          "ratings_present_away": 4,
-          "calibrated": true
-        }
-      },
-      "incoherent": false,
-      "candidates": [
-        {
-          "market": "total",
-          "period": "full",
-          "side": "Over",
-          "market_line": 58.5,
-          "bet_line": 58.5,
-          "price": -105,
-          "model_number": 61.7,
-          "edge_points": 3.2,
-          "edge_sigma": 0.62,
-          "floor_confidence": 4.4
-        },
-        {
-          "market": "spread",
-          "period": "full",
-          "side": "Wake Forest",
-          "market_line": -3.5,
-          "bet_line": 3.5,
-          "price": -114,
-          "model_number": -1.4,
-          "edge_points": 2.1,
-          "edge_sigma": 0.56,
-          "floor_confidence": 4.3
-        }
-      ]
-    },
-    {
-      "event_id": "b1917ee07022b77bfd3b3d8be9123f28",
-      "kickoff": "2026-12-04T23:00:00Z",
-      "matchup": "Jacksonville State Gamecocks @ Liberty Flames",
-      "home_team": "Liberty Flames",
-      "away_team": "Jacksonville State Gamecocks",
-      "neutral_site": false,
-      "model": {
-        "home_team": "Liberty",
-        "away_team": "Jacksonville State",
-        "projected_spread": -14.5,
-        "projected_total": 50.5,
-        "projected_h1_spread": -8.0,
-        "projected_h1_total": 23.7,
-        "hfa_applied": 2.2,
-        "coherence_gap": 0.6,
-        "inputs": {
-          "raw_spread": -14.2,
-          "raw_home_points": 32.5,
-          "raw_away_points": 17.7,
-          "home_rating": 12.27,
-          "away_rating": 0.24,
-          "home_points": 32.5,
-          "away_points": 18.0,
-          "home_components": {
-            "sp": 19.7,
-            "sp_off": 35.6,
-            "sp_def": 16.5,
-            "fpi": 4.445,
-            "srs": 5.1,
-            "elo": 1819
-          },
-          "away_components": {
-            "sp": 5.1,
-            "sp_off": 28.2,
-            "sp_def": 23.9,
-            "fpi": -5.144,
-            "srs": -3.8,
-            "elo": 1497
-          }
-        },
-        "confidence_inputs": {
-          "ratings_present_home": 4,
-          "ratings_present_away": 4,
-          "calibrated": true
-        }
-      },
-      "incoherent": false,
-      "candidates": [
-        {
-          "market": "spread",
-          "period": "full",
-          "side": "Liberty",
-          "market_line": -12.5,
-          "bet_line": -12.5,
-          "price": -112,
-          "model_number": -14.5,
-          "edge_points": -2.0,
-          "edge_sigma": -0.54,
+          "model_number": 1.0,
+          "edge_points": 2.5,
+          "edge_sigma": 0.52,
           "floor_confidence": 4.3
         }
       ]

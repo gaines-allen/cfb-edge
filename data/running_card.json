@@ -1,539 +1,75 @@
 {
-  "updated_at": "2026-12-01T08:04:54+00:00",
-  "board_fetched_at": "2026-12-01T08:04:53+00:00",
+  "updated_at": "2026-12-07T14:19:16+00:00",
+  "board_fetched_at": "2026-12-07T14:19:15+00:00",
   "season": 2026,
-  "week": 14,
+  "week": 15,
   "top_n": 6,
   "leans": {
-    "12e7bc89aa0d4e8b7670d859e27b4aa2|total|full|Over": {
-      "event_id": "12e7bc89aa0d4e8b7670d859e27b4aa2",
-      "matchup": "North Texas Mean Green @ UTSA Roadrunners",
-      "kickoff": "2026-12-06T01:00:00Z",
+    "ea19c798fc1f9c5f8c38a3a60be9448f|total|full|Over": {
+      "event_id": "ea19c798fc1f9c5f8c38a3a60be9448f",
+      "matchup": "Navy Midshipmen @ Army Black Knights",
+      "kickoff": "2026-12-12T20:00:00Z",
       "market": "total",
       "period": "full",
       "side": "Over",
-      "line": 54.5,
-      "market_line": 54.5,
+      "line": 37.5,
+      "market_line": 37.5,
       "price": -106,
       "confidence": 7.5,
-      "sigma": 2.93,
-      "edge_points": 15.2,
-      "model_number": 69.7,
-      "first_seen": "2026-11-30T20:33:17+00:00",
-      "first_line": 54.5,
+      "sigma": 4.61,
+      "edge_points": 30.9,
+      "model_number": 68.4,
+      "first_seen": "2026-12-07T14:19:15+00:00",
+      "first_line": 37.5,
       "first_confidence": 7.5,
       "history": [
         {
-          "at": "2026-11-30T20:33:17+00:00",
-          "line": 54.5,
+          "at": "2026-12-07T14:19:15+00:00",
+          "line": 37.5,
           "confidence": 7.5,
-          "sigma": 2.93
-        },
-        {
-          "at": "2026-12-01T08:04:53+00:00",
-          "line": 54.5,
-          "confidence": 7.5,
-          "sigma": 2.93
+          "sigma": 4.61
         }
       ],
-      "last_seen": "2026-12-01T08:04:53+00:00",
+      "last_seen": "2026-12-07T14:19:15+00:00",
       "on_board": true,
       "second_opinion": false,
       "rank": 1,
       "peak_rank": 1
     },
-    "12e7bc89aa0d4e8b7670d859e27b4aa2|spread|full|North Texas": {
-      "event_id": "12e7bc89aa0d4e8b7670d859e27b4aa2",
-      "matchup": "North Texas Mean Green @ UTSA Roadrunners",
-      "kickoff": "2026-12-06T01:00:00Z",
+    "ea19c798fc1f9c5f8c38a3a60be9448f|spread|full|Navy": {
+      "event_id": "ea19c798fc1f9c5f8c38a3a60be9448f",
+      "matchup": "Navy Midshipmen @ Army Black Knights",
+      "kickoff": "2026-12-12T20:00:00Z",
       "market": "spread",
       "period": "full",
-      "side": "North Texas",
-      "line": 7.5,
-      "market_line": -7.5,
-      "price": -110,
-      "confidence": 5.8,
-      "sigma": 1.5,
-      "edge_points": 5.6,
-      "model_number": -1.9,
-      "first_seen": "2026-11-30T20:33:17+00:00",
-      "first_line": 7.5,
-      "first_confidence": 5.8,
-      "history": [
-        {
-          "at": "2026-11-30T20:33:17+00:00",
-          "line": 7.5,
-          "confidence": 5.8,
-          "sigma": 1.5
-        },
-        {
-          "at": "2026-12-01T08:04:53+00:00",
-          "line": 7.5,
-          "confidence": 5.8,
-          "sigma": 1.5
-        }
-      ],
-      "last_seen": "2026-12-01T08:04:53+00:00",
-      "on_board": true,
-      "second_opinion": true,
-      "rank": null
-    },
-    "b068208fbe9e48086225135cd7490938|total|full|Under": {
-      "event_id": "b068208fbe9e48086225135cd7490938",
-      "matchup": "Toledo Rockets @ Buffalo Bulls",
-      "kickoff": "2026-12-05T17:00:00Z",
-      "market": "total",
-      "period": "full",
-      "side": "Under",
-      "line": 49.5,
-      "market_line": 49.5,
-      "price": -110,
-      "confidence": 6.0,
-      "sigma": -1.7,
-      "edge_points": -8.8,
-      "model_number": 40.7,
-      "first_seen": "2026-11-30T20:33:17+00:00",
-      "first_line": 49.5,
-      "first_confidence": 6.0,
-      "history": [
-        {
-          "at": "2026-11-30T20:33:17+00:00",
-          "line": 49.5,
-          "confidence": 6.0,
-          "sigma": -1.7
-        },
-        {
-          "at": "2026-12-01T08:04:53+00:00",
-          "line": 49.5,
-          "confidence": 6.0,
-          "sigma": -1.7
-        }
-      ],
-      "last_seen": "2026-12-01T08:04:53+00:00",
-      "on_board": true,
-      "second_opinion": false,
-      "rank": 2,
-      "peak_rank": 2
-    },
-    "b068208fbe9e48086225135cd7490938|spread|full|Toledo": {
-      "event_id": "b068208fbe9e48086225135cd7490938",
-      "matchup": "Toledo Rockets @ Buffalo Bulls",
-      "kickoff": "2026-12-05T17:00:00Z",
-      "market": "spread",
-      "period": "full",
-      "side": "Toledo",
-      "line": -7.5,
-      "market_line": 7.5,
-      "price": 100,
-      "confidence": 4.2,
-      "sigma": 0.46,
-      "edge_points": 1.7,
-      "model_number": 9.2,
-      "first_seen": "2026-11-30T20:33:17+00:00",
-      "first_line": -7.5,
-      "first_confidence": 4.2,
-      "history": [
-        {
-          "at": "2026-11-30T20:33:17+00:00",
-          "line": -7.5,
-          "confidence": 4.2,
-          "sigma": 0.46
-        },
-        {
-          "at": "2026-12-01T08:04:53+00:00",
-          "line": -7.5,
-          "confidence": 4.2,
-          "sigma": 0.46
-        }
-      ],
-      "last_seen": "2026-12-01T08:04:53+00:00",
-      "on_board": true,
-      "second_opinion": true,
-      "rank": null
-    },
-    "30ee5ae0bc59c273c7af14e8d87d3e05|total|full|Under": {
-      "event_id": "30ee5ae0bc59c273c7af14e8d87d3e05",
-      "matchup": "North Dakota State Bison @ New Mexico Lobos",
-      "kickoff": "2026-12-05T02:00:00Z",
-      "market": "total",
-      "period": "full",
-      "side": "Under",
-      "line": 39.5,
-      "market_line": 39.5,
-      "price": 100,
-      "confidence": 5.9,
-      "sigma": -1.58,
-      "edge_points": -8.2,
-      "model_number": 31.3,
-      "first_seen": "2026-11-30T20:33:17+00:00",
-      "first_line": 39.5,
-      "first_confidence": 5.9,
-      "history": [
-        {
-          "at": "2026-11-30T20:33:17+00:00",
-          "line": 39.5,
-          "confidence": 5.9,
-          "sigma": -1.58
-        },
-        {
-          "at": "2026-12-01T08:04:53+00:00",
-          "line": 39.5,
-          "confidence": 5.9,
-          "sigma": -1.58
-        }
-      ],
-      "last_seen": "2026-12-01T08:04:53+00:00",
-      "on_board": true,
-      "second_opinion": false,
-      "rank": 3,
-      "peak_rank": 3
-    },
-    "95fd102b4a525d900e4ef4991a705bba|total|full|Under": {
-      "event_id": "95fd102b4a525d900e4ef4991a705bba",
-      "matchup": "UCLA Bruins @ Indiana Hoosiers",
-      "kickoff": "2026-12-06T01:00:00Z",
-      "market": "total",
-      "period": "full",
-      "side": "Under",
-      "line": 38.5,
-      "market_line": 38.5,
-      "price": -114,
-      "confidence": 5.1,
-      "sigma": -1.06,
-      "edge_points": -5.5,
-      "model_number": 33.0,
-      "first_seen": "2026-11-30T20:33:17+00:00",
-      "first_line": 38.5,
-      "first_confidence": 5.1,
-      "history": [
-        {
-          "at": "2026-11-30T20:33:17+00:00",
-          "line": 38.5,
-          "confidence": 5.1,
-          "sigma": -1.06
-        },
-        {
-          "at": "2026-12-01T08:04:53+00:00",
-          "line": 38.5,
-          "confidence": 5.1,
-          "sigma": -1.06
-        }
-      ],
-      "last_seen": "2026-12-01T08:04:53+00:00",
-      "on_board": true,
-      "second_opinion": true,
-      "rank": null,
-      "peak_rank": 4
-    },
-    "95fd102b4a525d900e4ef4991a705bba|spread|full|UCLA": {
-      "event_id": "95fd102b4a525d900e4ef4991a705bba",
-      "matchup": "UCLA Bruins @ Indiana Hoosiers",
-      "kickoff": "2026-12-06T01:00:00Z",
-      "market": "spread",
-      "period": "full",
-      "side": "UCLA",
-      "line": 14.5,
-      "market_line": -14.5,
-      "price": -116,
-      "confidence": 5.4,
-      "sigma": 1.26,
-      "edge_points": 4.7,
-      "model_number": -9.8,
-      "first_seen": "2026-11-30T20:33:17+00:00",
-      "first_line": 13.5,
-      "first_confidence": 5.0,
-      "history": [
-        {
-          "at": "2026-11-30T20:33:17+00:00",
-          "line": 13.5,
-          "confidence": 5.0,
-          "sigma": 0.99
-        },
-        {
-          "at": "2026-12-01T08:04:53+00:00",
-          "line": 14.5,
-          "confidence": 5.4,
-          "sigma": 1.26
-        }
-      ],
-      "last_seen": "2026-12-01T08:04:53+00:00",
-      "on_board": true,
-      "second_opinion": false,
-      "rank": 4,
-      "peak_rank": 4
-    },
-    "a91ec7ebf1a48ebc073c185bcc4feff5|total|full|Over": {
-      "event_id": "a91ec7ebf1a48ebc073c185bcc4feff5",
-      "matchup": "San Diego State Aztecs @ Boise State Broncos",
-      "kickoff": "2026-12-05T01:00:00Z",
-      "market": "total",
-      "period": "full",
-      "side": "Over",
-      "line": 57.5,
-      "market_line": 57.5,
+      "side": "Navy",
+      "line": 1.5,
+      "market_line": -1.5,
       "price": -115,
-      "confidence": 5.0,
-      "sigma": 0.98,
-      "edge_points": 5.1,
-      "model_number": 62.6,
-      "first_seen": "2026-11-30T20:33:17+00:00",
-      "first_line": 57.5,
-      "first_confidence": 5.0,
-      "history": [
-        {
-          "at": "2026-11-30T20:33:17+00:00",
-          "line": 57.5,
-          "confidence": 5.0,
-          "sigma": 0.98
-        },
-        {
-          "at": "2026-12-01T08:04:53+00:00",
-          "line": 57.5,
-          "confidence": 5.0,
-          "sigma": 0.98
-        }
-      ],
-      "last_seen": "2026-12-01T08:04:53+00:00",
-      "on_board": true,
-      "second_opinion": false,
-      "rank": 5,
-      "peak_rank": 5
-    },
-    "a91ec7ebf1a48ebc073c185bcc4feff5|spread|full|Boise State": {
-      "event_id": "a91ec7ebf1a48ebc073c185bcc4feff5",
-      "matchup": "San Diego State Aztecs @ Boise State Broncos",
-      "kickoff": "2026-12-05T01:00:00Z",
-      "market": "spread",
-      "period": "full",
-      "side": "Boise State",
-      "line": -16.5,
-      "market_line": -16.5,
-      "price": -110,
-      "confidence": 4.7,
-      "sigma": -0.83,
-      "edge_points": -3.1,
-      "model_number": -19.6,
-      "first_seen": "2026-11-30T20:33:17+00:00",
-      "first_line": -16.5,
-      "first_confidence": 4.7,
-      "history": [
-        {
-          "at": "2026-11-30T20:33:17+00:00",
-          "line": -16.5,
-          "confidence": 4.7,
-          "sigma": -0.83
-        },
-        {
-          "at": "2026-12-01T08:04:53+00:00",
-          "line": -16.5,
-          "confidence": 4.7,
-          "sigma": -0.83
-        }
-      ],
-      "last_seen": "2026-12-01T08:04:53+00:00",
-      "on_board": true,
-      "second_opinion": true,
-      "rank": null
-    },
-    "10779f897a0eba5e7c3d5805ba179cdf|total|full|Under": {
-      "event_id": "10779f897a0eba5e7c3d5805ba179cdf",
-      "matchup": "Texas Longhorns @ Georgia Bulldogs",
-      "kickoff": "2026-12-05T21:00:00Z",
-      "market": "total",
-      "period": "full",
-      "side": "Under",
-      "line": 44.5,
-      "market_line": 44.5,
-      "price": -110,
-      "confidence": 4.8,
-      "sigma": -0.85,
-      "edge_points": -4.4,
-      "model_number": 40.1,
-      "first_seen": "2026-11-30T20:33:17+00:00",
-      "first_line": 44.5,
-      "first_confidence": 4.8,
-      "history": [
-        {
-          "at": "2026-11-30T20:33:17+00:00",
-          "line": 44.5,
-          "confidence": 4.8,
-          "sigma": -0.85
-        },
-        {
-          "at": "2026-12-01T08:04:53+00:00",
-          "line": 44.5,
-          "confidence": 4.8,
-          "sigma": -0.85
-        }
-      ],
-      "last_seen": "2026-12-01T08:04:53+00:00",
-      "on_board": true,
-      "second_opinion": false,
-      "rank": 6,
-      "peak_rank": 6
-    },
-    "948338a4774b4264af4f2c4b4d603099|spread|full|Georgia Southern": {
-      "event_id": "948338a4774b4264af4f2c4b4d603099",
-      "matchup": "Louisiana Tech Bulldogs @ Georgia Southern Eagles",
-      "kickoff": "2026-12-05T00:00:00Z",
-      "market": "spread",
-      "period": "full",
-      "side": "Georgia Southern",
-      "line": -2.5,
-      "market_line": -2.5,
-      "price": -122,
-      "confidence": 4.8,
-      "sigma": -0.89,
-      "edge_points": -3.3,
-      "model_number": -5.8,
-      "first_seen": "2026-11-30T20:33:17+00:00",
-      "first_line": -2.5,
-      "first_confidence": 4.8,
-      "history": [
-        {
-          "at": "2026-11-30T20:33:17+00:00",
-          "line": -2.5,
-          "confidence": 4.8,
-          "sigma": -0.89
-        },
-        {
-          "at": "2026-12-01T08:04:53+00:00",
-          "line": -2.5,
-          "confidence": 4.8,
-          "sigma": -0.89
-        }
-      ],
-      "last_seen": "2026-12-01T08:04:53+00:00",
-      "on_board": true,
-      "second_opinion": false,
-      "rank": 7,
-      "peak_rank": 7
-    },
-    "7343d0c535f8836e761813fdfa88c9f1|total|full|Over": {
-      "event_id": "7343d0c535f8836e761813fdfa88c9f1",
-      "matchup": "Wake Forest Demon Deacons @ Miami Hurricanes",
-      "kickoff": "2026-12-05T17:00:00Z",
-      "market": "total",
-      "period": "full",
-      "side": "Over",
-      "line": 58.5,
-      "market_line": 58.5,
-      "price": -105,
-      "confidence": 4.4,
-      "sigma": 0.62,
-      "edge_points": 3.2,
-      "model_number": 61.7,
-      "first_seen": "2026-11-30T20:33:17+00:00",
-      "first_line": 58.5,
-      "first_confidence": 4.4,
-      "history": [
-        {
-          "at": "2026-11-30T20:33:17+00:00",
-          "line": 58.5,
-          "confidence": 4.4,
-          "sigma": 0.62
-        },
-        {
-          "at": "2026-12-01T08:04:53+00:00",
-          "line": 58.5,
-          "confidence": 4.4,
-          "sigma": 0.62
-        }
-      ],
-      "last_seen": "2026-12-01T08:04:53+00:00",
-      "on_board": true,
-      "second_opinion": false,
-      "rank": 8,
-      "peak_rank": 8
-    },
-    "7343d0c535f8836e761813fdfa88c9f1|spread|full|Wake Forest": {
-      "event_id": "7343d0c535f8836e761813fdfa88c9f1",
-      "matchup": "Wake Forest Demon Deacons @ Miami Hurricanes",
-      "kickoff": "2026-12-05T17:00:00Z",
-      "market": "spread",
-      "period": "full",
-      "side": "Wake Forest",
-      "line": 3.5,
-      "market_line": -3.5,
-      "price": -114,
       "confidence": 4.3,
-      "sigma": 0.56,
-      "edge_points": 2.1,
-      "model_number": -1.4,
-      "first_seen": "2026-11-30T20:33:17+00:00",
-      "first_line": 3.5,
+      "sigma": 0.52,
+      "edge_points": 2.5,
+      "model_number": 1.0,
+      "first_seen": "2026-12-07T14:19:15+00:00",
+      "first_line": 1.5,
       "first_confidence": 4.3,
       "history": [
         {
-          "at": "2026-11-30T20:33:17+00:00",
-          "line": 3.5,
+          "at": "2026-12-07T14:19:15+00:00",
+          "line": 1.5,
           "confidence": 4.3,
-          "sigma": 0.56
-        },
-        {
-          "at": "2026-12-01T08:04:53+00:00",
-          "line": 3.5,
-          "confidence": 4.3,
-          "sigma": 0.56
+          "sigma": 0.52
         }
       ],
-      "last_seen": "2026-12-01T08:04:53+00:00",
+      "last_seen": "2026-12-07T14:19:15+00:00",
       "on_board": true,
       "second_opinion": true,
       "rank": null
-    },
-    "b1917ee07022b77bfd3b3d8be9123f28|spread|full|Liberty": {
-      "event_id": "b1917ee07022b77bfd3b3d8be9123f28",
-      "matchup": "Jacksonville State Gamecocks @ Liberty Flames",
-      "kickoff": "2026-12-04T23:00:00Z",
-      "market": "spread",
-      "period": "full",
-      "side": "Liberty",
-      "line": -12.5,
-      "market_line": -12.5,
-      "price": -112,
-      "confidence": 4.3,
-      "sigma": -0.54,
-      "edge_points": -2.0,
-      "model_number": -14.5,
-      "first_seen": "2026-11-30T20:33:17+00:00",
-      "first_line": -12.5,
-      "first_confidence": 4.3,
-      "history": [
-        {
-          "at": "2026-11-30T20:33:17+00:00",
-          "line": -12.5,
-          "confidence": 4.3,
-          "sigma": -0.54
-        },
-        {
-          "at": "2026-12-01T08:04:53+00:00",
-          "line": -12.5,
-          "confidence": 4.3,
-          "sigma": -0.54
-        }
-      ],
-      "last_seen": "2026-12-01T08:04:53+00:00",
-      "on_board": true,
-      "second_opinion": false,
-      "rank": 9,
-      "peak_rank": 9
     }
   },
   "card": [
-    "12e7bc89aa0d4e8b7670d859e27b4aa2|total|full|Over",
-    "b068208fbe9e48086225135cd7490938|total|full|Under",
-    "30ee5ae0bc59c273c7af14e8d87d3e05|total|full|Under",
-    "95fd102b4a525d900e4ef4991a705bba|spread|full|UCLA",
-    "a91ec7ebf1a48ebc073c185bcc4feff5|total|full|Over",
-    "10779f897a0eba5e7c3d5805ba179cdf|total|full|Under"
+    "ea19c798fc1f9c5f8c38a3a60be9448f|total|full|Over"
   ],
-  "watch": [
-    "948338a4774b4264af4f2c4b4d603099|spread|full|Georgia Southern",
-    "7343d0c535f8836e761813fdfa88c9f1|total|full|Over",
-    "b1917ee07022b77bfd3b3d8be9123f28|spread|full|Liberty"
-  ],
-  "dropped": [
-    "95fd102b4a525d900e4ef4991a705bba|total|full|Under"
-  ]
+  "watch": [],
+  "dropped": []
 }
