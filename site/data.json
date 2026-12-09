@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-08T05:53:40+00:00",
+  "generated_at": "2026-12-09T03:01:58+00:00",
   "board": {
     "week": 15,
     "season": 2026,
-    "built_at": "2026-12-08T05:53:21+00:00",
+    "built_at": "2026-12-09T03:01:36+00:00",
     "rows": [
       {
-        "market_spread": 2.5,
+        "market_spread": 1.5,
         "market_total": 37.5,
         "event_id": "ea19c798fc1f9c5f8c38a3a60be9448f",
         "kickoff": "2026-12-12T20:00:00Z",
@@ -28,30 +28,14 @@
             "side": "Over",
             "market_line": 37.5,
             "bet_line": 37.5,
-            "price": -106,
+            "price": 100,
             "model_number": 68.2,
             "edge_points": 30.7,
-            "edge_sigma": 4.97,
+            "edge_sigma": 4.94,
             "floor_confidence": 7.5
-          },
-          {
-            "market": "spread",
-            "period": "full",
-            "side": "Army",
-            "market_line": 2.5,
-            "bet_line": 2.5,
-            "price": -116,
-            "model_number": 0.8,
-            "edge_points": -1.7,
-            "edge_sigma": -0.36,
-            "floor_confidence": 4.0
           }
         ],
         "movement": {
-          "spread": {
-            "from": 1.5,
-            "to": 2.5
-          },
           "total": {
             "from": 40.5,
             "to": 37.5
@@ -59,7 +43,7 @@
         }
       }
     ],
-    "fetched_at": "2026-12-08T05:53:20+00:00",
+    "fetched_at": "2026-12-09T03:01:13+00:00",
     "age_hours": 0.0,
     "stale": false,
     "mismatched": false,
@@ -67,8 +51,8 @@
   },
   "running": {
     "caveat": null,
-    "updated_at": "2026-12-08T05:53:21+00:00",
-    "board_fetched_at": "2026-12-08T05:53:20+00:00",
+    "updated_at": "2026-12-09T03:01:36+00:00",
+    "board_fetched_at": "2026-12-09T03:01:13+00:00",
     "season": 2026,
     "week": 15,
     "card": [
@@ -78,16 +62,16 @@
         "market": "total",
         "period": "full",
         "line": 37.5,
-        "price": -106,
+        "price": 100,
         "confidence": 7.5,
-        "sigma": 4.97,
+        "sigma": 4.94,
         "edge_points": 30.7,
         "model_number": 68.2,
         "first_seen": "2026-12-07T14:19:15+00:00",
         "first_confidence": 7.5,
         "moved_confidence": 0.0,
         "moved_line": null,
-        "days_tracked": 2,
+        "days_tracked": 3,
         "rank": 1,
         "peak_rank": 1,
         "on_board": true,
@@ -113,14 +97,14 @@
   "scale": {
     "cap": 7.5,
     "publish": 7.0,
-    "spread_gap": 4.763,
-    "total_gap": 6.18,
+    "spread_gap": 4.735,
+    "total_gap": 6.217,
     "sample": 49
   },
   "live": null,
   "lock_id": "96b38fe625f4",
-  "board_fetched_at": "2026-12-08T05:53:20+00:00",
-  "credits_remaining": 434,
+  "board_fetched_at": "2026-12-09T03:01:13+00:00",
+  "credits_remaining": 431,
   "live_threshold": 7.0,
   "target_picks": 6,
   "breakeven": 52.4,

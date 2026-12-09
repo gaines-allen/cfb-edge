@@ -1,9 +1,9 @@
 {
-  "built_at": "2026-12-08T05:53:21+00:00",
+  "built_at": "2026-12-09T03:01:36+00:00",
   "season": 2026,
   "week": 15,
   "hfa": 2.2,
-  "board_fetched_at": "2026-12-08T05:53:20+00:00",
+  "board_fetched_at": "2026-12-09T03:01:13+00:00",
   "warning": null,
   "games_on_board": 49,
   "games_with_candidates": 1,
@@ -13,20 +13,20 @@
   "unmapped_names": {},
   "min_edge": 1.5,
   "calibration": {
-    "measured_at": "2026-12-08T05:53:21+00:00",
+    "measured_at": "2026-12-09T03:01:35+00:00",
     "season": 2026,
     "week": 15,
     "totals": {
       "n": 49,
       "bias": 0.843,
       "median": 0.3,
-      "sigma": 6.18
+      "sigma": 6.217
     },
     "spreads": {
       "n": 49,
-      "bias": -2.282,
+      "bias": -2.261,
       "median": -2.9,
-      "sigma": 4.763
+      "sigma": 4.735
     },
     "note": "Bias is subtracted from the model number. Sigma converts a points gap into a z score. Re-measure when ratings update, which in season means weekly."
   },
@@ -86,23 +86,11 @@
           "side": "Over",
           "market_line": 37.5,
           "bet_line": 37.5,
-          "price": -106,
+          "price": 100,
           "model_number": 68.2,
           "edge_points": 30.7,
-          "edge_sigma": 4.97,
+          "edge_sigma": 4.94,
           "floor_confidence": 7.5
-        },
-        {
-          "market": "spread",
-          "period": "full",
-          "side": "Army",
-          "market_line": 2.5,
-          "bet_line": 2.5,
-          "price": -116,
-          "model_number": 0.8,
-          "edge_points": -1.7,
-          "edge_sigma": -0.36,
-          "floor_confidence": 4.0
         }
       ]
     }
