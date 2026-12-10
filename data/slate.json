@@ -1,9 +1,9 @@
 {
-  "built_at": "2026-12-09T03:01:36+00:00",
+  "built_at": "2026-12-10T07:13:49+00:00",
   "season": 2026,
   "week": 15,
   "hfa": 2.2,
-  "board_fetched_at": "2026-12-09T03:01:13+00:00",
+  "board_fetched_at": "2026-12-10T07:13:47+00:00",
   "warning": null,
   "games_on_board": 49,
   "games_with_candidates": 1,
@@ -13,20 +13,20 @@
   "unmapped_names": {},
   "min_edge": 1.5,
   "calibration": {
-    "measured_at": "2026-12-09T03:01:35+00:00",
+    "measured_at": "2026-12-10T07:13:49+00:00",
     "season": 2026,
     "week": 15,
     "totals": {
       "n": 49,
-      "bias": 0.843,
+      "bias": 0.822,
       "median": 0.3,
-      "sigma": 6.217
+      "sigma": 6.177
     },
     "spreads": {
       "n": 49,
-      "bias": -2.261,
-      "median": -2.9,
-      "sigma": 4.735
+      "bias": -2.2,
+      "median": -2.6,
+      "sigma": 4.751
     },
     "note": "Bias is subtracted from the model number. Sigma converts a points gap into a z score. Re-measure when ratings update, which in season means weekly."
   },
@@ -41,7 +41,7 @@
       "model": {
         "home_team": "Army",
         "away_team": "Navy",
-        "projected_spread": 0.8,
+        "projected_spread": 0.7,
         "projected_total": 68.2,
         "projected_h1_spread": 0.4,
         "projected_h1_total": 32.1,
@@ -53,8 +53,8 @@
           "raw_away_points": 34.5,
           "home_rating": -1.81,
           "away_rating": -3.32,
-          "home_points": 33.7,
-          "away_points": 34.5,
+          "home_points": 33.8,
+          "away_points": 34.4,
           "home_components": {
             "sp": -1.8,
             "sp_off": 28.3,
@@ -89,8 +89,20 @@
           "price": 100,
           "model_number": 68.2,
           "edge_points": 30.7,
-          "edge_sigma": 4.94,
+          "edge_sigma": 4.97,
           "floor_confidence": 7.5
+        },
+        {
+          "market": "spread",
+          "period": "full",
+          "side": "Army",
+          "market_line": 2.5,
+          "bet_line": 2.5,
+          "price": -105,
+          "model_number": 0.7,
+          "edge_points": -1.8,
+          "edge_sigma": -0.38,
+          "floor_confidence": 4.1
         }
       ]
     }

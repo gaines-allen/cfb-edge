@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-09T03:01:36+00:00",
-  "board_fetched_at": "2026-12-09T03:01:13+00:00",
+  "updated_at": "2026-12-10T07:13:49+00:00",
+  "board_fetched_at": "2026-12-10T07:13:47+00:00",
   "season": 2026,
   "week": 15,
   "top_n": 6,
@@ -16,7 +16,7 @@
       "market_line": 37.5,
       "price": 100,
       "confidence": 7.5,
-      "sigma": 4.94,
+      "sigma": 4.97,
       "edge_points": 30.7,
       "model_number": 68.2,
       "first_seen": "2026-12-07T14:19:15+00:00",
@@ -40,9 +40,15 @@
           "line": 37.5,
           "confidence": 7.5,
           "sigma": 4.94
+        },
+        {
+          "at": "2026-12-10T07:13:47+00:00",
+          "line": 37.5,
+          "confidence": 7.5,
+          "sigma": 4.97
         }
       ],
-      "last_seen": "2026-12-09T03:01:13+00:00",
+      "last_seen": "2026-12-10T07:13:47+00:00",
       "on_board": true,
       "second_opinion": false,
       "rank": 1,
@@ -87,11 +93,11 @@
       "side": "Army",
       "line": 2.5,
       "market_line": 2.5,
-      "price": -116,
-      "confidence": 4.0,
-      "sigma": -0.36,
-      "edge_points": -1.7,
-      "model_number": 0.8,
+      "price": -105,
+      "confidence": 4.1,
+      "sigma": -0.38,
+      "edge_points": -1.8,
+      "model_number": 0.7,
       "first_seen": "2026-12-08T05:53:20+00:00",
       "first_line": 2.5,
       "first_confidence": 4.0,
@@ -101,10 +107,16 @@
           "line": 2.5,
           "confidence": 4.0,
           "sigma": -0.36
+        },
+        {
+          "at": "2026-12-10T07:13:47+00:00",
+          "line": 2.5,
+          "confidence": 4.1,
+          "sigma": -0.38
         }
       ],
-      "last_seen": "2026-12-08T05:53:20+00:00",
-      "on_board": false,
+      "last_seen": "2026-12-10T07:13:47+00:00",
+      "on_board": true,
       "second_opinion": true,
       "rank": null
     }
