@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-10T07:14:11+00:00",
+  "generated_at": "2026-12-11T04:50:13+00:00",
   "board": {
     "week": 15,
     "season": 2026,
-    "built_at": "2026-12-10T07:13:49+00:00",
+    "built_at": "2026-12-11T04:49:50+00:00",
     "rows": [
       {
         "market_spread": 2.5,
-        "market_total": 37.5,
+        "market_total": 36.5,
         "event_id": "ea19c798fc1f9c5f8c38a3a60be9448f",
         "kickoff": "2026-12-12T20:00:00Z",
         "matchup": "Navy Midshipmen @ Army Black Knights",
@@ -17,7 +17,7 @@
         "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2426.png",
         "neutral_site": true,
         "projected_spread": 0.7,
-        "projected_total": 68.2,
+        "projected_total": 68.1,
         "home_short": "Army",
         "away_short": "Navy",
         "incoherent": false,
@@ -26,12 +26,12 @@
             "market": "total",
             "period": "full",
             "side": "Over",
-            "market_line": 37.5,
-            "bet_line": 37.5,
-            "price": 100,
-            "model_number": 68.2,
-            "edge_points": 30.7,
-            "edge_sigma": 4.97,
+            "market_line": 36.5,
+            "bet_line": 36.5,
+            "price": -120,
+            "model_number": 68.1,
+            "edge_points": 31.6,
+            "edge_sigma": 5.02,
             "floor_confidence": 7.5
           },
           {
@@ -40,10 +40,10 @@
             "side": "Army",
             "market_line": 2.5,
             "bet_line": 2.5,
-            "price": -105,
+            "price": 100,
             "model_number": 0.7,
             "edge_points": -1.8,
-            "edge_sigma": -0.38,
+            "edge_sigma": -0.37,
             "floor_confidence": 4.1
           }
         ],
@@ -54,12 +54,12 @@
           },
           "total": {
             "from": 40.5,
-            "to": 37.5
+            "to": 36.5
           }
         }
       }
     ],
-    "fetched_at": "2026-12-10T07:13:47+00:00",
+    "fetched_at": "2026-12-11T04:49:48+00:00",
     "age_hours": 0.0,
     "stale": false,
     "mismatched": false,
@@ -67,8 +67,8 @@
   },
   "running": {
     "caveat": null,
-    "updated_at": "2026-12-10T07:13:49+00:00",
-    "board_fetched_at": "2026-12-10T07:13:47+00:00",
+    "updated_at": "2026-12-11T04:49:50+00:00",
+    "board_fetched_at": "2026-12-11T04:49:48+00:00",
     "season": 2026,
     "week": 15,
     "card": [
@@ -77,17 +77,20 @@
         "side": "Over",
         "market": "total",
         "period": "full",
-        "line": 37.5,
-        "price": 100,
+        "line": 36.5,
+        "price": -120,
         "confidence": 7.5,
-        "sigma": 4.97,
-        "edge_points": 30.7,
-        "model_number": 68.2,
+        "sigma": 5.02,
+        "edge_points": 31.6,
+        "model_number": 68.1,
         "first_seen": "2026-12-07T14:19:15+00:00",
         "first_confidence": 7.5,
         "moved_confidence": 0.0,
-        "moved_line": null,
-        "days_tracked": 4,
+        "moved_line": {
+          "from": 37.5,
+          "to": 36.5
+        },
+        "days_tracked": 5,
         "rank": 1,
         "peak_rank": 1,
         "on_board": true,
@@ -99,11 +102,11 @@
         "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/349.png",
         "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2426.png",
         "defense": {
-          "line": "Way I see it, Army hangs 34.0 and Navy answers with 34.5. That's 68.0 between them.",
-          "against": "Book's asking 37.5.",
-          "unusual": "That leaves 30.5 points between us, which is about as far apart as me and the book ever get.",
+          "line": "Way I see it, Army hangs 33.5 and Navy answers with 34.5. That's 68.0 between them.",
+          "against": "Book's asking 36.5.",
+          "unusual": "That leaves 31.5 points between us, which is about as far apart as me and the book ever get.",
           "built": "Numbers come off SP+ and FPI and SRS and Elo.",
-          "text": "Way I see it, Army hangs 34.0 and Navy answers with 34.5. That's 68.0 between them. Book's asking 37.5. That leaves 30.5 points between us, which is about as far apart as me and the book ever get. Numbers come off SP+ and FPI and SRS and Elo."
+          "text": "Way I see it, Army hangs 33.5 and Navy answers with 34.5. That's 68.0 between them. Book's asking 36.5. That leaves 31.5 points between us, which is about as far apart as me and the book ever get. Numbers come off SP+ and FPI and SRS and Elo."
         }
       }
     ],
@@ -113,14 +116,14 @@
   "scale": {
     "cap": 7.5,
     "publish": 7.0,
-    "spread_gap": 4.751,
-    "total_gap": 6.177,
+    "spread_gap": 4.877,
+    "total_gap": 6.3,
     "sample": 49
   },
   "live": null,
   "lock_id": "96b38fe625f4",
-  "board_fetched_at": "2026-12-10T07:13:47+00:00",
-  "credits_remaining": 425,
+  "board_fetched_at": "2026-12-11T04:49:48+00:00",
+  "credits_remaining": 419,
   "live_threshold": 7.0,
   "target_picks": 6,
   "breakeven": 52.4,
