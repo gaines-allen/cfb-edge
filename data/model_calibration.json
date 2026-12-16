@@ -1,18 +1,18 @@
 {
-  "measured_at": "2026-12-11T08:43:23+00:00",
+  "measured_at": "2026-12-16T20:27:44+00:00",
   "season": 2026,
-  "week": 15,
+  "week": 1,
   "totals": {
-    "n": 49,
-    "bias": 0.884,
-    "median": 0.3,
-    "sigma": 6.3
+    "n": 45,
+    "bias": 0.167,
+    "median": 0.2,
+    "sigma": 4.745
   },
   "spreads": {
-    "n": 49,
-    "bias": -2.18,
-    "median": -2.6,
-    "sigma": 4.877
+    "n": 45,
+    "bias": -1.507,
+    "median": -2.1,
+    "sigma": 4.814
   },
   "note": "Bias is subtracted from the model number. Sigma converts a points gap into a z score. Re-measure when ratings update, which in season means weekly."
 }

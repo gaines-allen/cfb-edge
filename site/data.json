@@ -1,67 +1,13 @@
 {
-  "generated_at": "2026-12-13T11:42:22+00:00",
+  "generated_at": "2026-12-16T20:36:53+00:00",
   "board": {
-    "week": 15,
+    "week": 1,
     "season": 2026,
-    "built_at": "2026-12-11T08:43:23+00:00",
-    "rows": [
-      {
-        "market_spread": 2.5,
-        "market_total": 36.5,
-        "event_id": "ea19c798fc1f9c5f8c38a3a60be9448f",
-        "kickoff": "2026-12-12T20:00:00Z",
-        "matchup": "Navy Midshipmen @ Army Black Knights",
-        "home_team": "Army Black Knights",
-        "away_team": "Navy Midshipmen",
-        "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/349.png",
-        "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2426.png",
-        "neutral_site": true,
-        "projected_spread": 0.7,
-        "projected_total": 68.1,
-        "home_short": "Army",
-        "away_short": "Navy",
-        "incoherent": false,
-        "candidates": [
-          {
-            "market": "total",
-            "period": "full",
-            "side": "Over",
-            "market_line": 36.5,
-            "bet_line": 36.5,
-            "price": -120,
-            "model_number": 68.1,
-            "edge_points": 31.6,
-            "edge_sigma": 5.02,
-            "floor_confidence": 7.5
-          },
-          {
-            "market": "spread",
-            "period": "full",
-            "side": "Army",
-            "market_line": 2.5,
-            "bet_line": 2.5,
-            "price": 100,
-            "model_number": 0.7,
-            "edge_points": -1.8,
-            "edge_sigma": -0.37,
-            "floor_confidence": 4.1
-          }
-        ],
-        "movement": {
-          "spread": {
-            "from": 1.5,
-            "to": 2.5
-          },
-          "total": {
-            "from": 40.5,
-            "to": 36.5
-          }
-        }
-      }
-    ],
-    "fetched_at": "2026-12-11T08:43:22+00:00",
-    "age_hours": 51.0,
-    "stale": true,
+    "built_at": "2026-12-16T20:27:44+00:00",
+    "rows": [],
+    "fetched_at": "2026-12-16T20:27:42+00:00",
+    "age_hours": 0.2,
+    "stale": false,
     "mismatched": false,
     "held": []
   },
@@ -69,14 +15,14 @@
   "scale": {
     "cap": 7.5,
     "publish": 7.0,
-    "spread_gap": 4.877,
-    "total_gap": 6.3,
-    "sample": 49
+    "spread_gap": 4.814,
+    "total_gap": 4.745,
+    "sample": 45
   },
   "live": null,
   "lock_id": "96b38fe625f4",
-  "board_fetched_at": "2026-12-11T08:43:22+00:00",
-  "credits_remaining": 416,
+  "board_fetched_at": "2026-12-16T20:27:42+00:00",
+  "credits_remaining": 368,
   "live_threshold": 7.0,
   "target_picks": 6,
   "breakeven": 52.4,
@@ -4280,6 +4226,525 @@
           "date": "2026-11-24",
           "claim": "Missouri's offense output",
           "quote": "Missouri averages 29.2 points and 400.9 yards per game, with 255.2 yards coming through the air."
+        }
+      ],
+      "defense": null,
+      "board_line": null,
+      "live": false
+    },
+    {
+      "id": "d839abe482b2",
+      "season": 2026,
+      "week": 1,
+      "matchup": "UConn Huskies @ Florida Atlantic Owls",
+      "kickoff": "2026-12-18T16:00:00Z",
+      "title": "Under 67.5",
+      "title_full": "Under 67.5, full game, -105",
+      "side": "Under",
+      "market": "Total",
+      "period": "Full game",
+      "line": 67.5,
+      "price": -105,
+      "confidence": 6.3,
+      "units": 0.0,
+      "model_number": null,
+      "edge": null,
+      "close_line": null,
+      "clv_points": null,
+      "result": "pending",
+      "result_label": "PENDING",
+      "units_net": 0.0,
+      "final_score": null,
+      "rationale": "Both offenses have a new play caller on Friday: Zach Kittley left FAU for UTSA and quarterbacks coach Trent Vasey calls plays under interim Brett Dewhurst, and UConn coordinator Nunzio Campanile left for Temple so Jason Candle calls plays (Covers bowl tracker, 2026-12-15). Over the same stretch the total has climbed from the mid-60s to 67.5 on shootout talk (VSiN, 2026-12-15). FAU is also without interior linemen Aiden Jones and Vincent Fiacable, who have 1,204 snaps between them. The Boca Raton Bowl is at FAU's stadium, where the Owls are 6-0, but that is not enough to take +2.5 when the coach who built the offense is gone. What beats this is an FAU defense ranked 134th in yards per play giving up explosives, in a season where FAU games went over 8 times in 12.",
+      "factors": [
+        "coaching_change",
+        "situational"
+      ],
+      "sources": [
+        {
+          "url": "https://www.covers.com/ncaaf/bowl-game-opt-out-tracker",
+          "publisher": "Covers",
+          "date": "2026-12-15",
+          "claim": "FAU interim coach and new play caller",
+          "quote": "DC Brett Dewhurst interim HC (QB coach Trent Vasey to call plays)"
+        },
+        {
+          "url": "https://www.covers.com/ncaaf/bowl-game-opt-out-tracker",
+          "publisher": "Covers",
+          "date": "2026-12-15",
+          "claim": "UConn coordinator left, Candle calls plays",
+          "quote": "HC Jason Candle to call plays"
+        },
+        {
+          "url": "https://vsin.com/college-football/uconn-vs-fau-prediction-boca-raton-bowl-december-18-2026/",
+          "publisher": "VSiN",
+          "date": "2026-12-15",
+          "claim": "Total has climbed since opening in the mid-60s",
+          "quote": "a total that opened in the mid-60s and has done nothing but grow since then."
+        },
+        {
+          "url": "https://www.upressonline.com/2026/12/fau-will-play-against-uconn-in-the-boca-raton-bowl/",
+          "publisher": "University Press (FAU)",
+          "date": "2026-12-07",
+          "claim": "FAU undefeated at home",
+          "quote": "The Owls are undefeated at home this season, with a record of 6-0."
+        },
+        {
+          "url": "https://969thegame.iheart.com/content/2026-12-07-uconn-vs-fau-boca-raton-bowl-prediction-odds/",
+          "publisher": "iHeart / 96.9 The Game",
+          "date": "2026-12-07",
+          "claim": "FAU over record",
+          "quote": "Florida Atlantic and its opponent have combined to hit the over eight out of 12 times this year."
+        }
+      ],
+      "defense": null,
+      "board_line": null,
+      "live": false
+    },
+    {
+      "id": "0e3b6222b9c5",
+      "season": 2026,
+      "week": 1,
+      "matchup": "Cincinnati Bearcats @ Alabama Crimson Tide",
+      "kickoff": "2026-12-18T19:30:00Z",
+      "title": "Cincinnati Bearcats +14.5",
+      "title_full": "Cincinnati Bearcats +14.5, full game, -104",
+      "side": "Cincinnati Bearcats",
+      "market": "Spread",
+      "period": "Full game",
+      "line": 14.5,
+      "price": -104,
+      "confidence": 6.0,
+      "units": 0.0,
+      "model_number": null,
+      "edge": null,
+      "close_line": null,
+      "clv_points": null,
+      "result": "pending",
+      "result_label": "PENDING",
+      "units_net": 0.0,
+      "final_score": null,
+      "rationale": "This is the Gasparilla Bowl at a neutral Tampa site, not a playoff game, and Alabama will be without at least 2 offensive line starters with Kalen DeBoer expecting 10 to 12 starter level absences (Yahoo Sports, 2026-12-16). Alabama also fired offensive coordinator Ryan Grubb (Heartland College Sports, 2026-12-16), while Cincinnati reported no major opt outs (SI, 2026-12-10) and runs for more than 225 yards a game, which shortens a game against a patched roster. FanDuel went from 13.5 back to 14.5 after the absences were public, so the market may know more about Alabama's depth than this does, and it is a full game spread in a market graded below breakeven, which holds it at 6.0. What beats it is a Cincinnati defense under an interim staff that allowed 49, 31, 41, 28 and 42 in its last 5 games.",
+      "factors": [
+        "coaching_change",
+        "injury_edge"
+      ],
+      "sources": [
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/alabama-football-show-offensive-line-181757849.html",
+          "publisher": "Yahoo Sports",
+          "date": "2026-12-16",
+          "claim": "Alabama missing two offensive line starters",
+          "quote": "will be without at least two starters on the offensive line for the Gasparilla Bowl against Cincinnati"
+        },
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/alabama-football-show-offensive-line-181757849.html",
+          "publisher": "Yahoo Sports",
+          "date": "2026-12-16",
+          "claim": "DeBoer expects 10 to 12 starter level absences",
+          "quote": "probably 10 to 12 guys, starter-type guys"
+        },
+        {
+          "url": "https://www.heartlandcollegesports.com/2026/12/16/cincinnati-vs-alabama-prediction-odds-gasparilla-bowl-2026/",
+          "publisher": "Heartland College Sports",
+          "date": "2026-12-16",
+          "claim": "Alabama fired OC Ryan Grubb",
+          "quote": "They are also going to have a new offensive coordinator after firing Ryan Grubb."
+        },
+        {
+          "url": "https://www.si.com/college/cincinnati/football/bearcats-interim-coach-nic-cardwell-highlights-team-s-excitement-for-alabama-bowl-matchup-01m9g0rk9mp3",
+          "publisher": "SI All Bearcats",
+          "date": "2026-12-10",
+          "claim": "Cincinnati has no major opt outs",
+          "quote": "There have been no major UC bowl opt outs this week"
+        }
+      ],
+      "defense": null,
+      "board_line": null,
+      "live": false
+    },
+    {
+      "id": "515f09c6ad26",
+      "season": 2026,
+      "week": 1,
+      "matchup": "Indiana Hoosiers @ BYU Cougars",
+      "kickoff": "2026-12-19T01:00:00Z",
+      "title": "BYU Cougars +1.5",
+      "title_full": "BYU Cougars +1.5, full game, -116",
+      "side": "BYU Cougars",
+      "market": "Spread",
+      "period": "Full game",
+      "line": 1.5,
+      "price": -116,
+      "confidence": 6.0,
+      "units": 0.0,
+      "model_number": null,
+      "edge": null,
+      "close_line": null,
+      "clv_points": null,
+      "result": "pending",
+      "result_label": "PENDING",
+      "units_net": 0.0,
+      "final_score": null,
+      "rationale": "Indiana is without starting center Bray Lynch and starting cornerback A.J. Harris, and Curt Cignetti said the team flies to Provo the night before a 6 p.m. kickoff forecast in the mid 30s (Provo.com, 2026-12-14; Deseret News, 2026-12-14). The injury edge is smaller than it looks, because Lynch and Harris have each missed close to 3 games and Indiana won the Big Ten title 31 to 21 without them. FanDuel flipped from BYU -1.5 back to Indiana -1.5 after that news, BYU is 2 and 4 against the spread in its last 6 (Hoosier State of Mind, 2026-12-15), and this is a full game spread in a market graded below breakeven, so it stays at 6.0. What beats it is Indiana's passing game, 7th nationally in 20 yard completions, against a BYU defense that tackles poorly.",
+      "factors": [
+        "home_field",
+        "injury_edge",
+        "weather"
+      ],
+      "sources": [
+        {
+          "url": "https://provo.com/news/cignetti-lynch-harris-out-byu-playoff-december-2026/",
+          "publisher": "Provo.com",
+          "date": "2026-12-14",
+          "claim": "Cignetti does not expect Harris back",
+          "quote": "AJ Harris is dealing with some things. I do not expect him back."
+        },
+        {
+          "url": "https://provo.com/news/cignetti-lynch-harris-out-byu-playoff-december-2026/",
+          "publisher": "Provo.com",
+          "date": "2026-12-14",
+          "claim": "Indiana flies in the night before",
+          "quote": "Fly out there the night before the game and go to it."
+        },
+        {
+          "url": "https://www.deseret.com/sports/2026/12/14/byu-football-indiana-cfp-cougars-hoosiers-friday-game-stadium-grass-weather/",
+          "publisher": "Deseret News",
+          "date": "2026-12-14",
+          "claim": "Mid 30s at kickoff",
+          "quote": "There is a 10% chance of snow, with afternoon temperatures cooling into the mid-30s at kickoff time (6 p.m.)."
+        },
+        {
+          "url": "https://hoosierstateofmind.com/no-9-indiana-vs-no-8-byu-how-to-watch-odds-injuries-and-a-score-prediction-01m9tzrwqhet",
+          "publisher": "Hoosier State of Mind",
+          "date": "2026-12-15",
+          "claim": "BYU recent ATS form",
+          "quote": "However, the Cougars are just 2-4 against the spread in their last six games."
+        }
+      ],
+      "defense": null,
+      "board_line": null,
+      "live": false
+    },
+    {
+      "id": "c384716c84ee",
+      "season": 2026,
+      "week": 1,
+      "matchup": "Iowa Hawkeyes @ Tennessee Volunteers",
+      "kickoff": "2026-12-19T17:00:00Z",
+      "title": "Iowa Hawkeyes +4.5",
+      "title_full": "Iowa Hawkeyes +4.5, full game, -110",
+      "side": "Iowa Hawkeyes",
+      "market": "Spread",
+      "period": "Full game",
+      "line": 4.5,
+      "price": -110,
+      "confidence": 6.6,
+      "units": 0.0,
+      "model_number": null,
+      "edge": null,
+      "close_line": null,
+      "clv_points": null,
+      "result": "pending",
+      "result_label": "PENDING",
+      "units_net": 0.0,
+      "final_score": null,
+      "rationale": "Tennessee lost freshman quarterback Faizon Brandon for the season, so the offense goes to George MacIntyre, who has 5 touchdowns and 4 interceptions on 184 attempts, and the Vols have topped 30 once in their last 9 games (Yahoo Sports, 2026-12-10). Iowa allows 11.75 points per game, first in the country (same source), and its only absences are Kamari Moulton and Tyler Brown, who have been out for weeks (Yahoo Sports, 2026-12-15). In a game the 36.5 total prices near 20 to 16, 4.5 points is a large share of the margin. The number moved from 3.5 to 4.5 against Iowa and this is a full game spread, the market graded below breakeven at 5 and 15, so it stays in the 6s as a matchup read and not a number play. What beats it is MacIntyre's rested knee giving him a run game and Tennessee's pass rush forcing the turnovers Iowa has avoided all season.",
+      "factors": [
+        "injury_edge",
+        "scheme_mismatch"
+      ],
+      "sources": [
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/hawkeye-football-deep-dive-tennessee-212802014.html",
+          "publisher": "Yahoo Sports",
+          "date": "2026-12-10",
+          "claim": "Tennessee has topped 30 once in its last nine games",
+          "quote": "After that 56-45-42 start, the Vols have topped 30 just once in their last nine games."
+        },
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/hawkeye-football-deep-dive-tennessee-212802014.html",
+          "publisher": "Yahoo Sports",
+          "date": "2026-12-10",
+          "claim": "MacIntyre season passing line",
+          "quote": "On the year, MacIntyre is 122-of-184 for 1,206 yards with five touchdowns and four interceptions."
+        },
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/hawkeye-football-deep-dive-tennessee-212802014.html",
+          "publisher": "Yahoo Sports",
+          "date": "2026-12-10",
+          "claim": "Iowa leads the country in scoring defense",
+          "quote": "The Hawkeyes are #1 in the country in scoring defense at 11.75 points per game."
+        },
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/iowa-football-updates-injury-front-001036298.html",
+          "publisher": "Yahoo Sports",
+          "date": "2026-12-15",
+          "claim": "Ferentz rules out Moulton and Brown",
+          "quote": "Neither one of those guys will be available this week."
+        }
+      ],
+      "defense": null,
+      "board_line": null,
+      "live": false
+    },
+    {
+      "id": "4cdd7ca2a4fd",
+      "season": 2026,
+      "week": 1,
+      "matchup": "Boise State Broncos @ Texas Longhorns",
+      "kickoff": "2026-12-19T20:30:00Z",
+      "title": "Boise State Broncos +18.5",
+      "title_full": "Boise State Broncos +18.5, full game, -105",
+      "side": "Boise State Broncos",
+      "market": "Spread",
+      "period": "Full game",
+      "line": 18.5,
+      "price": -105,
+      "confidence": 6.2,
+      "units": 0.0,
+      "model_number": null,
+      "edge": null,
+      "close_line": null,
+      "clv_points": null,
+      "result": "pending",
+      "result_label": "PENDING",
+      "units_net": 0.0,
+      "final_score": null,
+      "rationale": "Texas lays 18.5 with an offense outside the top 85 in both EPA per pass and EPA per rush, against a Boise State offense 15th in adjusted EPA per play (SI, 2026-12-15). Arch Manning was photographed with his right arm in a sling after the SEC title loss, and no team report confirms his health, so his status is unconfirmed, while running back Hollywood Smothers has been out since an Oct. 31 MCL injury (Yahoo Sports, 2026-12-12). The line opened at 21 (Yahoo Sports, 2026-12-06) and is down to 18.5, so the market has already taken much of this, and it is a full game spread in a market graded below breakeven, which keeps it at 6.2. What beats it is a top 5 Texas defense shutting down Boise's run game while Texas's backups on offense still reach 35.",
+      "factors": [
+        "injury_edge",
+        "scheme_mismatch"
+      ],
+      "sources": [
+        {
+          "url": "https://www.si.com/betting/boise-state-vs-texas-prediction-odds-and-best-prop-bet-for-college-football-playoff-first-round-2026",
+          "publisher": "Sports Illustrated",
+          "date": "2026-12-15",
+          "claim": "Texas offense outside top 85 in EPA per pass and per rush",
+          "quote": "ranking outside the top 85 in EPA/Pass and EPA/Rush in the 2026 season."
+        },
+        {
+          "url": "https://www.si.com/betting/boise-state-vs-texas-prediction-odds-and-best-prop-bet-for-college-football-playoff-first-round-2026",
+          "publisher": "Sports Illustrated",
+          "date": "2026-12-15",
+          "claim": "Boise State offensive efficiency rank",
+          "quote": "an offense that finished 15th in adjusted EPA/Play and 10th in offensive success rate"
+        },
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/texas-receives-encouraging-injury-ahead-060500700.html",
+          "publisher": "Yahoo Sports",
+          "date": "2026-12-12",
+          "claim": "Manning photographed in a sling",
+          "quote": "A photograph of Manning wearing his right arm in a sling circulated on social media last week"
+        },
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/texas-receives-encouraging-injury-ahead-060500700.html",
+          "publisher": "Yahoo Sports",
+          "date": "2026-12-12",
+          "claim": "Smothers out since Oct. 31",
+          "quote": "Smothers suffered an MCL injury against Mississippi State on Oct. 31 and has remained sidelined since."
+        },
+        {
+          "url": "https://sports.yahoo.com/betting/articles/opening-odds-boise-state-vs-183208313.html",
+          "publisher": "Yahoo Sports",
+          "date": "2026-12-06",
+          "claim": "Texas opened as a 21 point favorite",
+          "quote": "DraftKings Sportsbook opened the fifth-seeded Longhorns (10-3) as 21-point favorites over the Broncos (11-2)."
+        }
+      ],
+      "defense": null,
+      "board_line": null,
+      "live": false
+    },
+    {
+      "id": "3f8323296a1b",
+      "season": 2026,
+      "week": 1,
+      "matchup": "Texas Tech Red Raiders @ Miami Hurricanes",
+      "kickoff": "2026-12-20T00:30:00Z",
+      "title": "Under 62.5",
+      "title_full": "Under 62.5, full game, -110",
+      "side": "Under",
+      "market": "Total",
+      "period": "Full game",
+      "line": 62.5,
+      "price": -110,
+      "confidence": 6.0,
+      "units": 0.0,
+      "model_number": null,
+      "edge": null,
+      "close_line": null,
+      "clv_points": null,
+      "result": "pending",
+      "result_label": "PENDING",
+      "units_net": 0.0,
+      "final_score": null,
+      "rationale": "A Kentucky appeals court ruled Texas Tech quarterback Thomas Castellanos ineligible on Tuesday, and the Red Raiders have averaged 40.0 points per game since he became the starter (VSiN, 2026-12-15). If he cannot play, Will Hammond starts for the first time since a 37 to 24 loss at Cincinnati (HERE Rock Hill, 2026-12-16), yet FanDuel lowered the total only from 64.5 to 62.5. His status is unconfirmed because his lawyers may seek emergency relief before kickoff, so this stays at 6.0 and takes the total rather than Miami -7.5 in the spread market graded below breakeven. What beats it is a court restoring Castellanos, or the season pattern holding, with Texas Tech 10 and 3 to the over and Miami 11 and 2.",
+      "factors": [
+        "injury_edge"
+      ],
+      "sources": [
+        {
+          "url": "https://vsin.com/college-football/texas-tech-vs-miami-prediction-college-football-playoff-december-19-2026/",
+          "publisher": "VSiN",
+          "date": "2026-12-15",
+          "claim": "Texas Tech scoring with Castellanos",
+          "quote": "The Red Raiders are averaging 40.0 points per game since Castellanos became the starter"
+        },
+        {
+          "url": "https://vsin.com/college-football/texas-tech-vs-miami-prediction-college-football-playoff-december-19-2026/",
+          "publisher": "VSiN",
+          "date": "2026-12-15",
+          "claim": "Both teams heavy over records",
+          "quote": "Texas Tech is 10-3 to the Over this season, while Miami is 11-2."
+        },
+        {
+          "url": "https://www.hererockhill.com/2026/12/16/texas-tech-qb-castellanos-ineligible-miami-cfp/",
+          "publisher": "HERE Rock Hill",
+          "date": "2026-12-16",
+          "claim": "Hammond would start",
+          "quote": "If Castellanos cannot play, Will Hammond would start for the first time since the Cincinnati game."
+        },
+        {
+          "url": "https://www.hererockhill.com/2026/12/16/texas-tech-qb-castellanos-ineligible-miami-cfp/",
+          "publisher": "HERE Rock Hill",
+          "date": "2026-12-16",
+          "claim": "Emergency relief still possible",
+          "quote": "could include a fresh request for emergency relief before kickoff"
+        }
+      ],
+      "defense": null,
+      "board_line": null,
+      "live": false
+    },
+    {
+      "id": "2887d4c02a4d",
+      "season": 2026,
+      "week": 1,
+      "matchup": "Appalachian State Mountaineers @ Middle Tennessee Blue Raiders",
+      "kickoff": "2026-12-21T16:00:00Z",
+      "title": "Under 52.5",
+      "title_full": "Under 52.5, full game, -110",
+      "side": "Under",
+      "market": "Total",
+      "period": "Full game",
+      "line": 52.5,
+      "price": -110,
+      "confidence": 7.8,
+      "units": 0.0,
+      "model_number": null,
+      "edge": null,
+      "close_line": null,
+      "clv_points": null,
+      "result": "pending",
+      "result_label": "PENDING",
+      "units_net": 0.0,
+      "final_score": null,
+      "rationale": "Middle Tennessee plays the Myrtle Beach Bowl in Conway without Roman Gagliano, who started all 12 games and is entering the portal, and its most experienced backup attempted zero passes this season (MTSU Sidelines, 2026-12-10; The Rx, 2026-12-16). App State has played without left tackle Devon Manuel and right tackle Tyriq Poindexter since Week 8 and center Jayden Thomas since Week 9 (Yahoo Sports bowl tracker, 2026-12-16), and it scored 20, 17 and 13 in its last 3 games. FanDuel moved App State from -2.5 on Dec 10 to -6.5 today while the total has sat at 52.5 since the Dec 6 open (Yahoo Sports, 2026-12-06), so the quarterback news went into the side and not the scoring. Research on ATS splits and coaching records for both teams came back thin, which holds this at 7.8 rather than over the bar. What beats it is the backup quarterback giving App State short fields or a defensive score against a Middle Tennessee defense that allowed 28 or more in 8 of 12 games.",
+      "factors": [
+        "injury_edge",
+        "market_overreaction",
+        "scheme_mismatch"
+      ],
+      "sources": [
+        {
+          "url": "https://mtsusidelines.com/2026/12/10/breaking-mtsu-quarterback-roman-gagliano-to-enter-transfer-portal/",
+          "publisher": "MTSU Sidelines",
+          "date": "2026-12-10",
+          "claim": "The top backup quarterback attempted zero passes this season",
+          "quote": "immediate backup but attempted zero passes."
+        },
+        {
+          "url": "https://www.therx.com/college-football/app-state-middle-tennessee-myrtle-beach-bowl-2026/57506/",
+          "publisher": "The Rx",
+          "date": "2026-12-16",
+          "claim": "MTSU confirmed Gagliano will skip the bowl",
+          "quote": "On December 12, Middle Tennessee confirmed Gagliano will skip the bowl to enter the transfer portal."
+        },
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/2026-college-football-bowl-news-170047705.html",
+          "publisher": "Yahoo Sports / Action Network",
+          "date": "2026-12-16",
+          "claim": "App State starting left tackle out since Week 8",
+          "quote": "LT Devon Manuel (487 snaps) is out for the year following a Week 8 injury."
+        },
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/2026-college-football-bowl-news-170047705.html",
+          "publisher": "Yahoo Sports / Action Network",
+          "date": "2026-12-16",
+          "claim": "App State starting center out since Week 9",
+          "quote": "C Jayden Thomas (393 snaps) hasn't played since Week 9."
+        },
+        {
+          "url": "https://sports.yahoo.com/betting/articles/app-state-vs-middle-tennessee-211727915.html",
+          "publisher": "Yahoo Sports",
+          "date": "2026-12-06",
+          "claim": "Total opened at 52.5 before the quarterback news",
+          "quote": "The total is set at over/under 52.5 total points scored by both teams combined."
+        }
+      ],
+      "defense": null,
+      "board_line": null,
+      "live": false
+    },
+    {
+      "id": "6ee629027dd5",
+      "season": 2026,
+      "week": 1,
+      "matchup": "Western Michigan Broncos @ Texas State Bobcats",
+      "kickoff": "2026-12-21T19:30:00Z",
+      "title": "Over 55.5",
+      "title_full": "Over 55.5, full game, -110",
+      "side": "Over",
+      "market": "Total",
+      "period": "Full game",
+      "line": 55.5,
+      "price": -110,
+      "confidence": 6.6,
+      "units": 0.0,
+      "model_number": null,
+      "edge": null,
+      "close_line": null,
+      "clv_points": null,
+      "result": "pending",
+      "result_label": "PENDING",
+      "units_net": 0.0,
+      "final_score": null,
+      "rationale": "Western Michigan lists starting nickel Josh Franklin and 3 safeties as portal entrants and plays under interim coach Walt Bell, and Texas State fired defensive coordinator Will Windham this month (Yahoo Sports bowl tracker, 2026-12-16). FanDuel moved Texas State from -7.5 on Dec 7 to -13.5 while the total never left 55.5, so both defenses losing people went into the side and not the scoring. Texas State averages 8.7 yards per pass attempt, 17th in FBS, and its 12 games averaged 68 combined points (Bleacher Nation, 2026-12-07). The defensive backs are marked as planning to transfer but not confirmed out of the bowl (Blue Chip Analytics, 2026-12-15), so their status is unconfirmed, and Texas State also lost its left tackle, right guard and top receiver to the portal, which holds this at 6.6. What beats it is Western Michigan, whose games averaged 48 points, running the clock while Texas State's rebuilt line stalls in the red zone.",
+      "factors": [
+        "coaching_change",
+        "injury_edge",
+        "pace_mismatch"
+      ],
+      "sources": [
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/2026-college-football-bowl-news-170047705.html",
+          "publisher": "Yahoo Sports / Action Network",
+          "date": "2026-12-16",
+          "claim": "Texas State fired its defensive coordinator",
+          "quote": "The Bobcats fired DC Will Windham earlier this month."
+        },
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/2026-college-football-bowl-news-170047705.html",
+          "publisher": "Yahoo Sports / Action Network",
+          "date": "2026-12-16",
+          "claim": "WMU starting nickel in the portal",
+          "quote": "Starting NB Josh Franklin (713 snaps; two-time All-MAC)"
+        },
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/2026-college-football-bowl-news-170047705.html",
+          "publisher": "Yahoo Sports / Action Network",
+          "date": "2026-12-16",
+          "claim": "Bell is interim coach for the bowl",
+          "quote": "Offensive coordinator Walt Bell will serve as the interim for the bowl game."
+        },
+        {
+          "url": "https://www.bleachernation.com/picks/2026/12/07/texas-state-vs-western-michigan-famous-idaho-potato-bowl-prediction-odds-picks-best-bets-december-21-2026/",
+          "publisher": "Bleacher Nation",
+          "date": "2026-12-07",
+          "claim": "Texas State passing efficiency",
+          "quote": "Texas State ranks 17th in the FBS at 8.7 yards per pass attempt."
         }
       ],
       "defense": null,
